@@ -1,9 +1,9 @@
 {
  "lang": "vi",
- "title": "CenterMint - Đo căn giữa thẻ trước khi chấm điểm | PSA, BGS, CGC",
- "description": "Ứng dụng iPhone miễn phí: đo căn giữa thẻ Pokémon, One Piece, thẻ thể thao, phóng to góc và cạnh, tính xem có đáng trả phí chấm điểm. Chuẩn PSA, BGS, CGC.",
+ "title": "Đo căn giữa thẻ trước khi chấm điểm | CenterMint",
+ "description": "Ứng dụng iPhone miễn phí: đo căn giữa thẻ và độ rộng viền theo mm hoặc inch, phóng to góc và cạnh, tính xem thẻ có đáng gửi chấm điểm. Đối chiếu chuẩn PSA, BGS, CGC.",
  "og_title": "CenterMint - Đo căn giữa thẻ trước khi chấm điểm | PSA, BGS, CGC",
- "og_description": "Ứng dụng iPhone miễn phí: đo căn giữa thẻ Pokémon, One Piece, thẻ thể thao, phóng to góc và cạnh, tính xem có đáng trả phí chấm điểm. Chuẩn PSA, BGS, CGC.",
+ "og_description": "Ứng dụng iPhone miễn phí: đo căn giữa thẻ và độ rộng viền theo mm hoặc inch, phóng to góc và cạnh, tính xem thẻ có đáng gửi chấm điểm. Đối chiếu chuẩn PSA, BGS, CGC.",
  "og_locale": "vi_VN",
  "extra_head": [],
  "jsonld": [
@@ -13,7 +13,7 @@
    "@id": "https://centermint.app/#app",
    "name": "CenterMint",
    "url": "https://centermint.app/vi/",
-   "description": "Ứng dụng iPhone miễn phí: đo căn giữa thẻ Pokémon, One Piece, thẻ thể thao, phóng to góc và cạnh, tính xem có đáng trả phí chấm điểm. Chuẩn PSA, BGS, CGC.",
+   "description": "Ứng dụng iPhone miễn phí: đo căn giữa thẻ và độ rộng viền theo mm hoặc inch, phóng to góc và cạnh, tính xem thẻ có đáng gửi chấm điểm. Đối chiếu chuẩn PSA, BGS, CGC.",
    "inLanguage": [
     "en",
     "ja",
@@ -37,6 +37,7 @@
    },
    "featureList": [
     "Đo căn giữa thẻ từ ảnh",
+    "Độ rộng viền theo mm hoặc inch, tự nhận diện kích thước thẻ",
     "Kiểm tra từng đường viền bằng kính lúp",
     "So với chuẩn căn giữa PSA, BGS, CGC",
     "Có đáng gửi chấm điểm? (lời/lỗ và điểm hòa vốn)",
@@ -74,6 +75,14 @@
     },
     {
      "@type": "Question",
+     "name": "CenterMint có hiển thị độ rộng viền theo mm hoặc inch không?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Có, miễn phí. Dưới mỗi tỉ lệ, ứng dụng hiển thị độ rộng từng viền theo mm hoặc inch (có thể tắt). Ứng dụng quy đổi theo kích thước thẻ nhận diện từ ảnh: 63 × 88 mm cho thẻ tiêu chuẩn, 2.5 × 3.5 inch cho thẻ thể thao và 59 × 86 mm cho thẻ nhỏ như Yu-Gi-Oh!. Bạn cũng có thể tự chọn kích thước trong Cài đặt."
+     }
+    },
+    {
+     "@type": "Question",
      "name": "PSA 10 cần căn giữa thế nào?",
      "acceptedAnswer": {
       "@type": "Answer",
@@ -90,10 +99,10 @@
     },
     {
      "@type": "Question",
-     "name": "Ứng dụng có tự tra giá eBay không?",
+     "name": "Ứng dụng có tự tra giá thị trường không?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Không. Ứng dụng không kết nối eBay hay dịch vụ giá nào và không đoán giá. Bạn tự nhập giá đã bán gần đây, giá được lưu trên máy cho từng thẻ. Tại Nhật Bản có nút mở kết quả đã bán trên Mercari và Yahoo! Auctions theo tên và số thẻ."
+      "text": "Không. Ứng dụng không kết nối sàn giao dịch hay dịch vụ giá nào và không đoán giá. Bạn tự nhập giá đã bán gần đây, giá được lưu trên máy cho từng thẻ. Tại Nhật Bản có nút mở kết quả đã bán trên các ứng dụng mua bán và đấu giá lớn theo tên và số thẻ."
      }
     },
     {
@@ -109,7 +118,7 @@
      "name": "Bản miễn phí và Pro khác nhau thế nào?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Miễn phí: đo căn giữa độ phân giải đầy đủ, kính lúp, kiểm tra từng đường, so với chuẩn PSA/BGS/CGC, một lượt hàng loạt tối đa 5 thẻ và thử công cụ kiểm tra trước khi gửi chấm cho 1 thẻ. Pro: công cụ kiểm tra trước khi gửi chấm cho mọi thẻ, Sổ gửi chấm, quét hàng loạt, trợ lý quyết định kèm danh sách PDF, xuất CSV và 4K, cấu hình lưu sẵn và không quảng cáo."
+      "text": "Miễn phí: đo căn giữa ở độ phân giải đầy đủ, độ rộng viền theo mm hoặc inch, kính lúp, kiểm tra từng đường, so sánh với chuẩn PSA/BGS/CGC, phóng to góc và cạnh 3 thẻ mỗi tuần, một lần đo hàng loạt tối đa 5 thẻ mỗi tuần, và \"Có đáng gửi chấm điểm?\" với một thẻ tùy chọn. Pro thêm các công cụ trước khi gửi chấm cho mọi thẻ, sổ gửi chấm, đo hàng loạt, trợ lý quyết định kèm danh sách PDF, xuất CSV và 4K, cài đặt sẵn và không quảng cáo."
      }
     },
     {
@@ -180,7 +189,7 @@
  "new": {
   "eyebrow": "MỚI TRONG PHIÊN BẢN 1.9",
   "h2": "Trước khi trả phí chấm điểm",
-  "intro": "Phiên bản 1.9 thêm công cụ cho quyết định tốn tiền: thẻ này có đáng gửi chấm không?",
+  "intro": "Bản 1.11 hiển thị viền theo mm hoặc inch, đưa phần phóng to góc và cạnh xuống ngay dưới kết quả, và cho người dùng miễn phí dùng nhiều hơn mỗi tuần.",
   "features": [
    {
     "title": "Kiểm tra từng đường",
@@ -198,11 +207,11 @@
     "title": "Có đáng gửi chấm điểm?",
     "plan": "Pro · thử miễn phí 1 thẻ",
     "pro": true,
-    "body": "Nhập giá đã bán của thẻ chưa chấm, PSA 9 và PSA 10 (hỗ trợ cả BGS, CGC), phí chấm điểm và phí bán. CenterMint cho biết bạn lời hay lỗ bao nhiêu so với bán thẻ chưa chấm, và giá PSA 10 thấp nhất để hòa vốn. Mức điểm mà độ căn giữa không thể đạt sẽ bị loại. Bạn tự nhập giá; tại Nhật Bản có nút mở giá đã bán trên Mercari và Yahoo! Auctions."
+    "body": "Nhập giá đã bán của thẻ chưa chấm, PSA 9 và PSA 10 (hỗ trợ cả BGS, CGC), phí chấm điểm và phí bán. CenterMint cho biết bạn lời hay lỗ bao nhiêu so với bán thẻ chưa chấm, và giá PSA 10 thấp nhất để hòa vốn. Mức điểm mà độ căn giữa không thể đạt sẽ bị loại. Với thẻ Pokémon có trong danh mục, chỉ cần chọn thẻ là giá được điền sẵn (giá đã chấm cần Pro); thẻ khác thì bạn tự nhập giá."
    },
    {
     "title": "Phóng to góc và cạnh",
-    "plan": "Pro · thử miễn phí 1 thẻ",
+    "plan": "Miễn phí 3 thẻ mỗi tuần · Pro",
     "pro": true,
     "body": "Cắt bốn góc và phần giữa bốn cạnh từ ảnh gốc ở độ phân giải gốc để bạn phóng to tìm vết trắng, móp và chia sẻ thành một ảnh ghép. Ứng dụng chỉ hiển thị, không chấm điểm góc hay bề mặt."
    },
@@ -212,7 +221,12 @@
     "pro": true,
     "body": "Ghi lại mỗi lần gửi, chi phí và điểm trả về. Xem tỉ lệ đạt điểm cao nhất, tổng phí chấm điểm và điểm thực tế có nằm trong giới hạn căn giữa ứng dụng đã đo hay không."
    }
-  ]
+  ],
+  "v111": {
+   "title": "Độ rộng viền theo mm hoặc inch",
+   "plan": "Miễn phí",
+   "body": "Mỗi kết quả hiển thị độ rộng thật của từng viền ngay dưới tỉ lệ, để so trực tiếp với thước hoặc thước kẹp. Chọn mm, inch hoặc tắt trong Cài đặt. Kích thước thẻ được nhận diện từ ảnh: thẻ tiêu chuẩn 63 × 88 mm (Pokémon, One Piece, Magic), thẻ thể thao 2.5 × 3.5 inch và cỡ nhỏ 59 × 86 mm như Yu-Gi-Oh!."
+  }
  },
  "measure": {
   "h2": "Đo đạc cho biết chỗ nào cần xem kỹ",
@@ -233,8 +247,8 @@
    "Kính lúp và kiểm tra từng đường, kèm lý do",
    "So với chuẩn căn giữa của PSA, BGS, CGC",
    "Bộ sưu tập trên máy, ghép mặt trước/sau, ảnh chia sẻ",
-   "Một lượt hàng loạt tối đa 5 thẻ",
-   "Dùng thử “Có đáng gửi chấm điểm?” và “Phóng to góc và cạnh” cho 1 thẻ tùy chọn"
+   "Một lần đo hàng loạt tối đa 5 thẻ mỗi tuần",
+   "Độ rộng viền theo mm hoặc inch, phóng to góc và cạnh 3 thẻ mỗi tuần, và \"Có đáng gửi chấm điểm?\" với một thẻ"
   ],
   "pro_title": "CenterMint Pro",
   "pro": [
@@ -252,7 +266,7 @@
   "items": [
    "Không đánh giá góc, cạnh, bề mặt hay tính xác thực, và không dự đoán điểm PSA, BGS, CGC hay khả năng đạt 10.",
    "Không bảo đảm kết quả chấm điểm. Các mức căn giữa chỉ dùng để so sánh theo chuẩn công bố. CenterMint không liên kết với PSA, Beckett, CGC, Pokémon hay bất kỳ nhà phát hành thẻ nào.",
-   "Không lấy hay ước tính giá và không kết nối eBay. “Có đáng gửi chấm điểm?” chỉ dùng giá bạn nhập.",
+   "Không lấy hay ước tính giá và không kết nối sàn giao dịch nào. “Có đáng gửi chấm điểm?” chỉ dùng giá bạn nhập.",
    "Tự động đo dành cho thẻ đã lấy khỏi bao. Với thẻ full-art không có viền in, đường trong đi theo khung tranh nên kết quả chỉ để tham khảo."
   ],
   "privacy": "Việc đo diễn ra trên iPhone, không cần tài khoản. Ảnh chỉ rời khỏi máy khi bạn đồng ý: chia sẻ chỉnh sửa mặc định tắt, và nhập hàng loạt sẽ hỏi một lần trước khi tải lên, bạn có thể từ chối. Giá bạn nhập và Sổ gửi chấm chỉ lưu trên máy. Xem chính sách quyền riêng tư để biết chi tiết.",
@@ -280,6 +294,10 @@
     "a": "Tùy vào chất lượng ảnh và các đường bạn xác nhận. Chênh lệch rất nhỏ: với viền 3 mm mỗi bên, từ 50/50 lên 55/45 chỉ lệch 0,3 mm. CenterMint khớp viền vàng và bạc từng cạnh ở mức dưới điểm ảnh và đánh dấu đường chưa chắc chắn, nhưng không công bố một con số độ chính xác chung. Hãy kiểm tra đường được đánh dấu bằng kính lúp và chụp lại ảnh mờ hoặc bị lóa."
    },
    {
+    "q": "CenterMint có hiển thị độ rộng viền theo mm hoặc inch không?",
+    "a": "Có, miễn phí. Dưới mỗi tỉ lệ, ứng dụng hiển thị độ rộng từng viền theo mm hoặc inch (có thể tắt). Ứng dụng quy đổi theo kích thước thẻ nhận diện từ ảnh: 63 × 88 mm cho thẻ tiêu chuẩn, 2.5 × 3.5 inch cho thẻ thể thao và 59 × 86 mm cho thẻ nhỏ như Yu-Gi-Oh!. Bạn cũng có thể tự chọn kích thước trong Cài đặt."
+   },
+   {
     "q": "PSA 10 cần căn giữa thế nào?",
     "a": "Hướng dẫn Gem Mint 10 do PSA công bố là khoảng 55/45 hoặc tốt hơn ở mặt trước và 75/25 ở mặt sau. PSA 9 là khoảng 60/40 mặt trước và 90/10 mặt sau. BGS và CGC có thang riêng, một số con số chỉ áp dụng cho loại thẻ nhất định. Căn giữa chỉ là một tiêu chí, nên căn giữa tốt không bảo đảm điểm. Hãy xem trang chính thức trước khi gửi."
    },
@@ -288,8 +306,8 @@
     "a": "Với mỗi mức điểm: tiền lời thêm = (giá sau chấm − giá chưa chấm) × (1 − phí bán) − phí chấm điểm. Phí bán phải trả dù bán thẻ chưa chấm hay đã chấm, nên chỉ áp vào phần chênh lệch. Giá hòa vốn của mức điểm cao nhất = giá chưa chấm + phí chấm ÷ (1 − phí bán). Nếu cả mức thấp hơn một bậc (như PSA 9) vẫn lời thì kết luận là đáng gửi; nếu chỉ mức cao nhất mới lời thì phụ thuộc góc và bề mặt; nếu không mức nào lời, hoặc độ căn giữa không đạt mức có lời, thì không nên gửi. Ứng dụng không ước tính khả năng đạt 10."
    },
    {
-    "q": "Ứng dụng có tự tra giá eBay không?",
-    "a": "Không. Ứng dụng không kết nối eBay hay dịch vụ giá nào và không đoán giá. Bạn tự nhập giá đã bán gần đây, giá được lưu trên máy cho từng thẻ. Tại Nhật Bản có nút mở kết quả đã bán trên Mercari và Yahoo! Auctions theo tên và số thẻ."
+    "q": "Ứng dụng có tự tra giá thị trường không?",
+    "a": "Không. Ứng dụng không kết nối sàn giao dịch hay dịch vụ giá nào và không đoán giá. Bạn tự nhập giá đã bán gần đây, giá được lưu trên máy cho từng thẻ. Tại Nhật Bản có nút mở kết quả đã bán trên các ứng dụng mua bán và đấu giá lớn theo tên và số thẻ."
    },
    {
     "q": "Ứng dụng có kiểm tra góc, cạnh và bề mặt không?",
@@ -297,7 +315,7 @@
    },
    {
     "q": "Bản miễn phí và Pro khác nhau thế nào?",
-    "a": "Miễn phí: đo căn giữa độ phân giải đầy đủ, kính lúp, kiểm tra từng đường, so với chuẩn PSA/BGS/CGC, một lượt hàng loạt tối đa 5 thẻ và thử công cụ kiểm tra trước khi gửi chấm cho 1 thẻ. Pro: công cụ kiểm tra trước khi gửi chấm cho mọi thẻ, Sổ gửi chấm, quét hàng loạt, trợ lý quyết định kèm danh sách PDF, xuất CSV và 4K, cấu hình lưu sẵn và không quảng cáo."
+    "a": "Miễn phí: đo căn giữa ở độ phân giải đầy đủ, độ rộng viền theo mm hoặc inch, kính lúp, kiểm tra từng đường, so sánh với chuẩn PSA/BGS/CGC, phóng to góc và cạnh 3 thẻ mỗi tuần, một lần đo hàng loạt tối đa 5 thẻ mỗi tuần, và \"Có đáng gửi chấm điểm?\" với một thẻ tùy chọn. Pro thêm các công cụ trước khi gửi chấm cho mọi thẻ, sổ gửi chấm, đo hàng loạt, trợ lý quyết định kèm danh sách PDF, xuất CSV và 4K, cài đặt sẵn và không quảng cáo."
    },
    {
     "q": "CenterMint có liên kết với PSA, BGS hay CGC không?",

@@ -1,0 +1,24 @@
+{
+ "_about": "Merged after the 2.2 draft when RELEASES['2.2-photo-lookup'] (and '2.2') are True: the catalog's Scan a card entry. Switch on only if that entry ships in the live build.",
+ "jsonld": {
+  "0": {
+   "featureList": {
+    "18": "Chụp để tra giá trong danh mục: mở trang giá của thẻ từ một tấm ảnh"
+   }
+  }
+ },
+ "new": {
+  "v20": {
+   "0": {
+    "body": "Đo xong, CenterMint đọc tên, bộ và số thẻ từ ảnh, tìm thẻ trong danh mục và hiện giá ngay trên kết quả, không cần tự tìm. Khi chắc chắn, app tự nối thẻ; khi chưa chắc, app đưa vài thẻ gần đúng để bạn chạm chọn. Thẻ cùng số nhưng có nhiều bản in như bản thường, mirror holo và Master Ball holo được đổi bằng một lần chạm. Dùng cho thẻ Pokémon tiếng Nhật và tiếng Anh trong danh mục. Trong danh mục, Chụp để tra giá mở trang giá của thẻ thẳng từ ảnh, không cần đo."
+   }
+  }
+ },
+ "faq": {
+  "items": {
+   "11": {
+    "a": "Được. Trong CenterMint, đo xong là app đọc tên, bộ và số thẻ từ cùng tấm ảnh, tìm thẻ trong hơn 30.000 thẻ Nhật và hơn 28.000 thẻ tiếng Anh, rồi hiện giá ở Nhật, Mỹ và châu Âu trên kết quả. Khi chắc chắn, app tự nối thẻ; khi chưa chắc, app đưa vài thẻ để bạn chạm chọn. Nhận diện thẻ là miễn phí. Bạn cũng có thể chạm Chụp để tra giá trong danh mục để mở trang giá từ ảnh mà không cần đo. <a href=\"https://centermint.app/guides/scan-card-price/\">Cách nhận diện thẻ và xem giá từ ảnh (tiếng Anh)</a>"
+   }
+  }
+ }
+}

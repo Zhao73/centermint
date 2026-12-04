@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="{{ lang }}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ s.title }}</title><meta name="description" content="{{ s.description }}"><link rel="canonical" href="{{ url }}">
+<meta property="og:type" content="article"><meta property="og:title" content="{{ s.h1 }}"><meta property="og:description" content="{{ s.description }}"><meta property="og:url" content="{{ url }}">
+<meta name="apple-itunes-app" content="app-id=6760965068">
+{% for block in jsonld %}<script type="application/ld+json">{{ block }}</script>{% endfor %}</head>
+<body><header><a class="brand" href="{{ home }}">CenterMint</a><nav aria-label="{{ s.nav_label }}"><a href="{{ home }}">{{ s.nav[0] }}</a><a href="{{ links.standards }}">{{ s.nav[1] }}</a><a href="{{ url }}" aria-current="page">{{ s.crumb }}</a><a href="{{ links.calculator }}">{{ s.nav[2] }}</a></nav></header>
+<main id="content">
+<section><h1>{{ s.h1 }}</h1><p>{{ s.lede }}</p><p class="byline">{{ s.byline }}</p></section>
+<section><h2>{{ s.table_h }}</h2><p>{{ s.table_note }}</p>
+<div class="table-wrap"><table><thead><tr>{% for h in s.table_head %}<th scope="col">{{ h }}</th>{% endfor %}</tr></thead><tbody>
+{% for c in cards %}<tr><th scope="row"><a href="{{ c.href }}">{{ c.name }}</a></th><td class="num">{{ c.set_code }} {{ c.number }}</td><td>{{ c.set_name }}</td><td>{{ c.border_label }}</td></tr>{% endfor %}
+</tbody></table></div></section>
+<section><h2>{{ s.checklist_h }}</h2><ul>{% for item in s.checklist %}<li>{{ item }}</li>{% endfor %}</ul></section>
+<section><h2>{{ s.faq_h }}</h2>{% for f in s.faq %}<details><summary>{{ f.q }}</summary><p>{{ f.a }}</p></details>{% endfor %}</section>
+<section><h2>{{ s.more_h }}</h2><ul>{% for a in more %}<li><a href="{{ a.href }}">{{ a.text }}</a></li>{% endfor %}</ul><a class="cta" data-app-link href="{{ app_url }}">{{ s.cta }}</a></section>
+</main>
+<footer><a href="https://centermint.app/privacy">{{ s.foot[0] }}</a><a href="https://centermint.app/terms">{{ s.foot[1] }}</a><a href="mailto:qwe911291860@gmail.com">{{ s.foot[2] }}</a><p>© 2026 JIAPENG Zhao · CenterMint</p></footer></body></html>

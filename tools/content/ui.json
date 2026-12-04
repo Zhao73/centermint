@@ -20,7 +20,7 @@
   ],
   "step_of": "Step {n} of 5",
   "raw_only": "Raw cards only.",
-  "new_in": "New in version 1.9",
+  "new_in": "New in version 1.11",
   "f_share_title": "Share images",
   "f_batch_title": "Batch 2.0 and the decision assistant",
   "shot_alt": {
@@ -29,7 +29,9 @@
    "value": "Worth Grading? screen comparing selling raw with PSA 9 and PSA 10",
    "closeups": "Corner and edge close-ups cropped from the original photo",
    "ledger": "Submission Log with grading fees and returned grades",
-   "share": "Share image with the card photo and its centering"
+   "share": "Share image with the card photo and its centering",
+   "prices": "Catalog price screen with recent sales and a 30-day chart for a Japanese Pokémon card",
+   "styles": "Line style presets made for white-border, black-border and foil cards"
   },
   "closeups_caption": "Crops from the Charizard photo at full resolution: four corners, four edges. You judge the whitening; the app does not score it.",
   "closeup_labels": [
@@ -160,14 +162,14 @@
     "faq": "FAQ"
    },
    "features": {
-    "title": "CenterMint features: centering, line check, Worth Grading?, close-ups",
-    "description": "Everything CenterMint does on iPhone: centering from a photo, a guided line check with a loupe, Worth Grading? profit math, corner and edge close-ups, a Submission Log, share images and batch scanning.",
+    "title": "CenterMint features: centering, Pokémon card prices, Worth Grading?",
+    "description": "Everything CenterMint does on iPhone: centering from a photo, prices for Japanese and English Pokémon cards with alerts and a collection, Worth Grading? profit math, close-ups and a Submission Log.",
     "h1": "Features",
     "intro": "What the app does, screen by screen, and what it leaves to you."
    },
    "pricing": {
     "title": "CenterMint pricing: free, or Pro monthly or yearly",
-    "description": "CenterMint is free to download. CenterMint Pro is a monthly or yearly subscription; the yearly plan starts with a 1-week free trial. Prices by App Store region.",
+    "description": "CenterMint is free to download. Pro is a monthly or yearly subscription; the yearly plan starts with a 1-week free trial. Prices by App Store region.",
     "h1": "Pricing",
     "intro": "Measuring is free. Pro adds the tools for deciding what to send and keeping track of it.",
     "free_price": "Free",
@@ -187,15 +189,15 @@
     }
    },
    "guides": {
-    "title": "CenterMint guides: measure centering, full-art borders, worth grading, corners",
-    "description": "Free guides and tools for card collectors: measure centering on iPhone, find the inner border on a full-art card, work out whether a card is worth grading, and check corners and edges.",
+    "title": "CenterMint guides: centering standards, calculator, grading",
+    "description": "PSA, BGS and CGC centering standards by grade, a free centering calculator, how to measure on iPhone, full-art borders, worth grading and corner checks.",
     "h1": "Guides and tools",
     "intro": "Practical guides and free browser tools. Nothing to install.",
     "en_tag": "English"
    },
    "faq": {
     "title": "CenterMint FAQ: card centering, grading and the app",
-    "description": "Answers about CenterMint: sleeves and slabs, accuracy, PSA 10 centering, Worth Grading?, prices, corners and surface, Free and Pro, affiliation and privacy.",
+    "description": "Answers about CenterMint: sleeves and slabs, accuracy, PSA 10 centering, Worth Grading?, prices, corners and surface, Free and Pro, affiliation, privacy.",
     "h1": "Questions and answers",
     "intro": "About measuring centering, grading references and how the app handles your photos."
    },
@@ -230,7 +232,7 @@
   ],
   "step_of": "手順 {n} / 5",
   "raw_only": "自動測定は素体のカードだけ。",
-  "new_in": "バージョン 1.9 の新機能",
+  "new_in": "バージョン 1.11 の新機能",
   "f_share_title": "共有画像",
   "f_batch_title": "バッチ 2.0 と決策アシスタント",
   "shot_alt": {
@@ -239,7 +241,9 @@
    "value": "素体で売る場合と PSA 9・PSA 10 を比べる「鑑定に出す価値は？」の画面",
    "closeups": "元の写真から切り出した四隅・四辺の拡大",
    "ledger": "鑑定費用と戻ってきた評価を記録する鑑定記録",
-   "share": "カード写真とセンタリングを載せた共有画像"
+   "share": "カード写真とセンタリングを載せた共有画像",
+   "prices": "ポケカの最近の取引と30日間のグラフを表示する相場画面",
+   "styles": "白フチ・黒フチ・ホロ用の線のスタイル一覧"
   },
   "closeups_caption": "リザードンの写真から元の解像度で切り出した四隅と四辺。白欠けの判断はあなたの目で。アプリは採点しません。",
   "closeup_labels": [
@@ -370,8 +374,8 @@
     "faq": "よくある質問"
    },
    "features": {
-    "title": "CenterMint の機能：センタリング測定・線の確認・鑑定に出す価値は？・拡大",
-    "description": "CenterMint が iPhone でできること。写真からのセンタリング測定、拡大鏡で一本ずつ確認する線チェック、鑑定に出す価値の計算、四隅・四辺の拡大、鑑定記録、シェア画像、バッチ測定。",
+    "title": "CenterMint の機能：センタリング測定・ポケカ相場・鑑定に出す価値は？",
+    "description": "CenterMint が iPhone でできること。写真からのセンタリング測定、日本版・英語版ポケカの相場と値動き通知・コレクション、鑑定に出す価値の計算、四隅・四辺の拡大、鑑定記録、バッチ測定。",
     "h1": "機能",
     "intro": "アプリの画面ごとに、できることとあなたが判断することをまとめました。"
    },
@@ -394,8 +398,8 @@
     }
    },
    "guides": {
-    "title": "CenterMint ガイド：センタリングの測り方・フルアートの内枠・鑑定の損益・四隅の確認",
-    "description": "カードコレクター向けの無料ガイドとツール。iPhone でのセンタリングの測り方、フルアートカードの内枠の見分け方、鑑定に出す価値の計算、四隅・エッジの確認方法。",
+    "title": "CenterMint ガイド：センタリング基準・測り方・フルアートの内枠・鑑定の損益",
+    "description": "PSA・BGS・CGC のセンタリング基準一覧、無料のセンタリング計算機、iPhone での測り方、フルアートカードの内枠、鑑定に出す価値の計算、四隅・エッジの確認方法。",
     "h1": "ガイドとツール",
     "intro": "実用的なガイドと、ブラウザで使える無料ツール。インストールは不要です。",
     "en_tag": "英語"
@@ -437,7 +441,7 @@
   ],
   "step_of": "第 {n} 步，共 5 步",
   "raw_only": "自动测量只支持裸卡。",
-  "new_in": "1.9 版新功能",
+  "new_in": "1.11 版新功能",
   "f_share_title": "分享图",
   "f_batch_title": "批量 2.0 与决策助手",
   "shot_alt": {
@@ -446,7 +450,9 @@
    "value": "「值不值得送评」页面：对比直接卖裸卡、PSA 9 和 PSA 10",
    "closeups": "从原照片裁出的四角四边特写",
    "ledger": "送评账本：送评费和回来的分数",
-   "share": "带卡牌照片和居中比例的分享图"
+   "share": "带卡牌照片和居中比例的分享图",
+   "prices": "日版宝可梦卡的最近成交价和 30 天走势",
+   "styles": "白边卡、黑边卡、闪卡专用的线条样式"
   },
   "closeups_caption": "从喷火龙照片按原清晰度裁出的四个角和四条边。白边要你自己判断，App 不打分。",
   "closeup_labels": [
@@ -577,8 +583,8 @@
     "faq": "常见问题"
    },
    "features": {
-    "title": "CenterMint 功能：居中测量、逐条对线、值不值得送评、四角特写",
-    "description": "CenterMint 在 iPhone 上能做什么：照片测居中、放大镜逐条对线、值不值得送评的算账、四角四边特写、送评账本、分享图和批量扫描。",
+    "title": "CenterMint 功能：居中测量、宝可梦卡牌价格、值不值得送评",
+    "description": "CenterMint 在 iPhone 上能做什么：照片测居中、日版和英文版宝可梦卡牌行情与价格提醒、收藏估值、值不值得送评的算账、四角四边特写、送评账本和批量扫描。",
     "h1": "功能",
     "intro": "按 App 的画面逐一说明它做什么、哪些要你自己判断。"
    },
@@ -644,7 +650,7 @@
   ],
   "step_of": "第 {n} 步，共 5 步",
   "raw_only": "自動測量只支援裸卡。",
-  "new_in": "1.9 版新功能",
+  "new_in": "1.11 版新功能",
   "f_share_title": "分享圖",
   "f_batch_title": "批次 2.0 與決策助手",
   "shot_alt": {
@@ -653,7 +659,9 @@
    "value": "「值不值得送鑑」頁面：比較直接賣裸卡、PSA 9 與 PSA 10",
    "closeups": "從原照片裁出的四角四邊特寫",
    "ledger": "送鑑帳本：送鑑費與回來的分數",
-   "share": "附卡牌照片與置中比例的分享圖"
+   "share": "附卡牌照片與置中比例的分享圖",
+   "prices": "日版寶可夢卡圖鑑價格頁，顯示最近成交價與 30 天走勢",
+   "styles": "白邊卡、黑邊卡、閃卡專用的線條樣式"
   },
   "closeups_caption": "從噴火龍照片依原解析度裁出的四個角與四條邊。白邊要你自己判斷，App 不評分。",
   "closeup_labels": [
@@ -784,8 +792,8 @@
     "faq": "常見問題"
    },
    "features": {
-    "title": "CenterMint 功能：置中測量、逐條對線、值不值得送鑑、四角特寫",
-    "description": "CenterMint 在 iPhone 上能做什麼：照片測置中、放大鏡逐條對線、值不值得送鑑的試算、四角四邊特寫、送鑑帳本、分享圖與批次掃描。",
+    "title": "CenterMint 功能：置中測量、寶可夢卡牌行情、值不值得送鑑",
+    "description": "CenterMint 在 iPhone 上能做什麼：照片測置中、日版與英文版寶可夢卡牌行情與價格提醒、收藏估值、值不值得送鑑的試算、四角四邊特寫、送鑑帳本與批次掃描。",
     "h1": "功能",
     "intro": "依 App 的畫面逐一說明它做什麼、哪些要你自己判斷。"
    },
@@ -852,7 +860,7 @@
   ],
   "step_of": "{n} / 5 단계",
   "raw_only": "자동 측정은 슬리브 없는 카드만 됩니다.",
-  "new_in": "버전 1.9 새 기능",
+  "new_in": "버전 1.11 새 기능",
   "f_share_title": "공유 이미지",
   "f_batch_title": "일괄 2.0과 결정 도우미",
   "shot_alt": {
@@ -861,7 +869,9 @@
    "value": "그대로 팔 때와 PSA 9·PSA 10을 비교하는 ‘그레이딩할 가치가 있을까?’ 화면",
    "closeups": "원본 사진에서 잘라 낸 모서리·가장자리 확대",
    "ledger": "그레이딩 비용과 돌아온 등급을 기록하는 그레이딩 기록",
-   "share": "카드 사진과 센터링을 담은 공유 이미지"
+   "share": "카드 사진과 센터링을 담은 공유 이미지",
+   "prices": "일본판 포켓몬 카드 시세 화면: 최근 거래 가격과 30일 그래프",
+   "styles": "백선, 흑선, 홀로 카드용 선 스타일 모음"
   },
   "closeups_caption": "리자몽 사진에서 원래 해상도로 잘라 낸 네 모서리와 네 가장자리입니다. 화이트닝은 직접 판단하세요. 앱은 점수를 매기지 않습니다.",
   "closeup_labels": [
@@ -992,8 +1002,8 @@
     "faq": "자주 묻는 질문"
    },
    "features": {
-    "title": "CenterMint 기능: 센터링 측정, 선 확인, 그레이딩할 가치가 있을까?, 확대",
-    "description": "CenterMint가 iPhone에서 하는 일: 사진으로 센터링 측정, 확대경으로 선 하나씩 확인, 그레이딩 손익 계산, 모서리·가장자리 확대, 그레이딩 기록, 공유 이미지와 일괄 스캔.",
+    "title": "CenterMint 기능: 센터링 측정, 포켓몬 카드 시세, 그레이딩 손익",
+    "description": "CenterMint가 iPhone에서 하는 일: 사진으로 센터링 측정, 일본판·영어판 포켓몬 카드 시세와 가격 알림·컬렉션, 그레이딩 손익 계산, 모서리·가장자리 확대, 그레이딩 기록, 일괄 스캔.",
     "h1": "기능",
     "intro": "앱 화면별로 앱이 하는 일과 직접 판단할 일을 정리했습니다."
    },
@@ -1059,7 +1069,7 @@
   ],
   "step_of": "Bước {n} / 5",
   "raw_only": "Chỉ đo tự động thẻ trần.",
-  "new_in": "Mới trong phiên bản 1.9",
+  "new_in": "Mới trong phiên bản 1.11",
   "f_share_title": "Ảnh chia sẻ",
   "f_batch_title": "Hàng loạt 2.0 và trợ lý quyết định",
   "shot_alt": {
@@ -1068,7 +1078,9 @@
    "value": "Màn hình Có đáng gửi chấm điểm? so sánh bán thẻ trần với PSA 9 và PSA 10",
    "closeups": "Ảnh phóng to góc và cạnh cắt từ ảnh gốc",
    "ledger": "Sổ gửi chấm với phí chấm điểm và điểm nhận về",
-   "share": "Ảnh chia sẻ có ảnh thẻ và độ căn giữa"
+   "share": "Ảnh chia sẻ có ảnh thẻ và độ căn giữa",
+   "prices": "Màn hình giá thẻ Pokémon Nhật: giao dịch gần đây và biểu đồ 30 ngày",
+   "styles": "Kiểu đường kẻ dành cho thẻ viền trắng, viền đen và thẻ foil"
   },
   "closeups_caption": "Cắt từ ảnh Charizard ở độ phân giải gốc: bốn góc, bốn cạnh. Bạn tự đánh giá vết trắng; ứng dụng không chấm điểm.",
   "closeup_labels": [
@@ -1199,8 +1211,8 @@
     "faq": "Hỏi đáp"
    },
    "features": {
-    "title": "Tính năng CenterMint: đo căn giữa, kiểm tra từng đường, có đáng gửi chấm điểm?, phóng to",
-    "description": "CenterMint làm gì trên iPhone: đo căn giữa từ ảnh, kiểm tra từng đường bằng kính lúp, tính lời lỗ khi gửi chấm, phóng to góc và cạnh, sổ gửi chấm, ảnh chia sẻ và quét hàng loạt.",
+    "title": "Tính năng CenterMint: đo căn giữa, giá thẻ Pokémon, có nên gửi chấm",
+    "description": "CenterMint trên iPhone: đo căn giữa từ ảnh, giá thẻ Pokémon bản Nhật và bản tiếng Anh kèm báo giá và bộ sưu tập, tính lời lỗ khi gửi chấm, phóng to góc và cạnh, sổ gửi chấm.",
     "h1": "Tính năng",
     "intro": "Từng màn hình của ứng dụng: nó làm gì và điều gì do bạn quyết định."
    },
@@ -1223,15 +1235,15 @@
     }
    },
    "guides": {
-    "title": "Hướng dẫn CenterMint: đo căn giữa, viền trong thẻ full-art, có đáng gửi chấm, kiểm tra góc",
-    "description": "Hướng dẫn và công cụ miễn phí cho người sưu tầm thẻ: đo căn giữa trên iPhone, tìm viền trong của thẻ full-art, tính xem thẻ có đáng gửi chấm và kiểm tra góc, cạnh.",
+    "title": "Hướng dẫn CenterMint: đo căn giữa, viền full-art, góc thẻ",
+    "description": "Hướng dẫn và công cụ miễn phí: đo căn giữa trên iPhone, tìm viền trong của thẻ full-art, tính xem thẻ có đáng gửi chấm và kiểm tra góc, cạnh.",
     "h1": "Hướng dẫn và công cụ",
     "intro": "Hướng dẫn thực tế và công cụ miễn phí chạy ngay trong trình duyệt, không cần cài đặt.",
     "en_tag": "Tiếng Anh"
    },
    "faq": {
     "title": "Hỏi đáp CenterMint: căn giữa thẻ, chấm điểm và ứng dụng",
-    "description": "Giải đáp về bọc thẻ và hộp chấm điểm, độ chính xác, căn giữa cho PSA 10, Có đáng gửi chấm điểm?, giá thị trường, góc và bề mặt, Miễn phí và Pro, liên kết và quyền riêng tư.",
+    "description": "Giải đáp về bọc thẻ và hộp chấm điểm, độ chính xác, căn giữa cho PSA 10, Có đáng gửi chấm điểm?, giá thị trường, Miễn phí và Pro, quyền riêng tư.",
     "h1": "Hỏi đáp",
     "intro": "Về cách đo căn giữa, các mức tham chiếu chấm điểm và cách ứng dụng xử lý ảnh của bạn."
    },
@@ -1266,7 +1278,7 @@
   ],
   "step_of": "Schritt {n} von 5",
   "raw_only": "Automatisch nur bei Karten ohne Hülle.",
-  "new_in": "Neu in Version 1.9",
+  "new_in": "Neu in Version 1.11",
   "f_share_title": "Bilder zum Teilen",
   "f_batch_title": "Batch 2.0 und Entscheidungsassistent",
   "shot_alt": {
@@ -1275,7 +1287,9 @@
    "value": "Worth Grading?: Verkauf ohne Grading im Vergleich zu PSA 9 und PSA 10",
    "closeups": "Nahaufnahmen von Ecken und Kanten aus dem Originalfoto",
    "ledger": "Submission Log mit Grading-Gebühren und zurückgekommenen Noten",
-   "share": "Bild zum Teilen mit Kartenfoto und Zentrierung"
+   "share": "Bild zum Teilen mit Kartenfoto und Zentrierung",
+   "prices": "Preisansicht für japanische Pokémon-Karten mit letzten Verkäufen und 30-Tage-Diagramm",
+   "styles": "Linienstil-Vorgaben für Karten mit weißem Rand, schwarzem Rand und Folie"
   },
   "closeups_caption": "Ausschnitte aus dem Glurak-Foto in voller Auflösung: vier Ecken, vier Kanten. Weiße Stellen beurteilst du selbst; die App vergibt keine Note.",
   "closeup_labels": [
@@ -1406,13 +1420,13 @@
     "faq": "FAQ"
    },
    "features": {
-    "title": "CenterMint-Funktionen: Zentrierung, Linienprüfung, Worth Grading?, Close-ups",
-    "description": "Was CenterMint auf dem iPhone kann: Zentrierung aus einem Foto, geführte Linienprüfung mit Lupe, Worth Grading? als Gewinnrechnung, Close-ups von Ecken und Kanten, Submission Log, Share-Bilder und Batch-Scans.",
+    "title": "CenterMint-Funktionen: Zentrierung, Pokémon-Kartenpreise, Worth Grading?",
+    "description": "Was CenterMint auf dem iPhone kann: Zentrierung aus einem Foto, Preise für japanische und englische Pokémon-Karten mit Preisalarm und Sammlung, Worth Grading? als Gewinnrechnung, Close-ups von Ecken und Kanten.",
     "h1": "Funktionen",
     "intro": "Was die App Bildschirm für Bildschirm macht – und was sie dir überlässt."
    },
    "pricing": {
-    "title": "CenterMint-Preise: kostenlos oder Pro im Monats- oder Jahresabo",
+    "title": "CenterMint-Preise: gratis oder Pro im Monats- oder Jahresabo",
     "description": "CenterMint ist kostenlos. CenterMint Pro ist ein Monats- oder Jahresabo; das Jahresabo beginnt mit 1 Woche Gratistest. Preise je App-Store-Region.",
     "h1": "Preise",
     "intro": "Messen ist kostenlos. Pro bringt die Werkzeuge, um zu entscheiden, was du einschickst, und den Überblick zu behalten.",
@@ -1430,15 +1444,15 @@
     }
    },
    "guides": {
-    "title": "CenterMint-Ratgeber: Zentrierung messen, Full-Art-Rand, Grading-Rechnung, Ecken prüfen",
-    "description": "Kostenlose Ratgeber und Tools für Kartensammler: Zentrierung mit dem iPhone messen, den Innenrand von Full-Art-Karten finden, ausrechnen, ob sich das Grading lohnt, und Ecken und Kanten prüfen. Auf Englisch.",
+    "title": "CenterMint-Ratgeber: Zentrierung nach PSA, BGS, CGC und Rechner",
+    "description": "Zentrierungstabelle für PSA, BGS und CGC, kostenloser Zentrierungsrechner, dazu Ratgeber auf Englisch: Messen per iPhone, Full-Art-Rand, Grading-Rechnung, Ecken.",
     "h1": "Ratgeber und Tools",
-    "intro": "Praktische Ratgeber und kostenlose Tools im Browser. Die Ratgeber gibt es bisher auf Englisch.",
+    "intro": "Die Zentrierungstabelle und der Rechner sind auf Deutsch, die übrigen Ratgeber bisher auf Englisch.",
     "en_tag": "Englisch"
    },
    "faq": {
     "title": "CenterMint FAQ: Kartenzentrierung, Grading und die App",
-    "description": "Antworten zu Hüllen und Slabs, Genauigkeit, PSA-10-Zentrierung, Worth Grading?, Marktpreisen, Ecken und Oberfläche, Kostenlos und Pro, Verbindungen zu Grading-Firmen und Datenschutz.",
+    "description": "Antworten zu Hüllen und Slabs, Genauigkeit, PSA-10-Zentrierung, Worth Grading?, Marktpreisen, Ecken und Oberfläche, Kostenlos und Pro und Datenschutz.",
     "h1": "Fragen und Antworten",
     "intro": "Zum Messen der Zentrierung, zu Grading-Richtlinien und zum Umgang mit deinen Fotos."
    },
@@ -1473,7 +1487,7 @@
   ],
   "step_of": "Étape {n} sur 5",
   "raw_only": "Mesure automatique sur carte nue uniquement.",
-  "new_in": "Nouveau dans la version 1.9",
+  "new_in": "Nouveau dans la version 1.11",
   "f_share_title": "Images à partager",
   "f_batch_title": "Batch 2.0 et assistant de décision",
   "shot_alt": {
@@ -1482,7 +1496,9 @@
    "value": "Écran Worth Grading? comparant la vente brute avec PSA 9 et PSA 10",
    "closeups": "Gros plans des coins et des bords recadrés dans la photo d’origine",
    "ledger": "Submission Log avec les frais de gradation et les notes reçues",
-   "share": "Image à partager avec la photo de la carte et son centrage"
+   "share": "Image à partager avec la photo de la carte et son centrage",
+   "prices": "Écran des prix de cartes Pokémon japonaises avec ventes récentes et graphique sur 30 jours",
+   "styles": "Styles de lignes pour cartes à bordure blanche, noire et foil"
   },
   "closeups_caption": "Recadrages en pleine résolution de la photo de Dracaufeu : quatre coins, quatre bords. Vous jugez le blanchiment ; l’app ne note rien.",
   "closeup_labels": [
@@ -1613,14 +1629,14 @@
     "faq": "FAQ"
    },
    "features": {
-    "title": "Fonctions de CenterMint : centrage, vérification des lignes, Worth Grading?, gros plans",
-    "description": "Ce que fait CenterMint sur iPhone : centrage à partir d’une photo, vérification guidée des lignes à la loupe, calcul Worth Grading?, gros plans des coins et des bords, Submission Log, images à partager et scan par lots.",
+    "title": "Fonctions de CenterMint : centrage, prix des cartes Pokémon, Worth Grading?",
+    "description": "Ce que fait CenterMint sur iPhone : centrage depuis une photo, prix des cartes Pokémon japonaises et anglaises avec alertes et collection, calcul Worth Grading?, gros plans des coins et bords.",
     "h1": "Fonctions",
     "intro": "Ce que fait l’app, écran par écran, et ce qu’elle vous laisse décider."
    },
    "pricing": {
     "title": "Tarifs CenterMint : gratuit, ou Pro au mois ou à l’année",
-    "description": "CenterMint est gratuit. CenterMint Pro est un abonnement mensuel ou annuel ; l’abonnement annuel commence par 1 semaine d’essai gratuit. Prix par région de l’App Store.",
+    "description": "CenterMint est gratuit. Pro est un abonnement mensuel ou annuel ; l’annuel commence par 1 semaine d’essai gratuit. Prix par région de l’App Store.",
     "h1": "Tarifs",
     "intro": "Mesurer est gratuit. Pro ajoute les outils pour décider quoi envoyer et suivre vos envois.",
     "free_price": "Gratuit",
@@ -1637,15 +1653,15 @@
     }
    },
    "guides": {
-    "title": "Guides CenterMint : mesurer le centrage, bordure des full-art, rentabilité du grading, coins",
-    "description": "Guides et outils gratuits pour collectionneurs : mesurer le centrage sur iPhone, trouver la bordure intérieure d’une carte full-art, calculer si le grading est rentable et vérifier coins et bords. En anglais.",
+    "title": "Guides CenterMint : normes de centrage PSA, BGS, CGC et calculateur",
+    "description": "Tableau de centrage PSA, BGS et CGC, calculateur de centrage gratuit et guides en anglais : mesure sur iPhone, bordure full-art, rentabilité du grading, coins.",
     "h1": "Guides et outils",
-    "intro": "Des guides pratiques et des outils gratuits dans le navigateur. Les guides sont pour l’instant en anglais.",
+    "intro": "Le tableau de centrage et le calculateur sont en français ; les autres guides sont pour l’instant en anglais.",
     "en_tag": "anglais"
    },
    "faq": {
     "title": "FAQ CenterMint : centrage des cartes, grading et l’app",
-    "description": "Réponses sur les sleeves et slabs, la précision, le centrage pour un PSA 10, Worth Grading?, les prix du marché, coins et surface, Gratuit et Pro, les liens avec les sociétés de grading et la confidentialité.",
+    "description": "Réponses sur sleeves et slabs, précision, centrage pour un PSA 10, Worth Grading?, prix du marché, coins et surface, Gratuit et Pro, confidentialité.",
     "h1": "Questions et réponses",
     "intro": "Sur la mesure du centrage, les références de grading et la façon dont l’app traite vos photos."
    },
@@ -1680,7 +1696,7 @@
   ],
   "step_of": "Paso {n} de 5",
   "raw_only": "Medición automática solo con cartas sin funda.",
-  "new_in": "Novedades de la versión 1.9",
+  "new_in": "Novedades de la versión 1.11",
   "f_share_title": "Imágenes para compartir",
   "f_batch_title": "Lote 2.0 y asistente de decisión",
   "shot_alt": {
@@ -1689,7 +1705,9 @@
    "value": "Pantalla Worth Grading? que compara vender sin gradear con PSA 9 y PSA 10",
    "closeups": "Primeros planos de esquinas y bordes recortados de la foto original",
    "ledger": "Submission Log con tarifas de gradeo y notas recibidas",
-   "share": "Imagen para compartir con la foto de la carta y su centrado"
+   "share": "Imagen para compartir con la foto de la carta y su centrado",
+   "prices": "Pantalla de precios de cartas Pokémon japonesas con ventas recientes y gráfico de 30 días",
+   "styles": "Estilos de línea para cartas de borde blanco, borde negro y foil"
   },
   "closeups_caption": "Recortes a resolución completa de la foto de Charizard: cuatro esquinas, cuatro bordes. El blanqueado lo juzgas tú; la app no lo puntúa.",
   "closeup_labels": [
@@ -1820,8 +1838,8 @@
     "faq": "Preguntas"
    },
    "features": {
-    "title": "Funciones de CenterMint: centrado, revisión de líneas, Worth Grading?, primeros planos",
-    "description": "Lo que hace CenterMint en iPhone: centrado a partir de una foto, revisión guiada de líneas con lupa, cálculo Worth Grading?, primeros planos de esquinas y bordes, Submission Log, imágenes para compartir y escaneo por lotes.",
+    "title": "Funciones de CenterMint: centrado, precios de cartas Pokémon, Worth Grading?",
+    "description": "Lo que hace CenterMint en iPhone: centrado a partir de una foto, precios de cartas Pokémon japonesas e inglesas con alertas y colección, cálculo Worth Grading?, primeros planos de esquinas y bordes.",
     "h1": "Funciones",
     "intro": "Lo que hace la app, pantalla por pantalla, y lo que deja en tus manos."
    },
@@ -1845,15 +1863,15 @@
     }
    },
    "guides": {
-    "title": "Guías de CenterMint: medir el centrado, borde de cartas full-art, si compensa el grading, esquinas",
-    "description": "Guías y herramientas gratis para coleccionistas: medir el centrado con el iPhone, encontrar el borde interior de una carta full-art, calcular si compensa el grading y revisar esquinas y bordes. En inglés.",
+    "title": "Guías de CenterMint: centrado PSA, BGS y CGC y calculadora",
+    "description": "Tabla de centrado de PSA, BGS y CGC, calculadora de centrado gratis y guías en inglés: medir con el iPhone, borde full-art, si compensa el grading, esquinas.",
     "h1": "Guías y herramientas",
-    "intro": "Guías prácticas y herramientas gratis en el navegador. Por ahora las guías están en inglés.",
+    "intro": "La tabla de centrado y la calculadora están en español; por ahora las demás guías están en inglés.",
     "en_tag": "inglés"
    },
    "faq": {
-    "title": "Preguntas frecuentes de CenterMint: centrado, grading y la app",
-    "description": "Respuestas sobre fundas y slabs, precisión, centrado para un PSA 10, Worth Grading?, precios de mercado, esquinas y superficie, Gratis y Pro, relación con las empresas de grading y privacidad.",
+    "title": "Preguntas frecuentes de CenterMint: centrado y grading",
+    "description": "Respuestas sobre fundas y slabs, precisión, centrado para un PSA 10, Worth Grading?, precios de mercado, esquinas y superficie, Gratis y Pro, y privacidad.",
     "h1": "Preguntas y respuestas",
     "intro": "Sobre cómo medir el centrado, las referencias de grading y cómo trata la app tus fotos."
    },
@@ -1888,7 +1906,7 @@
   ],
   "step_of": "Passo {n} di 5",
   "raw_only": "Misura automatica solo su carte senza bustina.",
-  "new_in": "Novità della versione 1.9",
+  "new_in": "Novità della versione 1.11",
   "f_share_title": "Immagini da condividere",
   "f_batch_title": "Batch 2.0 e assistente decisionale",
   "shot_alt": {
@@ -1897,7 +1915,9 @@
    "value": "Schermata Worth Grading? che confronta la vendita raw con PSA 9 e PSA 10",
    "closeups": "Primi piani di angoli e bordi ritagliati dalla foto originale",
    "ledger": "Submission Log con costi di gradazione e voti ricevuti",
-   "share": "Immagine da condividere con la foto della carta e la centratura"
+   "share": "Immagine da condividere con la foto della carta e la centratura",
+   "prices": "Schermata dei prezzi delle carte Pokémon giapponesi con vendite recenti e grafico a 30 giorni",
+   "styles": "Stili di linea per carte con bordo bianco, bordo nero e foil"
   },
   "closeups_caption": "Ritagli a piena risoluzione della foto di Charizard: quattro angoli, quattro bordi. Lo sbiancamento lo giudichi tu; l’app non dà voti.",
   "closeup_labels": [
@@ -2028,14 +2048,14 @@
     "faq": "FAQ"
    },
    "features": {
-    "title": "Funzioni di CenterMint: centratura, controllo delle linee, Worth Grading?, primi piani",
-    "description": "Cosa fa CenterMint su iPhone: centratura da una foto, controllo guidato delle linee con la lente, calcolo Worth Grading?, primi piani di angoli e bordi, Submission Log, immagini da condividere e scansione in serie.",
+    "title": "Funzioni di CenterMint: centratura, prezzi carte Pokémon, Worth Grading?",
+    "description": "Cosa fa CenterMint su iPhone: centratura da una foto, prezzi delle carte Pokémon giapponesi e inglesi con avvisi e collezione, calcolo Worth Grading?, primi piani di angoli e bordi.",
     "h1": "Funzioni",
     "intro": "Cosa fa l’app, schermata per schermata, e cosa lascia decidere a te."
    },
    "pricing": {
     "title": "Prezzi di CenterMint: gratis, o Pro mensile o annuale",
-    "description": "CenterMint è gratis. CenterMint Pro è un abbonamento mensile o annuale; l’annuale inizia con 1 settimana di prova gratuita. Prezzi per regione dell’App Store.",
+    "description": "CenterMint è gratis. Pro è un abbonamento mensile o annuale; l’annuale inizia con 1 settimana di prova gratuita. Prezzi per regione dell’App Store.",
     "h1": "Prezzi",
     "intro": "Misurare è gratis. Pro aggiunge gli strumenti per decidere cosa inviare e tenere traccia degli invii.",
     "free_price": "Gratis",
@@ -2052,15 +2072,15 @@
     }
    },
    "guides": {
-    "title": "Guide di CenterMint: misurare la centratura, bordo delle full-art, conviene gradare, angoli",
-    "description": "Guide e strumenti gratuiti per collezionisti: misurare la centratura con l’iPhone, trovare il bordo interno di una carta full-art, calcolare se conviene gradare e controllare angoli e bordi. In inglese.",
+    "title": "Guide di CenterMint: centratura PSA, BGS e CGC e calcolatore",
+    "description": "Tabella di centratura PSA, BGS e CGC, calcolatore di centratura gratuito e guide in inglese: misura con l’iPhone, bordo full-art, se conviene gradare, angoli.",
     "h1": "Guide e strumenti",
-    "intro": "Guide pratiche e strumenti gratuiti nel browser. Per ora le guide sono in inglese.",
+    "intro": "La tabella di centratura e il calcolatore sono in italiano; per ora le altre guide sono in inglese.",
     "en_tag": "inglese"
    },
    "faq": {
     "title": "FAQ di CenterMint: centratura delle carte, grading e l’app",
-    "description": "Risposte su bustine e slab, precisione, centratura per un PSA 10, Worth Grading?, prezzi di mercato, angoli e superficie, Gratis e Pro, rapporti con le società di grading e privacy.",
+    "description": "Risposte su bustine e slab, precisione, centratura per un PSA 10, Worth Grading?, prezzi di mercato, angoli e superficie, Gratis e Pro, e privacy.",
     "h1": "Domande e risposte",
     "intro": "Su come misurare la centratura, i riferimenti di grading e come l’app tratta le tue foto."
    },
@@ -2095,7 +2115,7 @@
   ],
   "step_of": "Passo {n} de 5",
   "raw_only": "Medição automática só com carta sem sleeve.",
-  "new_in": "Novidades da versão 1.9",
+  "new_in": "Novidades da versão 1.11",
   "f_share_title": "Imagens para compartilhar",
   "f_batch_title": "Lote 2.0 e assistente de decisão",
   "shot_alt": {
@@ -2104,7 +2124,9 @@
    "value": "Tela Worth Grading? comparando vender raw com PSA 9 e PSA 10",
    "closeups": "Close-ups de cantos e bordas recortados da foto original",
    "ledger": "Submission Log com taxas de graduação e notas recebidas",
-   "share": "Imagem para compartilhar com a foto da carta e a centralização"
+   "share": "Imagem para compartilhar com a foto da carta e a centralização",
+   "prices": "Tela de preços de cartas Pokémon japonesas com vendas recentes e gráfico de 30 dias",
+   "styles": "Estilos de linha para cartas de borda branca, borda preta e foil"
   },
   "closeups_caption": "Recortes em resolução total da foto do Charizard: quatro cantos, quatro bordas. Você avalia o desgaste branco; o app não dá nota.",
   "closeup_labels": [
@@ -2235,8 +2257,8 @@
     "faq": "Perguntas"
    },
    "features": {
-    "title": "Recursos do CenterMint: centralização, conferência de linhas, Worth Grading?, close-ups",
-    "description": "O que o CenterMint faz no iPhone: centralização a partir de uma foto, conferência guiada das linhas com lupa, conta do Worth Grading?, close-ups de cantos e bordas, Submission Log, imagens para compartilhar e escaneamento em lote.",
+    "title": "Recursos do CenterMint: centralização, preços de cartas Pokémon, Worth Grading?",
+    "description": "O que o CenterMint faz no iPhone: centralização por foto, preços de cartas Pokémon japonesas e em inglês com alertas e coleção, conta do Worth Grading?, close-ups de cantos e bordas.",
     "h1": "Recursos",
     "intro": "O que o app faz, tela por tela, e o que fica por sua conta."
    },
@@ -2259,15 +2281,15 @@
     }
    },
    "guides": {
-    "title": "Guias do CenterMint: medir a centralização, borda de cartas full-art, vale graduar, cantos",
-    "description": "Guias e ferramentas grátis para colecionadores: medir a centralização no iPhone, achar a borda interna de uma carta full-art, calcular se vale graduar e conferir cantos e bordas. Em inglês.",
+    "title": "Guias do CenterMint: centralização, borda full-art, cantos",
+    "description": "Guias e ferramentas grátis: centralização no iPhone, borda interna de cartas full-art, se vale graduar, cantos e bordas. Em inglês.",
     "h1": "Guias e ferramentas",
     "intro": "Guias práticos e ferramentas grátis no navegador. Por enquanto os guias estão em inglês.",
     "en_tag": "inglês"
    },
    "faq": {
-    "title": "Perguntas frequentes do CenterMint: centralização, graduação e o app",
-    "description": "Respostas sobre sleeves e slabs, precisão, centralização para um PSA 10, Worth Grading?, preços de mercado, cantos e superfície, Grátis e Pro, relação com as empresas de graduação e privacidade.",
+    "title": "Perguntas frequentes do CenterMint: centralização e o app",
+    "description": "Respostas sobre sleeves e slabs, precisão, centralização para PSA 10, Worth Grading?, preços de mercado, cantos e superfície, Grátis e Pro, privacidade.",
     "h1": "Perguntas e respostas",
     "intro": "Sobre como medir a centralização, as referências de graduação e como o app trata suas fotos."
    },

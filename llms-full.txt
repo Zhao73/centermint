@@ -1,0 +1,208 @@
+# CenterMint: full reference
+
+> CenterMint is an iPhone app for trading-card and sports-card collectors. It measures left/right and top/bottom centering from a photo of a raw card and compares the result with the published PSA, BGS and CGC centering references. For Pokémon cards, the same photo tells you which card it is and what it sells for in Japan, the US and Europe (30,000+ Japanese and 28,000+ English cards), so you can decide before you pay to grade. It is an independent tool: it measures centering only and does not predict a full grade.
+
+Short summary: https://centermint.app/llms.txt · App Store: https://apps.apple.com/app/id6760965068 · Generated 2026-12-04.
+
+## Card centering standards (PSA, BGS, CGC)
+
+Short answer: a PSA 10 (Gem Mint) needs front centering of about 55/45 or better and back centering of 75/25 or better. PSA 9 allows about 60/40 on the front and 90/10 on the back. CGC Gem Mint 10 uses the same 55/45 and 75/25, and CGC Pristine 10 needs 50/50. BGS is stricter: Gem Mint 9.5 needs 50/50 one way and 55/45 the other on the front, and Pristine 10 needs 50/50 all round.
+
+Figures copied from the official grading scales, checked 2026-12-04: PSA https://www.psacard.com/gradingstandards · Beckett https://www.beckett.com/grading/scale · CGC https://www.cgccards.com/card-grading/grading-scale/. Grading companies change their pages; the official page wins. Centering is one of several criteria and meeting a figure does not guarantee a grade.
+
+### PSA
+
+| Grade | Front | Back |
+|---|---|---|
+| GEM-MT 10 | approximately 55/45 | 75/25 |
+| MINT 9 | approximately 60/40 | 90/10 |
+| NM-MT 8 | approximately 65/35 | 90/10 |
+| NM 7 | approximately 70/30 | 90/10 |
+| EX-MT 6 | 80/20 | 90/10 |
+| EX 5 | 85/15 | 90/10 |
+| VG-EX 4 | 85/15 | 90/10 |
+| VG 3 | 90/10 | 90/10 |
+| GOOD 2 | 90/10 | 90/10 |
+| FR 1.5 | approximately 90/10 | approximately 90/10 |
+
+PSA writes “approximately” for grades 10 to 7 and 1.5. It also says eye appeal can move a borderline card either way: a card that technically measures within a grade can be held back, and in rare cases a slightly off-centre card with very strong other qualities can reach the unqualified grade. A card that misses the centering for its grade can receive an OC (off-center) qualifier. Older copies of PSA’s page gave the Gem Mint 10 front as “55/45 to 60/40”; the current page says approximately 55/45.
+
+### BGS (Beckett)
+
+| Grade | Front | Back |
+|---|---|---|
+| Pristine 10 | 50/50 | 60/40 |
+| Gem Mint 9.5 | 50/50 one way, 55/45 the other | 60/40 |
+| Mint 9 | 55/45 | 70/30 |
+| Near Mint/Mint 8 | 60/40 | 80/20 |
+| Near Mint 7 | 65/35 | 90/10 |
+| Excellent Mint 6 | 70/30 | 95/5 |
+| Excellent 5 | 75/25 | 95/5 |
+| Very Good/Excellent 4 | 80/20 | 100/0 |
+| Very Good 3 | 85/15 | 100/0 |
+| Good 2 | 90/10 | 100/0 or off-cut |
+
+Beckett applies the front figures in both directions (left/right and top/bottom) and grades centering as one of four subgrades, with corners, edges and surface.
+
+### CGC Cards
+
+| Grade | Front | Back |
+|---|---|---|
+| Pristine 10 | 50/50 | not stated |
+| Gem Mint 10 | approximately 55/45 | 75/25 |
+| Mint 9 | 60/40 (sports and non-sports cards) | 90/10 (sports and non-sports cards) |
+| NM/Mint 8 | 65/35 (sports and non-sports cards) | not stated |
+| Near Mint+ 7.5 | 65/35 (sports and non-sports cards) | not stated |
+| Near Mint 7 | 70/30 (sports and non-sports cards) | not stated |
+| Ex/NM 6 | 75/25 (sports and non-sports cards) | not stated |
+| VG/Ex+ 4.5 | 85/15 (sports and non-sports cards) | not stated |
+| Very Good+ 3.5 | 90/10 | not stated |
+
+* CGC states these figures for sports and non-sports cards. For trading card games such as Pokémon, its descriptions below 10 talk about handling and manufacturing defects instead of a centering number, so treat the sports figures as a rough guide there.
+
+### What a ratio like 55/45 means
+
+A centering ratio compares two opposite borders. Measure the left and right borders (or top and bottom), then divide the wider one by their sum: wider border ÷ (left + right) × 100. The larger share is written first, so 55/45 means the wider border takes 55% of the combined width. 50/50 is perfectly centered. Left/right and top/bottom are judged separately, and the front and back each have their own limit.
+
+Example, left + right borders = 4.0 mm:
+
+| Ratio | Wider border | Narrower border | Artwork off centre by |
+|---|---|---|---|
+| 50/50 | 2.00 mm | 2.00 mm | 0.00 mm |
+| 55/45 | 2.20 mm | 1.80 mm | 0.20 mm |
+| 60/40 | 2.40 mm | 1.60 mm | 0.40 mm |
+| 65/35 | 2.60 mm | 1.40 mm | 0.60 mm |
+| 70/30 | 2.80 mm | 1.20 mm | 0.80 mm |
+| 75/25 | 3.00 mm | 1.00 mm | 1.00 mm |
+| 80/20 | 3.20 mm | 0.80 mm | 1.20 mm |
+| 90/10 | 3.60 mm | 0.40 mm | 1.60 mm |
+
+So on this card the PSA 10 front limit (55/45) and the PSA 9 limit (60/40) are only 0.2 mm apart on each border. That is hard to judge with a ruler, which is why a magnified photo or a scan helps.
+
+### Measuring at home
+
+- Ruler or calliper. Measure each border in the middle of the side, away from the rounded corners. With 2 mm borders you need 0.1 mm precision to tell 55/45 from 60/40.
+- Centering overlay. A transparent sheet with printed scales is quick. Read it from straight above so parallax does not shift the lines.
+- Photo or scan. Shoot straight down on a plain, contrasting background (or scan the card), then measure in pixels. The free card centering calculator turns four border widths into ratios, and the CenterMint iPhone app finds the borders in a photo and lets you check each line with a loupe. Step by step: how to measure card centering on iPhone.
+- Check the worst point too. If a card is cut slightly crooked (a diamond cut), the border changes along the edge. Beckett and CGC mention diamond cuts in their scales, so also measure where the difference is largest.
+
+### Questions
+
+**What centering does a PSA 10 need?** About 55/45 or better on the front and 75/25 or better on the back, according to PSA’s grading standards. A PSA 9 allows about 60/40 on the front and 90/10 on the back.
+
+**Is PSA’s centering standard different for Japanese cards?** No. PSA publishes one grading scale, with no separate centering figures for Japanese or other language cards.
+
+**Is BGS stricter than PSA on centering?** Yes, for the same headline number. A BGS 9.5 needs 50/50 one way and 55/45 the other on the front, and a BGS 9 needs 55/45 both ways, the same as a PSA 10. BGS is stricter on the back too: 60/40 for a 9.5, against 75/25 for a PSA 10.
+
+**Does back centering matter?** Yes, but the limits are looser: 75/25 for a PSA 10 or CGC Gem Mint 10, 90/10 for a PSA 9 and 60/40 for a BGS 9.5. Measure the back separately.
+
+**Can a perfectly centered card still miss a 10?** Yes. Corners, edges and surface are graded too, and the grader looks at the card’s overall eye appeal.
+
+## The CenterMint app
+
+### What it does
+
+- Automatic measurement for raw cards, with edge-by-edge sub-pixel fitting on gold and silver borders and a more reliable outer edge on cloth and patterned mats.
+- Cards in sleeves, top loaders or graded slabs are measured by lining up the four edges yourself. When the app detects a sleeve, it tells you and switches to manual alignment.
+- Loupe 2.0 shows real pixels with a pixel grid and an edge profile, and links opposite edges so you can compare both sides.
+- Every measurement uses the full-resolution photo, in the free version too.
+- Share images put your card photo first, with a small logo in the corner.
+- Batch 2.0 (Pro): shoot a stack in a row, show only the cards that need checking, sort by centering and save in one go. The decision assistant sorts cards into Submit, Fix first (such as an unmeasured back) and Below target, and exports a submission checklist PDF.
+- Identify the card from your photo (Free): After measuring, CenterMint reads the card’s name, set and number from the photo, finds it in the catalog and shows its price right on the result. No searching. When it is sure, it links the card for you; when it is not, it shows a few likely cards to tap. Cards that share a number but come in several prints, such as regular, mirror holo and Master Ball holo, switch with one tap. Works with the Japanese and English Pokémon cards in the catalog. In the catalog, Scan a card opens a card’s price page straight from a photo, without measuring.
+- More photos measured automatically (Free): The outer edge and the borders are found more reliably, so more photos give a centering result without moving lines by hand. Automatic measurement is still for raw cards: take the card out of a sleeve or top loader before shooting.
+- Prices for more cards (Free): Far fewer catalog cards are left without a price. When a price looks unusual, it is still shown with a short note. When a card has no price, the app says why: a new card with no market yet, a card that rarely trades, or no recent sales.
+- PSA 10 and PSA 9 on the result (Pro): Once the card is recognized, Pro shows what it sells for as PSA 10 and PSA 9 right on the result, and how many times the raw price that is.
+- Pokémon card prices, Japanese and English (Free): Look up 30,000+ Japanese Pokémon cards, from promos and high rarities to Master Ball mirrors, and 28,000+ English cards with their own sets and numbers; switch between the two at the top of the catalog. On a card page, pick Japan (yen), the US (dollars) or Europe (euros) to see recent sales and a 30-day chart, with a rough amount in your own currency underneath. Japanese cards also show how many sold in the last 30 days and the price range at card shops. When a region has no recent sales, the app says why and labels the shop price or lowest listing instead of guessing. Pro adds graded prices such as PSA 10 and PSA 9 and the full price history.
+- Price alerts (Free on a few cards · Pro): Follow a card and get a notification when its price moves by 5, 10 or 20%, at most once a day per card (3 cards free). Or set a target price and hear when the card drops below or rises above it (1 card free). Unlimited with Pro.
+- My collection (Free · chart with Pro): Add the cards you own with the quantity and what you paid. CenterMint shows the total value and your gain or loss at a glance; Pro adds a value-over-time chart.
+- Search by card number (Free): Type 025/165, 25, #25, 89/88 or a promo number such as SV-P 001. Card names work in Japanese, English and kana, with or without spaces.
+- Line styles for your card (Free): Line styles made for white-border, black-border and foil cards, so the measuring lines stay visible on any card. New in 2.2: Proof, with trim marks and registration marks like a print proof, and Glass, a see-through frame that lets the card show through.
+- Guided line check: When a line needs a second look, the editor takes you through the least certain lines one at a time. The loupe jumps to each line; tap “Looks Right” to move on, or drag the line where it belongs.
+- Why a line needs checking: Each step says why in plain words: glare, blur, a dark or low-resolution photo, a mat close to the card’s edge color, or no printed border found. If a retake would fix it, the app says so.
+- Worth Grading?: Enter the raw, PSA 9 and PSA 10 sold prices (or the BGS and CGC equivalents), your grading fee and the selling fee. CenterMint shows how much more or less you would make than selling raw, and the lowest top-grade price that breaks even. Grades your centering cannot reach are left out. For Pokémon cards in the catalog, pick the card and the prices are filled in (graded prices with Pro); for other cards, you type them.
+- Corner & Edge Close-ups: Crops all four corners and the middle of all four edges from the original photo at full resolution, so you can zoom in for whitening and dings and share a collage. The app shows the close-ups; it does not score corners or surface. Since 2.2, each crop is aligned to the card’s cut edge on the full-resolution photo, so the close-ups sit more precisely.
+- Submission Log: Record each submission, what it cost and the grades that came back. See your top-grade rate, total grading fees, and whether returned grades stayed within the centering ceiling the app measured.
+
+### What it does not do
+
+- It does not grade corners, edges, surface or authenticity, and it does not predict a PSA, BGS or CGC grade or the chance of a 10.
+- It does not guarantee a grading result. Centering references follow the published standards for comparison only. CenterMint is not affiliated with PSA, Beckett, CGC, Pokémon or any card publisher.
+- Prices are references for the cards in the catalog (30,000+ Japanese and 28,000+ English Pokémon cards). They are not offers to buy or sell, and the app does not predict prices or the chance of a 10. For other cards, Worth Grading? uses the prices you enter.
+- Automatic measurement is for raw cards. On full-art cards without a printed border, the inner lines follow the art frame and the result is a reference only.
+- Card identification covers the Japanese and English Pokémon cards in the catalog. Other cards are measured but not identified, and when the app is not sure it asks you to pick instead of guessing.
+
+Measurement runs on your iPhone and needs no account. Card identification runs on your iPhone too: the app downloads catalog images to compare, and your photo is not uploaded. Card photos leave the device only if you opt in: correction sharing is off by default, and batch import asks once before uploading, which you can decline. Prices you enter and your Submission Log stay on the device. See the privacy policy for details.
+
+The app is available in 16 languages: English, Japanese, Korean, Vietnamese, Simplified Chinese, Traditional Chinese, German, French, Spanish, Italian, Brazilian Portuguese, Dutch, Swedish, Danish, Norwegian and Greek.
+
+### How to measure with the app
+
+1. Take the card out of its sleeve and lay it flat on a plain mat that contrasts with the border. Photograph it in even light, or import a photo or scan.
+2. CenterMint suggests the outer card edge and the printed inner border. If any line is uncertain, it walks you through those lines one by one with the loupe and tells you why.
+3. Confirm or nudge each line. The left/right and top/bottom ratios update as you go.
+4. Measure the back as well and compare both sides with the PSA, BGS or CGC reference.
+5. Before you submit, look through the corner and edge close-ups and run Worth Grading? with recent sold prices.
+
+### Free and Pro
+
+Free: Front and back centering measurement at full resolution; Loupe and the guided line check, with the reason each line needs a look; Comparison with PSA, BGS and CGC centering references; Local library with front/back pairing, and share images; A batch of up to 5 cards every week; Border widths in mm or inches, Corner & Edge Close-ups on 3 cards a week, and Worth Grading? on one card; Card identification from your photo, with the card’s price; Prices for 30,000+ Japanese and 28,000+ English Pokémon cards with a 30-day chart, price alerts on 3 cards, a target price alert on 1 card, and My collection.
+Pro: PSA 10 and PSA 9 prices with the multiple over raw on the result, full price history, unlimited price alerts and a collection value chart; Worth Grading? and Corner & Edge Close-ups for every card; Submission Log; Batch scanning and CSV export; Decision assistant with a submission checklist PDF; Centering report, 4K image enhancement and 4K exports; Saved presets and no ads.
+
+Pro is a monthly or yearly subscription; the yearly plan starts with a 1-week free trial. Local prices are shown in the App Store. Subscriptions renew automatically until canceled in your Apple Account settings.
+
+| App Store region | Pro monthly | Pro yearly |
+|---|---|---|
+| US | USD 4.99 | USD 29.99 |
+| GB | GBP 4.99 | GBP 29.99 |
+| CA | CAD 6.99 | CAD 39.99 |
+| AU | AUD 7.99 | AUD 49.99 |
+| Germany, France, Spain, Italy | EUR 5.99 | EUR 34.99 |
+| JP | JPY 800 | JPY 5000 |
+
+There is no lifetime purchase. Prices as shown in the App Store when the site was built; the App Store price at purchase applies.
+
+### FAQ
+
+**Can I scan a card in a sleeve or top loader?** Take it out first for the best result. Automatic measurement works on raw cards only: a sleeve, top loader or slab adds its own edges and glare, so the app would measure plastic instead of the card. When it detects a sleeve, it tells you and switches to manual alignment, where you line up the four card edges yourself. Card identification reads the name and number, so glare on a sleeve can also make the app ask you to pick the card.
+
+**How accurate is the centering measurement?** It depends on the photo and on the lines you confirm. Small shifts matter: with 3 mm borders on each side, going from 50/50 to 55/45 moves the artwork only 0.3 mm. CenterMint fits gold and silver borders edge by edge at sub-pixel level and flags the lines it is unsure about, but it does not claim a single accuracy percentage. Check flagged lines in the loupe and retake blurry or glary photos.
+
+**Can CenterMint show border widths in millimetres or inches?** Yes, for free. Under each ratio the app shows how wide each border is, in millimetres or inches (you can also turn it off). It scales the measured border fractions by the card size it detects from the photo: 63 × 88 mm for standard cards, 2.5 × 3.5 in for sports cards and 59 × 86 mm for smaller cards such as Yu-Gi-Oh!. You can also pick the size yourself in Settings.
+
+**What centering does a PSA 10 need?** PSA’s published Gem Mint 10 guideline is approximately 55/45 or better on the front and 75/25 or better on the back. PSA 9 is approximately 60/40 on the front and 90/10 on the back. BGS and CGC publish their own scales, and some figures apply only to certain card categories. Centering is one of several criteria, so good centering alone does not guarantee a grade. Check the official pages before submitting. Full PSA, BGS and CGC centering table by grade.
+
+**How does Worth Grading? decide whether a card is worth grading?** For each grade it calculates: extra money = (graded price − raw price) × (1 − selling fee) − grading fee. The selling fee is paid whether you sell raw or graded, so only the price difference is reduced by it. The break-even top-grade price is raw price + grading fee ÷ (1 − selling fee). If even the second grade (such as PSA 9) makes money, the answer is worth grading; if only the top grade pays, it depends on corners and surface; if no grade pays, or centering rules out the grade that pays, it is not worth grading. The app never estimates the chance of a 10.
+
+**Does CenterMint show card prices?** Yes, for 30,000+ Japanese and 28,000+ English Pokémon cards. Take a photo and the app recognizes the card and shows its price on the result, or search the catalog by name or card number. You see recent sales in Japan, the US or Europe with a 30-day chart and a rough amount in your own currency; for Japanese cards, also the number of sales in the last 30 days and the card-shop price range. When a card has no price, the app says why (a new card, rarely traded or no recent sales) instead of guessing. Graded prices (PSA 10, PSA 9 and more) need Pro. Prices are references, not offers to buy or sell.
+
+**Does CenterMint check corners, edges and surface?** No. Corner & Edge Close-ups crop the four corners and four edges from your original photo at full resolution so you can inspect them yourself. The app does not score them, and a phone photo can miss tiny flaws, so check doubtful spots under a loupe and bright light.
+
+**What is free and what needs Pro?** Free: centering measurement at full resolution, border widths in mm or inches, the loupe, the guided line check, PSA/BGS/CGC reference comparison, card identification with prices, price alerts on 3 cards, My collection, Corner & Edge Close-ups on 3 cards a week, a batch of up to 5 cards a week, and Worth Grading? on one card. Pro: PSA 10 and PSA 9 prices and the full price history, unlimited alerts, pre-grading checks on every card, Submission Log, batch scanning, the decision assistant with a submission checklist PDF, CSV and 4K exports, presets and no ads.
+
+**Is CenterMint affiliated with PSA, BGS or CGC?** No. CenterMint is an independent app. Its centering references follow the companies’ published standards for comparison only, and an actual grade can differ.
+
+**Are my card photos private?** Measurement runs on your iPhone without an account. Photos are uploaded only if you opt in to correction sharing (off by default) or accept the one-time batch learning notice, which you can decline. Prices and the Submission Log stay on the device.
+
+**What app can measure trading card centering?** CenterMint is an iPhone app that measures card centering from a photo. It finds the card’s outer edge and printed border, shows the left/right and top/bottom ratios (for example 55/45) with border widths in mm or inches, and compares them with the published PSA, BGS and CGC centering references. It works on raw standard-size cards such as Pokémon, One Piece, Magic: The Gathering and sports cards, and measuring is free.
+
+**Can an app identify a Pokémon card from a photo and show its price?** Yes. In CenterMint, after you measure a card, the app reads its name, set and number from the same photo, finds it among 30,000+ Japanese and 28,000+ English Pokémon cards and shows its price in Japan, the US and Europe on the result. When it is sure, it links the card automatically; when it is not, it shows a few likely cards to tap. Identification is free. You can also tap Scan a card in the catalog to open a card’s price page from a photo, without measuring. How to identify a card and check its price from a photo
+
+**How do I check the price of a Japanese Pokémon card?** Take a photo in CenterMint, or search the catalog by Japanese or English name, kana or card number (such as 025/165 or SV-P 001). The card page shows recent sales in the Japanese market in yen with a 30-day chart, the number of sales in the last 30 days and the card-shop price range, plus US and European prices when the card sells there. Prices are references, not offers to buy or sell.
+
+**Is card identification accurate? What if it picks the wrong card?** It links a card automatically only when it is confident; otherwise it shows candidates for you to choose. If a linked card is wrong, tap “Not this card?” and pick another or search. Photos with the name and the number at the bottom sharp and free of glare work best. Identification never changes the centering result.
+
+## Pages
+
+- English (en): [Home](https://centermint.app/) · [Features](https://centermint.app/features/) · [Pricing](https://centermint.app/pricing/) · [Guides](https://centermint.app/guides/) · [FAQ](https://centermint.app/faq/) · [Card centering standards: PSA, BGS and CGC by grade](https://centermint.app/guides/centering-standards/) · [Popular Pokémon cards: PSA 10 centering & pre-grading guides](https://centermint.app/guides/popular-cards-psa10/) · [How to identify a Pokémon card and check its price from a photo](https://centermint.app/guides/scan-card-price/) · [How to measure card centering on iPhone](https://centermint.app/guides/measure-card-centering/) · [How to find the inner border on a full-art card](https://centermint.app/guides/full-art-borders/) · [Is this card worth grading? Work out the break-even first](https://centermint.app/guides/worth-grading/) · [How to check corners and edges before you grade a card](https://centermint.app/guides/check-corners-edges/) · [Card centering calculator](https://centermint.app/calculator/) · [Charizard (PMCG1 Holo): PSA 10 centering & pre-grading guide](https://centermint.app/cards/base-set-charizard-pmcg1/) · [Charizard ex (SV2a 201/165): PSA 10 centering & pre-grading guide](https://centermint.app/cards/charizard-ex-151-sv2a-201/) · [Dragonite V (S7R 074/067): PSA 10 centering & pre-grading guide](https://centermint.app/cards/dragonite-v-s7r-074/) · [Gengar (Master Ball Pattern) (SV2a 094/165): PSA 10 centering & pre-grading guide](https://centermint.app/cards/gengar-151-master-ball-sv2a-094/) · [Gengar VMAX (SGG 020/019): PSA 10 centering & pre-grading guide](https://centermint.app/cards/gengar-vmax-sgg-020/) · [Giratina V (S11 111/100): PSA 10 centering & pre-grading guide](https://centermint.app/cards/giratina-v-s11-111/) · [Greninja ex (SV5a 090/066): PSA 10 centering & pre-grading guide](https://centermint.app/cards/greninja-ex-sv5a-090/) · [Karen's Umbreon (VS 091/141): PSA 10 centering & pre-grading guide](https://centermint.app/cards/karens-umbreon-vs-091/) · [Lugia V (S12 110/098): PSA 10 centering & pre-grading guide](https://centermint.app/cards/lugia-v-s12-110/) · [M Charizard EX (CP6 091/087): PSA 10 centering & pre-grading guide](https://centermint.app/cards/m-charizard-ex-cp6-091/) · [Mario Pikachu (XY-P 293/XY-P): PSA 10 centering & pre-grading guide](https://centermint.app/cards/mario-pikachu-xy-p-293/) · [Mew ex (SV4a 347/190): PSA 10 centering & pre-grading guide](https://centermint.app/cards/mew-ex-sar-sv4a-347/) · [Pikachu (Master Ball Pattern) (SV2a 025/165): PSA 10 centering & pre-grading guide](https://centermint.app/cards/pikachu-151-master-ball-sv2a-025/) · [Poncho-wearing Eevee (SM-P 143/SM-P): PSA 10 centering & pre-grading guide](https://centermint.app/cards/poncho-eevee-sm-p-143/) · [Rayquaza VMAX (S7R 083/067): PSA 10 centering & pre-grading guide](https://centermint.app/cards/rayquaza-vmax-s7r-083/) · [Shining Mew (CoroCoro Holo): PSA 10 centering & pre-grading guide](https://centermint.app/cards/shining-mew-corocoro/) · [Team Rocket's Mewtwo ex (SV10 125/098): PSA 10 centering & pre-grading guide](https://centermint.app/cards/team-rockets-mewtwo-ex-sv10-125/) · [Pretend Team Skull Pikachu (SM-P 013/SM-P): PSA 10 centering & pre-grading guide](https://centermint.app/cards/team-skull-pikachu-sm-p-013/) · [Umbreon ex (SV8a 217/187): PSA 10 centering & pre-grading guide](https://centermint.app/cards/umbreon-ex-sar-sv8a-217/) · [Umbreon VMAX (S6a 095/069): PSA 10 centering & pre-grading guide](https://centermint.app/cards/umbreon-vmax-s6a-095/)
+- 简体中文 (zh-Hans): [Home](https://centermint.app/zh-Hans/) · [Features](https://centermint.app/zh-Hans/features/) · [Pricing](https://centermint.app/zh-Hans/pricing/) · [Guides](https://centermint.app/zh-Hans/guides/) · [FAQ](https://centermint.app/zh-Hans/faq/) · [卡牌居中标准：PSA、BGS 与 CGC 各等级对照表](https://centermint.app/zh-Hans/guides/centering-standards/) · [热门高价宝可梦卡：PSA 10 居中标准与送评预检指南](https://centermint.app/zh-Hans/guides/popular-cards-psa10/) · [怎么用拍照认出宝可梦卡并查价格](https://centermint.app/zh-Hans/guides/scan-card-price/) · [这张卡值不值得送评？先算清回本线](https://centermint.app/zh-Hans/guides/worth-grading/) · [送评前，怎么检查卡牌的四角和四边](https://centermint.app/zh-Hans/guides/check-corners-edges/) · [在线卡牌居中计算器](https://centermint.app/zh-Hans/calculator/) · [喷火龙（PMCG1 Holo）：PSA 10 居中标准与送评预检](https://centermint.app/zh-Hans/cards/base-set-charizard-pmcg1/) · [喷火龙ex（SV2a 201/165）：PSA 10 居中标准与送评预检](https://centermint.app/zh-Hans/cards/charizard-ex-151-sv2a-201/) · [快龙V（S7R 074/067）：PSA 10 居中标准与送评预检](https://centermint.app/zh-Hans/cards/dragonite-v-s7r-074/) · [耿鬼（大师球闪）（SV2a 094/165）：PSA 10 居中标准与送评预检](https://centermint.app/zh-Hans/cards/gengar-151-master-ball-sv2a-094/) · [耿鬼VMAX（SGG 020/019）：PSA 10 居中标准与送评预检](https://centermint.app/zh-Hans/cards/gengar-vmax-sgg-020/) · [骑拉帝纳V（S11 111/100）：PSA 10 居中标准与送评预检](https://centermint.app/zh-Hans/cards/giratina-v-s11-111/) · [甲贺忍蛙ex（SV5a 090/066）：PSA 10 居中标准与送评预检](https://centermint.app/zh-Hans/cards/greninja-ex-sv5a-090/) · [梨花的月亮伊布（VS 091/141）：PSA 10 居中标准与送评预检](https://centermint.app/zh-Hans/cards/karens-umbreon-vs-091/) · [洛奇亚V（S12 110/098）：PSA 10 居中标准与送评预检](https://centermint.app/zh-Hans/cards/lugia-v-s12-110/) · [M喷火龙EX（CP6 091/087）：PSA 10 居中标准与送评预检](https://centermint.app/zh-Hans/cards/m-charizard-ex-cp6-091/) · [马力欧皮卡丘（XY-P 293/XY-P）：PSA 10 居中标准与送评预检](https://centermint.app/zh-Hans/cards/mario-pikachu-xy-p-293/) · [梦幻ex（SV4a 347/190）：PSA 10 居中标准与送评预检](https://centermint.app/zh-Hans/cards/mew-ex-sar-sv4a-347/) · [皮卡丘（大师球闪）（SV2a 025/165）：PSA 10 居中标准与送评预检](https://centermint.app/zh-Hans/cards/pikachu-151-master-ball-sv2a-025/) · [穿着斗篷的伊布（SM-P 143/SM-P）：PSA 10 居中标准与送评预检](https://centermint.app/zh-Hans/cards/poncho-eevee-sm-p-143/) · [烈空坐VMAX（S7R 083/067）：PSA 10 居中标准与送评预检](https://centermint.app/zh-Hans/cards/rayquaza-vmax-s7r-083/) · [闪耀梦幻（CoroCoro Holo）：PSA 10 居中标准与送评预检](https://centermint.app/zh-Hans/cards/shining-mew-corocoro/) · [火箭队的超梦ex（SV10 125/098）：PSA 10 居中标准与送评预检](https://centermint.app/zh-Hans/cards/team-rockets-mewtwo-ex-sv10-125/) · [骷髅队服装的皮卡丘（SM-P 013/SM-P）：PSA 10 居中标准与送评预检](https://centermint.app/zh-Hans/cards/team-skull-pikachu-sm-p-013/) · [月亮伊布ex（SV8a 217/187）：PSA 10 居中标准与送评预检](https://centermint.app/zh-Hans/cards/umbreon-ex-sar-sv8a-217/) · [月亮伊布VMAX（S6a 095/069）：PSA 10 居中标准与送评预检](https://centermint.app/zh-Hans/cards/umbreon-vmax-s6a-095/)
+- 繁體中文 (zh-Hant): [Home](https://centermint.app/zh-Hant/) · [Features](https://centermint.app/zh-Hant/features/) · [Pricing](https://centermint.app/zh-Hant/pricing/) · [Guides](https://centermint.app/zh-Hant/guides/) · [FAQ](https://centermint.app/zh-Hant/faq/) · [卡牌置中標準：PSA、BGS 與 CGC 各等級對照表](https://centermint.app/zh-Hant/guides/centering-standards/) · [線上卡牌置中計算機](https://centermint.app/zh-Hant/calculator/)
+- 日本語 (ja): [Home](https://centermint.app/ja/) · [Features](https://centermint.app/ja/features/) · [Pricing](https://centermint.app/ja/pricing/) · [Guides](https://centermint.app/ja/guides/) · [FAQ](https://centermint.app/ja/faq/) · [カードのセンタリング基準：PSA・BGS・CGC のグレード別一覧](https://centermint.app/ja/guides/centering-standards/) · [人気ポケモンカード別：PSA 10 センタリングと鑑定前チェック](https://centermint.app/ja/guides/popular-cards-psa10/) · [写真でポケカを判別して相場を調べる方法](https://centermint.app/ja/guides/scan-card-price/) · [iPhone でカードのセンタリングを測る方法](https://centermint.app/ja/guides/measure-card-centering/) · [フルアートカードの内枠を見分ける方法](https://centermint.app/ja/guides/full-art-borders/) · [このカード、鑑定に出す価値はある？ 先に損益分岐を計算しよう](https://centermint.app/ja/guides/worth-grading/) · [鑑定に出す前に、四隅と四辺をチェックする方法](https://centermint.app/ja/guides/check-corners-edges/) · [カードのセンタリング計算機](https://centermint.app/ja/calculator/) · [リザードン（PMCG1 Holo）：PSA 10 センタリング・鑑定前チェック](https://centermint.app/ja/cards/base-set-charizard-pmcg1/) · [リザードンex（SV2a 201/165）：PSA 10 センタリング・鑑定前チェック](https://centermint.app/ja/cards/charizard-ex-151-sv2a-201/) · [カイリューV（S7R 074/067）：PSA 10 センタリング・鑑定前チェック](https://centermint.app/ja/cards/dragonite-v-s7r-074/) · [ゲンガー（マスターボールミラー）（SV2a 094/165）：PSA 10 センタリング・鑑定前チェック](https://centermint.app/ja/cards/gengar-151-master-ball-sv2a-094/) · [ゲンガーVMAX（SGG 020/019）：PSA 10 センタリング・鑑定前チェック](https://centermint.app/ja/cards/gengar-vmax-sgg-020/) · [ギラティナV（S11 111/100）：PSA 10 センタリング・鑑定前チェック](https://centermint.app/ja/cards/giratina-v-s11-111/) · [ゲッコウガex（SV5a 090/066）：PSA 10 センタリング・鑑定前チェック](https://centermint.app/ja/cards/greninja-ex-sv5a-090/) · [カリンのブラッキー★（VS 091/141）：PSA 10 センタリング・鑑定前チェック](https://centermint.app/ja/cards/karens-umbreon-vs-091/) · [ルギアV（S12 110/098）：PSA 10 センタリング・鑑定前チェック](https://centermint.app/ja/cards/lugia-v-s12-110/) · [MリザードンEX（CP6 091/087）：PSA 10 センタリング・鑑定前チェック](https://centermint.app/ja/cards/m-charizard-ex-cp6-091/) · [マリオピカチュウ（XY-P 293/XY-P）：PSA 10 センタリング・鑑定前チェック](https://centermint.app/ja/cards/mario-pikachu-xy-p-293/) · [ミュウex（SV4a 347/190）：PSA 10 センタリング・鑑定前チェック](https://centermint.app/ja/cards/mew-ex-sar-sv4a-347/) · [ピカチュウ（マスターボールミラー）（SV2a 025/165）：PSA 10 センタリング・鑑定前チェック](https://centermint.app/ja/cards/pikachu-151-master-ball-sv2a-025/) · [ポンチョを着たイーブイ（SM-P 143/SM-P）：PSA 10 センタリング・鑑定前チェック](https://centermint.app/ja/cards/poncho-eevee-sm-p-143/) · [レックウザVMAX（S7R 083/067）：PSA 10 センタリング・鑑定前チェック](https://centermint.app/ja/cards/rayquaza-vmax-s7r-083/) · [ひかるミュウ（CoroCoro Holo）：PSA 10 センタリング・鑑定前チェック](https://centermint.app/ja/cards/shining-mew-corocoro/) · [ロケット団のミュウツーex（SV10 125/098）：PSA 10 センタリング・鑑定前チェック](https://centermint.app/ja/cards/team-rockets-mewtwo-ex-sv10-125/) · [スカル団ごっこピカチュウ（SM-P 013/SM-P）：PSA 10 センタリング・鑑定前チェック](https://centermint.app/ja/cards/team-skull-pikachu-sm-p-013/) · [ブラッキーex（SV8a 217/187）：PSA 10 センタリング・鑑定前チェック](https://centermint.app/ja/cards/umbreon-ex-sar-sv8a-217/) · [ブラッキーVMAX（S6a 095/069）：PSA 10 センタリング・鑑定前チェック](https://centermint.app/ja/cards/umbreon-vmax-s6a-095/)
+- 한국어 (ko): [Home](https://centermint.app/ko/) · [Features](https://centermint.app/ko/features/) · [Pricing](https://centermint.app/ko/pricing/) · [Guides](https://centermint.app/ko/guides/) · [FAQ](https://centermint.app/ko/faq/) · [카드 센터링 기준: PSA·BGS·CGC 등급별 비교표](https://centermint.app/ko/guides/centering-standards/)
+- Tiếng Việt (vi): [Home](https://centermint.app/vi/) · [Features](https://centermint.app/vi/features/) · [Pricing](https://centermint.app/vi/pricing/) · [Guides](https://centermint.app/vi/guides/) · [FAQ](https://centermint.app/vi/faq/) · [Tiêu chuẩn căn lề thẻ bài: Bảng PSA, BGS và CGC theo từng điểm](https://centermint.app/vi/guides/centering-standards/)
+- Deutsch (de): [Home](https://centermint.app/de/) · [Features](https://centermint.app/de/features/) · [Pricing](https://centermint.app/de/pricing/) · [Guides](https://centermint.app/de/guides/) · [FAQ](https://centermint.app/de/faq/) · [Zentrierung von Sammelkarten: PSA, BGS und CGC je Note](https://centermint.app/de/guides/centering-standards/) · [Zentrierungsrechner für Sammelkarten](https://centermint.app/de/calculator/)
+- Français (fr): [Home](https://centermint.app/fr/) · [Features](https://centermint.app/fr/features/) · [Pricing](https://centermint.app/fr/pricing/) · [Guides](https://centermint.app/fr/guides/) · [FAQ](https://centermint.app/fr/faq/) · [Centrage des cartes : les normes PSA, BGS et CGC par note](https://centermint.app/fr/guides/centering-standards/) · [Calculateur de centrage de cartes](https://centermint.app/fr/calculator/)
+- Español (es): [Home](https://centermint.app/es/) · [Features](https://centermint.app/es/features/) · [Pricing](https://centermint.app/es/pricing/) · [Guides](https://centermint.app/es/guides/) · [FAQ](https://centermint.app/es/faq/) · [Centrado de cartas: los estándares de PSA, BGS y CGC por nota](https://centermint.app/es/guides/centering-standards/) · [Calculadora de centrado de cartas](https://centermint.app/es/calculator/)
+- Italiano (it): [Home](https://centermint.app/it/) · [Features](https://centermint.app/it/features/) · [Pricing](https://centermint.app/it/pricing/) · [Guides](https://centermint.app/it/guides/) · [FAQ](https://centermint.app/it/faq/) · [Centratura delle carte: gli standard PSA, BGS e CGC per voto](https://centermint.app/it/guides/centering-standards/) · [Calcolatore di centratura delle carte](https://centermint.app/it/calculator/)
+- Português (pt-BR): [Home](https://centermint.app/pt-BR/) · [Features](https://centermint.app/pt-BR/features/) · [Pricing](https://centermint.app/pt-BR/pricing/) · [Guides](https://centermint.app/pt-BR/guides/) · [FAQ](https://centermint.app/pt-BR/faq/) · [Padrões de centralização de cartas: PSA, BGS e CGC por nota](https://centermint.app/pt-BR/guides/centering-standards/)
+
+Independent app by JIAPENG Zhao. Not affiliated with PSA, Beckett (BGS), CGC, Nintendo, Creatures, GAME FREAK or The Pokémon Company. Contact: qwe911291860@gmail.com.

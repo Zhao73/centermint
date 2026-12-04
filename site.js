@@ -1,11 +1,13 @@
 (() => {
-  const aliases = { "chatgpt.com": "chatgpt", chatgpt: "chatgpt", google: "google", bing: "bing", yahoo_jp: "yahoo_jp", "yahoo.co.jp": "yahoo_jp", "search.yahoo.co.jp": "yahoo_jp", perplexity: "perplexity", "perplexity.ai": "perplexity" };
+  const aliases = { "chatgpt.com": "chatgpt", chatgpt: "chatgpt", "claude.ai": "claude", claude: "claude", "gemini.google.com": "gemini", gemini: "gemini", google: "google", bing: "bing", yahoo_jp: "yahoo_jp", "yahoo.co.jp": "yahoo_jp", "search.yahoo.co.jp": "yahoo_jp", perplexity: "perplexity", "perplexity.ai": "perplexity" };
   const query = new URLSearchParams(location.search);
   const sourceKey = [query.get("utm_source"), query.get("cm_ref")].find(key => Object.hasOwn(aliases, key));
   let source = aliases[sourceKey];
   if (!source && document.referrer) {
     const host = new URL(document.referrer).hostname;
     if (host === "chatgpt.com" || host.endsWith(".chatgpt.com")) source = "chatgpt";
+    else if (host === "claude.ai" || host.endsWith(".claude.ai")) source = "claude";
+    else if (host === "gemini.google.com") source = "gemini";
     else if (/^(www\.)?google\.(com|co\.jp|co\.uk|de|fr)$/.test(host)) source = "google";
     else if (host === "www.bing.com" || host === "bing.com") source = "bing";
     else if (host === "yahoo.co.jp" || host.endsWith(".yahoo.co.jp")) source = "yahoo_jp";
@@ -15,9 +17,12 @@
     for (const link of document.querySelectorAll("a[href]")) {
       const target = new URL(link.href);
       if (link.hasAttribute("data-app-link")) {
-        target.searchParams.set("ct", target.searchParams.get("ct").replace("_202609", `_${source}_202609`));
+        const ct = target.searchParams.get("ct") || "";
+        if (ct && !ct.includes(`_${source}_`)) {
+          target.searchParams.set("ct", ct.replace(/_(2026\d{2})$/, `_${source}_$1`));
+        }
         link.href = target.href;
-      } else if (!link.getAttribute("href").startsWith("#") && target.origin === location.origin && target.pathname.startsWith("/centermint/") && target.pathname.endsWith("/")) {
+      } else if (!link.getAttribute("href").startsWith("#") && target.origin === location.origin && target.pathname.endsWith("/")) {
         target.searchParams.set("cm_ref", source);
         link.href = target.href;
       }
@@ -47,6 +52,24 @@
   const fields = ["left", "right", "top", "bottom"].map(id => document.getElementById(id));
   const outputs = [document.getElementById("horizontal"), document.getElementById("vertical")];
   const preview = document.getElementById("inner-preview");
+  const resultsBox = document.querySelector(".ratio-results");
+  let verdictEl = document.getElementById("centering-verdict");
+  if (!verdictEl && resultsBox) {
+    verdictEl = document.createElement("p");
+    verdictEl.id = "centering-verdict";
+    verdictEl.className = "calc-verdict";
+    resultsBox.appendChild(verdictEl);
+  }
+  const lang = (document.documentElement.lang || "en").toLowerCase();
+  const verdictCopy = (worst, best) => {
+    const psa = worst <= 55 ? "PSA 10" : worst <= 60 ? "PSA 9" : worst <= 65 ? "PSA 8" : worst <= 70 ? "PSA 7" : "PSA ≤ 6";
+    const bgs = worst <= 50.5 ? "BGS 10" : (best <= 50.5 && worst <= 55) ? "BGS 9.5" : worst <= 55 ? "BGS 9" : worst <= 60 ? "BGS 8" : "BGS ≤ 7";
+    const cgc = worst <= 50.5 ? "CGC Pristine 10" : worst <= 55 ? "CGC 10" : worst <= 60 ? "CGC 9" : "CGC ≤ 8";
+    if (lang.startsWith("ja")) return `表面目安：${psa} · ${bgs} · ${cgc}（センタリング基準のみ）`;
+    if (lang === "zh-hant") return `正面參考上限：${psa} · ${bgs} · ${cgc}（僅置中標準）`;
+    if (lang.startsWith("zh")) return `正面参考上限：${psa} · ${bgs} · ${cgc}（仅居中标准）`;
+    return `Front reference: ${psa} · ${bgs} · ${cgc} (centering only)`;
+  };
   function calculate() {
     const values = fields.map(field => {
       const raw = field.value.trim();
@@ -68,6 +91,13 @@
       preview.style.right = `${(1 - shares[0]) * 20}%`;
       preview.style.top = `${shares[1] * 16}%`;
       preview.style.bottom = `${(1 - shares[1]) * 16}%`;
+      if (verdictEl) {
+        const majorH = Math.max(shares[0], 1 - shares[0]) * 100;
+        const majorV = Math.max(shares[1], 1 - shares[1]) * 100;
+        verdictEl.textContent = verdictCopy(Math.max(majorH, majorV), Math.min(majorH, majorV));
+      }
+    } else if (verdictEl) {
+      verdictEl.textContent = "";
     }
   }
   form.addEventListener("submit", event => event.preventDefault());

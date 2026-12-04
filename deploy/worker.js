@@ -17,6 +17,12 @@ export default {
     if (url.pathname === '/google186cf6e07f136ff4.html') {
       return new Response('google-site-verification: google186cf6e07f136ff4.html', { headers: { 'content-type': 'text/html; charset=utf-8' } });
     }
-    return env.ASSETS.fetch(request);
+    // The asset layer redirects /faq → /faq/ and /index.html → / with a temporary 307; these moves are permanent,
+    // so answer 301 and let search engines fold the two addresses into one.
+    const res = await env.ASSETS.fetch(request);
+    if (res.status === 307 && res.headers.has('location')) {
+      return new Response(null, { status: 301, headers: { location: res.headers.get('location') } });
+    }
+    return res;
   }
 };

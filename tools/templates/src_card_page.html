@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="{{ lang }}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ title }}</title><meta name="description" content="{{ description }}"><link rel="canonical" href="{{ url }}">
+<meta property="og:type" content="article"><meta property="og:title" content="{{ h1 }}"><meta property="og:description" content="{{ description }}"><meta property="og:url" content="{{ url }}">
+<meta name="apple-itunes-app" content="app-id=6760965068">
+{% for block in jsonld %}<script type="application/ld+json">{{ block }}</script>{% endfor %}</head>
+<body><header><a class="brand" href="{{ home }}">CenterMint</a><nav aria-label="{{ nav_label }}"><a href="{{ home }}">{{ nav[0] }}</a><a href="{{ hub_url }}">{{ nav[1] }}</a><a href="{{ url }}" aria-current="page">{{ crumb }}</a></nav></header>
+<main id="content">
+<section><h1>{{ h1 }}</h1><p>{{ lede }}</p><p class="byline">{{ byline }}</p></section>
+<section><h2>{{ spec_h }}</h2>
+<div class="table-wrap"><table><tbody>
+<tr><th scope="row">{{ labels.card }}</th><td>{{ card_name }}</td></tr>
+<tr><th scope="row">{{ labels.set }}</th><td>{{ set_name }} ({{ set_code }})</td></tr>
+<tr><th scope="row">{{ labels.number }}</th><td class="num">{{ number }}</td></tr>
+<tr><th scope="row">{{ labels.rarity }}</th><td>{{ rarity }}</td></tr>
+<tr><th scope="row">{{ labels.border }}</th><td>{{ border_label }}</td></tr>
+</tbody></table></div></section>
+<section><h2>{{ thresholds_h }}</h2><p>{{ thresholds_intro }}</p>
+<div class="table-wrap"><table><thead><tr>{% for h in thresholds_head %}<th scope="col">{{ h }}</th>{% endfor %}</tr></thead><tbody>
+<tr><th scope="row">PSA 10 Gem Mint</th><td class="num">≈ 55/45</td><td class="num">75/25</td><td class="num">≤ 0.20 mm</td></tr>
+<tr><th scope="row">PSA 9 Mint</th><td class="num">≈ 60/40</td><td class="num">90/10</td><td class="num">≤ 0.40 mm</td></tr>
+<tr><th scope="row">BGS 9.5 Gem Mint</th><td>{{ one_way }}</td><td class="num">60/40</td><td class="num">0.00 / 0.20 mm</td></tr>
+<tr><th scope="row">CGC 10 Gem Mint</th><td class="num">≈ 55/45</td><td class="num">75/25</td><td class="num">≤ 0.20 mm</td></tr>
+</tbody></table></div><p>{{ border_tip }}</p></section>
+<section><h2>{{ steps_h }}</h2><ol>{% for st in steps %}<li>{{ st }}</li>{% endfor %}</ol><a class="cta" data-app-link href="{{ app_url }}">{{ cta }}</a></section>
+<section><h2>{{ faq_h }}</h2>{% for f in faq %}<details><summary>{{ f.q }}</summary><p>{{ f.a }}</p></details>{% endfor %}</section>
+<section><h2>{{ related_h }}</h2><ul>{% for r in related %}<li><a href="{{ r.href }}">{{ r.name }} ({{ r.set_code }} {{ r.number }})</a></li>{% endfor %}<li><a href="{{ hub_url }}">{{ hub_link_text }}</a></li><li><a href="{{ standards_url }}">{{ standards_link_text }}</a></li></ul></section>
+</main>
+<footer><a href="https://centermint.app/privacy">{{ foot[0] }}</a><a href="https://centermint.app/terms">{{ foot[1] }}</a><a href="mailto:qwe911291860@gmail.com">{{ foot[2] }}</a><p>© 2026 JIAPENG Zhao · CenterMint</p></footer></body></html>

@@ -4,7 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CenterMint - Privacy Policy</title>
+<meta name="description" content="CenterMint privacy policy: how on-device card measurement, optional correction sharing, batch learning, usage statistics and data deletion are handled.">
 <link rel="canonical" href="https://centermint.app/privacy">
+<meta property="og:title" content="CenterMint - Privacy Policy">
+<meta property="og:description" content="How CenterMint handles card images, optional sharing, usage statistics and data deletion.">
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.7; color: #1C1C1E; background: #F2F2F7; padding: 20px; }
@@ -22,28 +25,28 @@
 <body>
 <div class="container">
     <h1>Privacy Policy</h1>
-    <p class="subtitle">Last updated: September 20, 2026</p>
+    <p class="subtitle">Last updated: December 4, 2026</p>
 
     <h2>Overview</h2>
     <p>CenterMint ("we", "our", or "the app") is a card centering measurement tool. We are committed to protecting your privacy. This policy explains what data we collect and how we handle it.</p>
 
     <h2>Data We Handle Locally</h2>
-    <p><strong>Card recognition runs on your device. Correction sharing is optional and off by default.</strong> If you enable Share my corrections, future manually corrected card images, suggested and final frame coordinates, correction masks, app version, and device model are automatically sent to CenterMint through Cloudflare for detection evaluation and improvement. We do not upload your scan history or backfill corrections made before you enabled sharing.</p>
+    <p><strong>Card recognition runs on your device. Correction sharing is optional and controllable in Settings.</strong> From version 2.3, outside the European Economic Area, the United Kingdom and Switzerland, future manually corrected card images (stripped of camera and location metadata), suggested and final frame coordinates, correction masks, app version, and device model are shared automatically with CenterMint through Cloudflare for detection evaluation and improvement unless you turn it off in More &gt; Data &amp; Privacy; inside the EEA, UK and Switzerland, correction sharing remains off by default until enabled. We do not upload your scan history or backfill corrections made before sharing was active.</p>
     <ul>
-        <li><strong>Photos & Camera:</strong> Used solely to capture or import card images for centering measurement. Images are uploaded only for future correction samples after you enable sharing, or for batch imports after you accept the one-time batch learning notice. You can choose to export or share images and reports using the app's sharing tools.</li>
+        <li><strong>Photos & Camera:</strong> Used solely to capture or import card images for centering measurement. Images are uploaded only for future manual correction samples while Share my corrections is enabled, or for batch imports after you accept the one-time batch learning notice. You can choose to export or share images and reports using the app's sharing tools.</li>
         <li><strong>Device Motion:</strong> Used only for the real-time level indicator during photo capture. This data is not stored or shared.</li>
         <li><strong>Local Correction Records:</strong> New installations keep manually adjusted card images and frame positions on the device by default. Earlier choices to disable this are preserved. Local recording and remote sharing are separate choices. Saving a sample does not automatically train or update a detection model. Records are not sent to Firebase. The optional Cloudflare upload preserves the exact locally stored image and correction coordinates.</li>
     </ul>
 
     <h2>Optional Correction Sharing</h2>
-    <p>Sharing is off by default and can be turned off at any time in Data &amp; Privacy. Turning it off stops future uploads and retries; samples already received remain available for review. An installation-specific random credential and its hash are used for authorization, isolation, and duplicate prevention. They are not your Apple ID, email address, or advertising identifier, but submitted samples are associated with this installation identifier. The upload service uses your IP address transiently for rate limiting; the application database does not store it. Cloudflare processes network information to provide the service.</p>
+    <p>From version 2.3, Share my corrections is on by default outside the European Economic Area, the United Kingdom and Switzerland, and off by default inside those regions; you can turn it on or off at any time in More &gt; Data &amp; Privacy. Turning it off stops future uploads and retries; samples already received remain available for review. An installation-specific random credential and its hash are used for authorization, isolation, and duplicate prevention. They are not your Apple ID, email address, or advertising identifier, but submitted samples are associated with this installation identifier. The upload service uses your IP address transiently for rate limiting; the application database does not store it. Cloudflare processes network information to provide the service.</p>
     <p>Images and annotation files are kept in private Cloudflare R2 storage; receipt and budget metadata are stored in Cloudflare D1. Only authorized operators can download them. We retain received corrections while needed for detection evaluation and improvement. For access or deletion requests, contact us using the address below; we may need information to identify the relevant sample. Data is not sold or used by CenterMint for advertising. Card images may include the area surrounding the card; share only images you intend to contribute.</p>
 
     <h2>Batch Import Learning</h2>
     <p>Batch import (choosing several photos at once from the home screen) is handled differently from single scans. Before your first batch, the app shows a one-time notice: photos you batch-import and the borders the app detects or you confirm are uploaded to CenterMint through Cloudflare to evaluate and improve border detection. Uploaded images are re-encoded without location or camera metadata, are associated only with the same installation identifier used for correction sharing, and follow the same storage, retention, access and deletion terms described above. You can decline in that notice or turn batch learning off at any time in Settings; single scans are never uploaded unless you separately enable Share my corrections.</p>
 
-    <h2>Optional Usage Statistics</h2>
-    <p>In versions that include Share usage statistics, this setting is off by default and separate from card-learning sharing and advertising consent. If you turn it on in More &gt; Data &amp; Privacy, CenterMint sends session and feature-use events, scan completion and processing times, purchase outcomes, app version and supported language with a random installation credential. Our server stores a keyed hash of this credential. These pseudonymous events are linked to the same installation, not to an Apple account. They contain no card photos, card names, album contents, payment details, advertising ID or precise location.</p>
+    <h2>Usage Statistics</h2>
+    <p>Share usage statistics is separate from card-learning sharing and advertising consent. From version 1.11 it is on by default, except in the European Economic Area, the United Kingdom and Switzerland, where it stays off until you turn it on; before 1.11 it was off by default everywhere. You can turn it off at any time in More &gt; Data &amp; Privacy, which stops new uploads and clears unsent events. While it is on, CenterMint sends session and feature-use events, scan completion and processing times, purchase outcomes, app version and supported language with a random installation credential. Our server stores a keyed hash of this credential. These pseudonymous events are linked to the same installation, not to an Apple account. They contain no card photos, card names, album contents, payment details, advertising ID or precise location.</p>
     <p>Cloudflare processes the network requests, including IP addresses required to deliver and rate-limit them. We do not store IP addresses in the usage database or enable Worker request logs. Statistics are accessible only through a private administrator dashboard and are not used for cross-app advertising tracking. Unsent events are kept on device for up to seven days; received events are automatically removed after at most 90 days. Turning sharing off cancels pending uploads and clears unsent events; requests already received may remain until retention expires. If you enable sharing again, a new random identifier is created. Events collected before you opted in are never backfilled.</p>
 
     <h2>One-Time Share Trial</h2>
@@ -53,10 +56,11 @@
     <h2>Third-Party Services</h2>
     <p>The app may use the following third-party services:</p>
     <ul>
-        <li><strong>Cloudflare:</strong> Hosts the one-time trial eligibility service, optional usage statistics, correction uploads and batch import learning uploads, and processes network requests. See <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare’s Privacy Policy</a>.</li>
+        <li><strong>Cloudflare:</strong> Hosts the one-time trial eligibility service, usage statistics, correction uploads and batch import learning uploads, and processes network requests. See <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare’s Privacy Policy</a>.</li>
         <li><strong>Apple StoreKit:</strong> For processing in-app subscriptions. Payments are handled entirely by Apple. We do not have access to your payment information.</li>
         <li><strong>Google AdMob:</strong> For displaying advertisements in the free version. AdMob may collect device identifiers, approximate location, advertising data, product interaction, crash data, performance data, and other diagnostic data for advertising, measurement, analytics, and fraud prevention according to <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</li>
         <li><strong>Google User Messaging Platform:</strong> For presenting and storing advertising consent choices where required. This SDK may process approximate location, product interaction, and performance data for consent and app functionality.</li>
+        <li><strong>Meta (Facebook SDK):</strong> For measuring which of our ads on Facebook and Instagram led to an app install or subscription. The SDK sends app opens, installs and in-app purchase events to Meta. The device advertising identifier is included only if you allow tracking in the iOS prompt; otherwise Meta receives aggregated, privacy-preserving measurements (SKAdNetwork / Aggregated Event Measurement). We do not send your card photos, scan results or account data to Meta. See <a href="https://www.facebook.com/privacy/policy/">Meta's Privacy Policy</a>.</li>
     </ul>
 
     <h2>Advertising Choices</h2>
@@ -66,7 +70,7 @@
     <p>CenterMint Pro is available as a monthly or yearly auto-renewable subscription. Payment is charged to your Apple ID account. Subscriptions automatically renew unless cancelled at least 24 hours before the end of the current period. You can manage subscriptions in your device Settings > Apple ID > Subscriptions.</p>
 
     <h2>Data Storage</h2>
-    <p>Scan history, saved records, and local training samples are stored locally on your device using Apple's on-device storage. Saved scans remain local. Future eligible correction samples (after you explicitly enable sharing), batch-imported photos (after you accept the batch learning notice), and optional usage events (after separate opt-in) may be transmitted; received data is accessible only to authorized CenterMint operators. Files you choose to export or share are handled by the destination you select.</p>
+    <p>Scan history, saved records, and local training samples are stored locally on your device using Apple's on-device storage. Saved scans remain local. Future eligible correction samples (after you explicitly enable sharing), batch-imported photos (after you accept the batch learning notice), and usage events (unless you turn usage statistics off) may be transmitted; received data is accessible only to authorized CenterMint operators. Files you choose to export or share are handled by the destination you select.</p>
 
     <h2>Children's Privacy</h2>
     <p>The app does not knowingly collect any personal information from children under 13.</p>

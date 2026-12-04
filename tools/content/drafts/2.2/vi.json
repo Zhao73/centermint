@@ -1,0 +1,176 @@
+{
+ "_about": "Merged over content/<lang>.json (after the 2.0 draft) when RELEASES['2.2'] is True in tools/build.py. Switch on only after 2.2 is live in the App Store. Never name price data sources, marketplaces or shops.",
+ "title": "Giá thẻ Pokémon & đo căn giữa bằng ảnh | CenterMint",
+ "description": "App iPhone miễn phí: đo căn giữa thẻ từ ảnh, rồi biết đó là thẻ Pokémon nào và giá ở Nhật, Mỹ, châu Âu. Hơn 30.000 thẻ Nhật và hơn 28.000 thẻ tiếng Anh.",
+ "og_title": "CenterMint: đo căn giữa, nhận diện thẻ và giá thẻ Pokémon",
+ "og_description": "App iPhone miễn phí: đo căn giữa thẻ từ ảnh, rồi biết đó là thẻ Pokémon nào và giá ở Nhật, Mỹ, châu Âu. Hơn 30.000 thẻ Nhật và hơn 28.000 thẻ tiếng Anh.",
+ "jsonld": {
+  "0": {
+   "description": "App iPhone miễn phí: đo căn giữa thẻ từ ảnh, rồi biết đó là thẻ Pokémon nào và giá ở Nhật, Mỹ, châu Âu. Hơn 30.000 thẻ Nhật và hơn 28.000 thẻ tiếng Anh.",
+   "softwareVersion": "2.2",
+   "featureList": [
+    "Đo căn giữa thẻ từ ảnh",
+    "Nhận diện thẻ từ cùng tấm ảnh (tên, bộ, số thẻ) và nối với giá",
+    "Giá hơn 30.000 thẻ Pokémon Nhật và hơn 28.000 thẻ tiếng Anh ở Nhật, Mỹ và châu Âu, biểu đồ 30 ngày",
+    "Ghi rõ lý do khi thẻ chưa có giá: thẻ mới, ít lưu thông hoặc gần đây chưa bán",
+    "Giá PSA 10, PSA 9 và hệ số so với thẻ chưa chấm ngay trên kết quả (Pro)",
+    "Thông báo khi giá đổi 5, 10 hoặc 20% (3 thẻ miễn phí) và giá mục tiêu (1 thẻ miễn phí)",
+    "Bộ sưu tập: số lượng, giá mua, tổng giá trị và lãi lỗ",
+    "Tìm theo số thẻ, kể cả số thẻ promo",
+    "Tính lãi và điểm hòa vốn khi gửi chấm, tự điền giá từ danh mục",
+    "Độ rộng viền theo mm hoặc inch, tự nhận kích thước thẻ",
+    "Kiểm tra từng đường với kính lúp",
+    "So với chuẩn căn giữa PSA, BGS và CGC",
+    "Cận cảnh góc và cạnh từ ảnh gốc, căn theo mép cắt ở độ phân giải gốc",
+    "Sổ gửi chấm",
+    "Quét hàng loạt và PDF danh sách gửi chấm",
+    "Đo và nhận diện ngay trên máy, không cần tài khoản",
+    "Kiểu đường kẻ cho thẻ viền trắng, viền đen, foil, thêm khung Bản in thử và Kính",
+    "App có 16 ngôn ngữ"
+   ]
+  }
+ },
+ "hero": {
+  "intro": "CenterMint là app iPhone cho người sưu tập thẻ bài và thẻ thể thao. App đo căn giữa trái/phải và trên/dưới từ ảnh thẻ không bọc, rồi so với chuẩn căn giữa PSA, BGS và CGC đã công bố. Với thẻ Pokémon, cùng tấm ảnh còn cho biết đó là thẻ nào và giá ở Nhật, Mỹ và châu Âu (hơn 30.000 thẻ Nhật và hơn 28.000 thẻ tiếng Anh), giúp bạn quyết định trước khi trả phí chấm điểm. Đây là công cụ độc lập: chỉ đo căn giữa và không dự đoán điểm tổng."
+ },
+ "new": {
+  "eyebrow": "MỚI TRONG PHIÊN BẢN 2.2",
+  "h2": "Một tấm ảnh: căn giữa, tên thẻ và giá",
+  "new_in": "Mới trong phiên bản 2.2",
+  "intro": "Phiên bản 2.2 nhận ra thẻ trong ảnh và hiện giá ngay trên kết quả, đo được nhiều ảnh hơn mà không cần kéo đường, có giá cho nhiều thẻ hơn hẳn và thêm hai kiểu đường kẻ.",
+  "v20": [
+   {
+    "anchor": "identify",
+    "shot": "prices",
+    "title": "Nhận diện thẻ từ ảnh",
+    "plan": "Miễn phí",
+    "pro": false,
+    "body": "Đo xong, CenterMint đọc tên, bộ và số thẻ từ ảnh, tìm thẻ trong danh mục và hiện giá ngay trên kết quả, không cần tự tìm. Khi chắc chắn, app tự nối thẻ; khi chưa chắc, app đưa vài thẻ gần đúng để bạn chạm chọn. Thẻ cùng số nhưng có nhiều bản in như bản thường, mirror holo và Master Ball holo được đổi bằng một lần chạm. Dùng cho thẻ Pokémon tiếng Nhật và tiếng Anh trong danh mục.",
+    "more": [
+     {
+      "anchor": "auto-measure",
+      "title": "Nhiều ảnh được đo tự động hơn",
+      "plan": "Miễn phí",
+      "pro": false,
+      "body": "Mép ngoài và viền được tìm chính xác hơn, nên nhiều ảnh cho kết quả căn giữa mà không cần kéo đường bằng tay. Đo tự động vẫn dành cho thẻ không bọc: hãy lấy thẻ ra khỏi bao hoặc toploader trước khi chụp."
+     },
+     {
+      "anchor": "price-coverage",
+      "title": "Giá cho nhiều thẻ hơn",
+      "plan": "Miễn phí",
+      "pro": false,
+      "body": "Số thẻ trong danh mục chưa có giá giảm mạnh. Khi giá có vẻ bất thường, app vẫn hiện kèm một ghi chú ngắn. Khi thẻ chưa có giá, app nói lý do: thẻ mới chưa có giá, ít lưu thông, hoặc gần đây chưa bán."
+     },
+     {
+      "anchor": "graded-on-result",
+      "title": "PSA 10 và PSA 9 ngay trên kết quả",
+      "plan": "Pro",
+      "pro": true,
+      "body": "Khi thẻ được nhận ra, Pro hiện giá PSA 10 và PSA 9 ngay trên kết quả, và gấp bao nhiêu lần giá thẻ chưa chấm."
+     }
+    ]
+   },
+   {
+    "anchor": "prices",
+    "shot": "prices",
+    "title": "Giá thẻ Pokémon, bản Nhật và bản tiếng Anh",
+    "plan": "Miễn phí",
+    "pro": false,
+    "body": "Tra cứu hơn 30.000 thẻ Pokémon Nhật, từ thẻ promo và thẻ hiếm cao đến thẻ Master Ball mirror, và hơn 28.000 thẻ tiếng Anh với bộ và số thẻ riêng; chuyển qua lại giữa hai loại ở đầu danh mục. Trên trang của thẻ, chọn Nhật (yên), Mỹ (đô la) hoặc châu Âu (euro) để xem giao dịch gần đây và biểu đồ 30 ngày, bên dưới có số tiền ước tính theo đơn vị tiền của bạn. Thẻ Nhật còn cho biết số thẻ đã bán trong 30 ngày qua và khoảng giá tại cửa hàng thẻ. Khi một khu vực không có giao dịch gần đây, app sẽ nói rõ lý do và ghi nhãn giá cửa hàng hoặc giá rao thấp nhất, không đoán mò. Pro còn hiển thị giá thẻ đã chấm như PSA 10 và PSA 9 cùng toàn bộ lịch sử giá.",
+    "more": [
+     {
+      "anchor": "price-alerts",
+      "title": "Thông báo giá",
+      "plan": "Vài thẻ miễn phí · Pro",
+      "pro": true,
+      "body": "Theo dõi một thẻ và nhận thông báo khi giá thay đổi 5, 10 hoặc 20%, tối đa một lần mỗi ngày cho mỗi thẻ (3 thẻ miễn phí). Hoặc đặt giá mục tiêu để biết khi thẻ giảm xuống dưới hoặc tăng lên trên mức đó (1 thẻ miễn phí). Không giới hạn với Pro."
+     },
+     {
+      "anchor": "collection",
+      "title": "Bộ sưu tập của tôi",
+      "plan": "Miễn phí · biểu đồ với Pro",
+      "pro": false,
+      "body": "Thêm các thẻ bạn đang có cùng số lượng và giá đã mua. CenterMint hiển thị tổng giá trị và lời/lỗ trong nháy mắt; Pro có thêm biểu đồ giá trị theo thời gian."
+     },
+     {
+      "anchor": "card-number-search",
+      "title": "Tìm theo số thẻ",
+      "plan": "Miễn phí",
+      "pro": false,
+      "body": "Nhập 025/165, 25, #25, 89/88 hoặc số thẻ promo như SV-P 001. Tên thẻ tìm được bằng tiếng Nhật, tiếng Anh và kana, có hoặc không có dấu cách."
+     }
+    ]
+   },
+   {
+    "anchor": "line-styles",
+    "shot": "styles",
+    "title": "Kiểu đường kẻ cho thẻ của bạn",
+    "plan": "Miễn phí",
+    "pro": false,
+    "body": "Kiểu đường kẻ dành cho thẻ viền trắng, viền đen và thẻ foil, để đường đo luôn rõ trên mọi thẻ. Mới trong 2.2: Bản in thử, có dấu cắt và dấu chồng màu như bản in thử, và Kính, khung trong suốt để thấy được mặt thẻ."
+   }
+  ],
+  "features": {
+   "3": {
+    "body": "Cắt bốn góc và phần giữa bốn cạnh từ ảnh gốc ở độ phân giải gốc để bạn phóng to tìm vết trắng, móp và chia sẻ thành một ảnh ghép. Ứng dụng chỉ hiển thị, không chấm điểm góc hay bề mặt. Từ 2.2, mỗi ảnh cắt được căn theo mép cắt của thẻ trên ảnh độ phân giải gốc, nên vị trí cận cảnh chính xác hơn."
+   }
+  }
+ },
+ "pricing": {
+  "free": [
+   "Đo căn giữa mặt trước và mặt sau ở độ phân giải đầy đủ",
+   "Kính lúp và kiểm tra từng đường, kèm lý do",
+   "So với chuẩn căn giữa của PSA, BGS, CGC",
+   "Bộ sưu tập trên máy, ghép mặt trước/sau, ảnh chia sẻ",
+   "Một lần đo hàng loạt tối đa 5 thẻ mỗi tuần",
+   "Độ rộng viền theo mm hoặc inch, phóng to góc và cạnh 3 thẻ mỗi tuần, và \"Có đáng gửi chấm điểm?\" với một thẻ",
+   "Nhận diện thẻ từ ảnh kèm giá",
+   "Giá hơn 30.000 thẻ Pokémon Nhật và hơn 28.000 thẻ Pokémon tiếng Anh kèm biểu đồ 30 ngày, thông báo giá cho 3 thẻ, thông báo giá mục tiêu cho 1 thẻ và Bộ sưu tập của tôi"
+  ],
+  "pro": [
+   "Giá PSA 10, PSA 9 và hệ số so với thẻ chưa chấm trên kết quả, toàn bộ lịch sử giá, thông báo giá không giới hạn và biểu đồ giá trị bộ sưu tập",
+   "“Có đáng gửi chấm điểm?” và “Phóng to góc và cạnh” cho mọi thẻ",
+   "Sổ gửi chấm",
+   "Quét hàng loạt và xuất CSV",
+   "Trợ lý quyết định và danh sách gửi dạng PDF",
+   "Báo cáo căn giữa, tăng cường ảnh 4K và xuất 4K",
+   "Lưu cấu hình chỉnh sửa, không quảng cáo"
+  ]
+ },
+ "limits": {
+  "items": {
+   "4": "Nhận diện thẻ áp dụng cho thẻ Pokémon tiếng Nhật và tiếng Anh trong danh mục. Thẻ khác vẫn đo được nhưng không được nhận diện, và khi chưa chắc app để bạn chọn thay vì đoán."
+  },
+  "privacy": "Việc đo diễn ra trên iPhone, không cần tài khoản. Nhận diện thẻ cũng chạy trên iPhone: app chỉ tải ảnh trong danh mục để so sánh, ảnh của bạn không được tải lên. Ảnh chỉ rời khỏi máy khi bạn đồng ý: chia sẻ chỉnh sửa mặc định tắt, và nhập hàng loạt sẽ hỏi một lần trước khi tải lên, bạn có thể từ chối. Giá bạn nhập và Sổ gửi chấm chỉ lưu trên máy. Xem chính sách quyền riêng tư để biết chi tiết."
+ },
+ "faq": {
+  "items": {
+   "0": {
+    "q": "Có chụp được thẻ đang trong bao hoặc toploader không?",
+    "a": "Nên lấy thẻ ra để có kết quả tốt nhất. Đo tự động chỉ dành cho thẻ không bọc: bao, toploader hay vỏ chấm điểm có mép và ánh phản chiếu riêng, nên app sẽ đo nhựa thay vì thẻ. Khi phát hiện bao, app báo và chuyển sang căn tay để bạn tự khớp bốn mép thẻ. Nhận diện thẻ đọc tên và số thẻ, nên ánh phản chiếu trên bao cũng có thể khiến app đưa danh sách để bạn chọn."
+   },
+   "5": {
+    "a": "Có, cho hơn 30.000 thẻ Pokémon Nhật và hơn 28.000 thẻ tiếng Anh. Chụp ảnh là app nhận ra thẻ và hiện giá trên kết quả, hoặc bạn tìm trong danh mục theo tên hay số thẻ. Bạn xem giao dịch gần đây ở Nhật, Mỹ hoặc châu Âu với biểu đồ 30 ngày và số tiền tương đương theo tiền của bạn; với thẻ Nhật còn có số giao dịch 30 ngày qua và khoảng giá ở cửa hàng thẻ. Khi thẻ chưa có giá, app nói lý do (thẻ mới, ít lưu thông hoặc gần đây chưa bán) thay vì đoán. Giá thẻ đã chấm (PSA 10, PSA 9…) cần Pro. Giá chỉ để tham khảo, không phải lời mời mua bán."
+   },
+   "7": {
+    "a": "Miễn phí: đo căn giữa ở độ phân giải gốc, độ rộng viền theo mm hoặc inch, kính lúp, kiểm tra từng đường, so với chuẩn PSA/BGS/CGC, nhận diện thẻ kèm giá, thông báo giá cho 3 thẻ, bộ sưu tập, cận cảnh góc và cạnh cho 3 thẻ mỗi tuần, một lượt hàng loạt tối đa 5 thẻ mỗi tuần và tính đáng gửi chấm cho 1 thẻ. Pro: giá PSA 10, PSA 9 và toàn bộ lịch sử giá, thông báo không giới hạn, kiểm tra trước khi gửi chấm cho mọi thẻ, sổ gửi chấm, quét hàng loạt, trợ lý quyết định với PDF danh sách gửi chấm, xuất CSV và 4K, preset và không quảng cáo."
+   },
+   "10": {
+    "q": "App nào đo được độ căn giữa của thẻ bài?",
+    "a": "CenterMint là app iPhone đo căn giữa thẻ từ ảnh. App tìm mép ngoài và viền in của thẻ, hiện tỉ lệ trái/phải và trên/dưới (ví dụ 55/45) cùng độ rộng viền theo mm hoặc inch, rồi so với chuẩn căn giữa PSA, BGS và CGC đã công bố. Dùng cho thẻ không bọc cỡ chuẩn như Pokémon, One Piece, Magic và thẻ thể thao; việc đo là miễn phí."
+   },
+   "11": {
+    "q": "Chụp ảnh có nhận ra thẻ Pokémon và xem giá được không?",
+    "a": "Được. Trong CenterMint, đo xong là app đọc tên, bộ và số thẻ từ cùng tấm ảnh, tìm thẻ trong hơn 30.000 thẻ Nhật và hơn 28.000 thẻ tiếng Anh, rồi hiện giá ở Nhật, Mỹ và châu Âu trên kết quả. Khi chắc chắn, app tự nối thẻ; khi chưa chắc, app đưa vài thẻ để bạn chạm chọn. Nhận diện thẻ là miễn phí. <a href=\"https://centermint.app/guides/scan-card-price/\">Cách nhận diện thẻ và xem giá từ ảnh (tiếng Anh)</a>"
+   },
+   "12": {
+    "q": "Xem giá thẻ Pokémon bản Nhật bằng cách nào?",
+    "a": "Chụp ảnh trong CenterMint, hoặc tìm trong danh mục theo tên tiếng Nhật, tiếng Anh, kana hay số thẻ (như 025/165 hoặc SV-P 001). Trang thẻ hiện giao dịch gần đây trên thị trường Nhật bằng yên với biểu đồ 30 ngày, số giao dịch 30 ngày qua và khoảng giá ở cửa hàng thẻ, cùng giá ở Mỹ và châu Âu nếu thẻ có bán ở đó. Giá chỉ để tham khảo, không phải lời mời mua bán."
+   },
+   "13": {
+    "q": "Nhận diện thẻ có chính xác không? Nhận sai thì sao?",
+    "a": "App chỉ tự nối thẻ khi đủ chắc chắn; ngoài ra app đưa danh sách để bạn chọn. Nếu nối sai, chạm “Không phải thẻ này?” rồi chọn thẻ khác hoặc tìm kiếm. Ảnh có tên và số thẻ ở dưới rõ nét, không lóa cho kết quả tốt nhất. Nhận diện thẻ không làm thay đổi kết quả đo căn giữa."
+   }
+  }
+ }
+}

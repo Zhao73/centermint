@@ -1,0 +1,132 @@
+{
+ "_about": "Merged over content/pt-BR.json when RELEASES['2.0'] is True. Never name price data sources or marketplaces.",
+ "title": "Preços de cartas Pokémon e centralização | CenterMint",
+ "description": "App grátis para iPhone: meça a centralização, consulte preços de mais de 30.000 cartas Pokémon japonesas e mais de 28.000 inglesas no Japão, EUA e Europa e veja se vale a pena graduar.",
+ "og_description": "App grátis para iPhone: meça a centralização, consulte preços de mais de 30.000 cartas Pokémon japonesas e mais de 28.000 inglesas no Japão, EUA e Europa e veja se vale a pena graduar.",
+ "og_title": "CenterMint: centralização, checagem antes de graduar e preços de cartas Pokémon",
+ "jsonld": {
+  "0": {
+   "description": "App grátis para iPhone: meça a centralização, consulte preços de mais de 30.000 cartas Pokémon japonesas e mais de 28.000 inglesas no Japão, EUA e Europa e veja se vale a pena graduar.",
+   "featureList": [
+    "Medição da centralização a partir de uma foto",
+    "Preços de mais de 30.000 cartas Pokémon japonesas e mais de 28.000 inglesas no Japão, EUA e Europa, com gráfico de 30 dias",
+    "Alertas de preço em 5, 10 ou 20% (3 cartas grátis) e alertas de preço-alvo (1 carta grátis)",
+    "Minha coleção: quantidade, preço de compra, valor total e lucro ou prejuízo",
+    "Busca por número da carta, inclusive números de promo",
+    "Worth Grading?: cálculo de lucro e ponto de equilíbrio com preços do catálogo",
+    "Margens em milímetros ou polegadas com tamanho de carta automático",
+    "Conferência guiada linha por linha com lupa",
+    "Comparação com as referências da PSA, BGS e CGC",
+    "Close-ups de cantos e bordas da foto original",
+    "Submission Log dos envios",
+    "Escaneamento em lote e lista de envio em PDF",
+    "Processamento no aparelho, sem conta",
+    "Estilos de linha para cartas de borda branca, borda preta e foil",
+    "App em 16 idiomas"
+   ],
+   "inLanguage": [
+    "en",
+    "ja",
+    "ko",
+    "vi",
+    "zh-Hans",
+    "zh-Hant",
+    "de",
+    "fr",
+    "es",
+    "it",
+    "pt-BR",
+    "nl",
+    "sv",
+    "da",
+    "nb",
+    "el"
+   ]
+  }
+ },
+ "hero": {
+  "lede": "Meça as margens, veja o preço da carta e decida se ela compensa a taxa de graduação.",
+  "intro": "O CenterMint é um app para iPhone voltado a colecionadores de cartas colecionáveis e esportivas. Ele mede a centralização esquerda/direita e superior/inferior a partir de uma foto da carta fora do sleeve, compara o resultado com as referências de centralização publicadas pela PSA, BGS e CGC, mostra preços de mais de 30.000 cartas Pokémon japonesas e mais de 28.000 inglesas no Japão, EUA e Europa, e ajuda você a decidir antes de pagar pela avaliação. É uma ferramenta independente: mede apenas a centralização e não prevê uma nota completa."
+ },
+ "new": {
+  "eyebrow": "NOVIDADES DA VERSÃO 2.1",
+  "h2": "Veja o preço antes de graduar",
+  "new_in": "Novidades da versão 2.1",
+  "intro": "As versões 2.0 e 2.1 trazem preços de cartas Pokémon japonesas e inglesas, alertas de preço, uma coleção que acompanha quanto valem as suas cartas e um Worth Grading? que preenche os preços para você.",
+  "v20": [
+   {
+    "anchor": "prices",
+    "shot": "prices",
+    "title": "Preços de cartas Pokémon, japonesas e inglesas",
+    "plan": "Grátis",
+    "pro": false,
+    "body": "Pesquise entre mais de 30.000 cartas Pokémon japonesas, de promos e raridades altas até espelhos Master Ball, e mais de 28.000 cartas inglesas com seus próprios sets e números; alterne entre as duas no topo do catálogo. Na página da carta, escolha Japão (iene), EUA (dólar) ou Europa (euro) para ver as vendas recentes e um gráfico de 30 dias, com um valor aproximado na sua moeda logo abaixo. As cartas japonesas também mostram quantas foram vendidas nos últimos 30 dias e a faixa de preço nas lojas de cartas. Se uma região não tiver vendas recentes, o app explica o motivo e diferencia o preço de loja ou o menor anúncio, sem chutar. O Pro também mostra preços de cartas graduadas, como PSA 10 e PSA 9, e o histórico completo.",
+    "more": [
+     {
+      "anchor": "price-alerts",
+      "title": "Alertas de preço",
+      "plan": "Algumas cartas grátis · Pro",
+      "pro": true,
+      "body": "Siga uma carta e receba um aviso quando o preço mudar 5, 10 ou 20%, no máximo uma vez por dia por carta (3 cartas grátis). Ou defina um preço-alvo e saiba quando a carta cair abaixo dele ou subir acima (1 carta grátis). Ilimitado com o Pro."
+     },
+     {
+      "anchor": "collection",
+      "title": "Minha coleção",
+      "plan": "Grátis · gráfico com o Pro",
+      "pro": false,
+      "body": "Adicione as cartas que você tem, com a quantidade e o quanto pagou. O CenterMint mostra de relance o valor total e o seu lucro ou prejuízo; o Pro acrescenta um gráfico da evolução do valor."
+     },
+     {
+      "anchor": "card-number-search",
+      "title": "Busca por número da carta",
+      "plan": "Grátis",
+      "pro": false,
+      "body": "Digite 025/165, 25, #25, 89/88 ou um número de promo como SV-P 001. Os nomes das cartas funcionam em japonês, inglês e kana, com ou sem espaços."
+     }
+    ]
+   },
+   {
+    "anchor": "line-styles",
+    "shot": "styles",
+    "title": "Estilo de linha para a sua carta",
+    "plan": "Grátis",
+    "pro": false,
+    "body": "Novos estilos de linha para cartas de borda branca, borda preta e foil, para que as linhas de medição fiquem visíveis em qualquer carta."
+   }
+  ]
+ },
+ "limits": {
+  "items": {
+   "2": "Os preços são referências para as cartas do catálogo (mais de 30.000 cartas Pokémon japonesas e mais de 28.000 inglesas). Não são ofertas de compra ou venda, e o app não prevê preços nem a chance de um 10. Para outras cartas, o Worth Grading? usa os preços que você informa."
+  },
+  "languages": "O app está disponível em 16 idiomas: inglês, japonês, coreano, vietnamita, chinês simplificado, chinês tradicional, alemão, francês, espanhol, italiano, português (Brasil), holandês, sueco, dinamarquês, norueguês e grego."
+ },
+ "faq": {
+  "items": {
+   "5": {
+    "q": "O CenterMint mostra preços de cartas?",
+    "a": "Sim, para mais de 30.000 cartas Pokémon japonesas e mais de 28.000 inglesas. Você vê as vendas recentes no Japão, nos EUA ou na Europa com um gráfico de 30 dias e um valor aproximado na sua moeda; nas cartas japonesas, também o número de vendas dos últimos 30 dias e a faixa de preço nas lojas de cartas. Cartas sem vendas recentes são sinalizadas em vez de estimadas. Preços de cartas graduadas (PSA 10, PSA 9 e mais) exigem o Pro. Os preços são referências, não ofertas de compra ou venda. Para cartas fora do catálogo, você informa os últimos preços de venda no Worth Grading?."
+   }
+  }
+ },
+ "pricing": {
+  "free": [
+   "Medição da centralização de frente e verso em resolução total",
+   "Lupa e Guided line check, com o motivo",
+   "Comparação com as referências de centralização da PSA, BGS e CGC",
+   "Coleção local, pares frente/verso e imagens para compartilhar",
+   "Um lote de até 5 cartas toda semana",
+   "Margens em mm ou polegadas, closes dos cantos e bordas em 3 cartas por semana e o Worth Grading? em uma carta",
+   "Preços de mais de 30.000 cartas Pokémon japonesas e mais de 28.000 inglesas com gráfico de 30 dias, alertas de preço em 3 cartas, um alerta de preço-alvo em 1 carta e Minha coleção"
+  ],
+  "pro": [
+   "Preços de cartas graduadas (PSA 10, PSA 9 e mais), histórico completo, alertas de preço ilimitados e um gráfico do valor da coleção",
+   "Worth Grading? e Corner &amp; Edge Close-ups para todas as cartas",
+   "Submission Log",
+   "Escaneamento em lote e exportação CSV",
+   "Assistente de decisão com lista de envio em PDF",
+   "Relatório de centralização, melhoria de imagem 4K e exportações 4K",
+   "Predefinições salvas e sem anúncios"
+  ]
+ }
+}

@@ -1,0 +1,385 @@
+{
+  "updated": "2026-12-04",
+  "cards": [
+    {
+      "slug": "umbreon-vmax-s6a-095",
+      "card_id": 1017204,
+      "set_code": "S6a",
+      "number": "095/069",
+      "rarity": "HR",
+      "era": "swsh",
+      "border_type": "full-art-silver",
+      "name": {
+        "en": "Umbreon VMAX",
+        "ja": "ブラッキーVMAX",
+        "zh-Hans": "月亮伊布VMAX"
+      },
+      "set_name": {
+        "en": "Eevee Heroes",
+        "ja": "強化拡張パック「イーブイヒーローズ」",
+        "zh-Hans": "强化扩展包「伊布英雄」"
+      }
+    },
+    {
+      "slug": "rayquaza-vmax-s7r-083",
+      "card_id": 978364,
+      "set_code": "S7R",
+      "number": "083/067",
+      "rarity": "HR",
+      "era": "swsh",
+      "border_type": "full-art-silver",
+      "name": {
+        "en": "Rayquaza VMAX",
+        "ja": "レックウザVMAX",
+        "zh-Hans": "烈空坐VMAX"
+      },
+      "set_name": {
+        "en": "Blue Sky Stream",
+        "ja": "拡張パック「蒼空ストリーム」",
+        "zh-Hans": "扩展包「苍空烈流」"
+      }
+    },
+    {
+      "slug": "giratina-v-s11-111",
+      "card_id": 1103907,
+      "set_code": "S11",
+      "number": "111/100",
+      "rarity": "SR",
+      "era": "swsh",
+      "border_type": "full-art-silver",
+      "name": {
+        "en": "Giratina V",
+        "ja": "ギラティナV",
+        "zh-Hans": "骑拉帝纳V"
+      },
+      "set_name": {
+        "en": "Lost Abyss",
+        "ja": "拡張パック「ロストアビス」",
+        "zh-Hans": "扩展包「失落深渊」"
+      }
+    },
+    {
+      "slug": "lugia-v-s12-110",
+      "card_id": 1090629,
+      "set_code": "S12",
+      "number": "110/098",
+      "rarity": "SR",
+      "era": "swsh",
+      "border_type": "full-art-silver",
+      "name": {
+        "en": "Lugia V",
+        "ja": "ルギアV",
+        "zh-Hans": "洛奇亚V"
+      },
+      "set_name": {
+        "en": "Paradigm Trigger",
+        "ja": "拡張パック「パラダイムトリガー」",
+        "zh-Hans": "扩展包「典范扳机」"
+      }
+    },
+    {
+      "slug": "charizard-ex-151-sv2a-201",
+      "card_id": 1886174,
+      "set_code": "SV2a",
+      "number": "201/165",
+      "rarity": "SAR",
+      "era": "sv",
+      "border_type": "sv-silver",
+      "name": {
+        "en": "Charizard ex",
+        "ja": "リザードンex",
+        "zh-Hans": "喷火龙ex"
+      },
+      "set_name": {
+        "en": "Pokemon Card 151",
+        "ja": "強化拡張パック「ポケモンカード151」",
+        "zh-Hans": "强化扩展包「宝可梦卡牌151」"
+      }
+    },
+    {
+      "slug": "pikachu-151-master-ball-sv2a-025",
+      "card_id": 1887088,
+      "set_code": "SV2a",
+      "number": "025/165",
+      "rarity": "Common",
+      "era": "sv",
+      "border_type": "sv-silver",
+      "name": {
+        "en": "Pikachu (Master Ball Pattern)",
+        "ja": "ピカチュウ（マスターボールミラー）",
+        "zh-Hans": "皮卡丘（大师球闪）"
+      },
+      "set_name": {
+        "en": "Pokemon Card 151",
+        "ja": "強化拡張パック「ポケモンカード151」",
+        "zh-Hans": "强化扩展包「宝可梦卡牌151」"
+      }
+    },
+    {
+      "slug": "gengar-151-master-ball-sv2a-094",
+      "card_id": 1887093,
+      "set_code": "SV2a",
+      "number": "094/165",
+      "rarity": "Rare",
+      "era": "sv",
+      "border_type": "sv-silver",
+      "name": {
+        "en": "Gengar (Master Ball Pattern)",
+        "ja": "ゲンガー（マスターボールミラー）",
+        "zh-Hans": "耿鬼（大师球闪）"
+      },
+      "set_name": {
+        "en": "Pokemon Card 151",
+        "ja": "強化拡張パック「ポケモンカード151」",
+        "zh-Hans": "强化扩展包「宝可梦卡牌151」"
+      }
+    },
+    {
+      "slug": "mew-ex-sar-sv4a-347",
+      "card_id": 1863483,
+      "set_code": "SV4a",
+      "number": "347/190",
+      "rarity": "SAR",
+      "era": "sv",
+      "border_type": "sv-silver",
+      "name": {
+        "en": "Mew ex",
+        "ja": "ミュウex",
+        "zh-Hans": "梦幻ex"
+      },
+      "set_name": {
+        "en": "Shiny Treasure ex",
+        "ja": "ハイクラスパック「シャイニートレジャーex」",
+        "zh-Hans": "高级扩展包「闪色宝藏ex」"
+      }
+    },
+    {
+      "slug": "team-rockets-mewtwo-ex-sv10-125",
+      "card_id": 1119743,
+      "set_code": "SV10",
+      "number": "125/098",
+      "rarity": "SAR",
+      "era": "sv",
+      "border_type": "sv-silver",
+      "name": {
+        "en": "Team Rocket's Mewtwo ex",
+        "ja": "ロケット団のミュウツーex",
+        "zh-Hans": "火箭队的超梦ex"
+      },
+      "set_name": {
+        "en": "The Glory of Team Rocket",
+        "ja": "拡張パック「ロケット団の栄光」",
+        "zh-Hans": "扩展包「火箭队的荣光」"
+      }
+    },
+    {
+      "slug": "umbreon-ex-sar-sv8a-217",
+      "card_id": 1865264,
+      "set_code": "SV8a",
+      "number": "217/187",
+      "rarity": "SAR",
+      "era": "sv",
+      "border_type": "sv-silver",
+      "name": {
+        "en": "Umbreon ex",
+        "ja": "ブラッキーex",
+        "zh-Hans": "月亮伊布ex"
+      },
+      "set_name": {
+        "en": "Terastal Fest ex",
+        "ja": "ハイクラスパック「テラスタルフェスex」",
+        "zh-Hans": "高级扩展包「太晶庆典ex」"
+      }
+    },
+    {
+      "slug": "mario-pikachu-xy-p-293",
+      "card_id": 1698171,
+      "set_code": "XY-P",
+      "number": "293/XY-P",
+      "rarity": "Common",
+      "era": "xy",
+      "border_type": "full-art-promo",
+      "name": {
+        "en": "Mario Pikachu",
+        "ja": "マリオピカチュウ",
+        "zh-Hans": "马力欧皮卡丘"
+      },
+      "set_name": {
+        "en": "XY-P Promo Cards",
+        "ja": "プロモカード「XY-P」",
+        "zh-Hans": "活动卡「XY-P」"
+      }
+    },
+    {
+      "slug": "team-skull-pikachu-sm-p-013",
+      "card_id": 1828695,
+      "set_code": "SM-P",
+      "number": "013/SM-P",
+      "rarity": "Special",
+      "era": "sm",
+      "border_type": "full-art-promo",
+      "name": {
+        "en": "Pretend Team Skull Pikachu",
+        "ja": "スカル団ごっこピカチュウ",
+        "zh-Hans": "骷髅队服装的皮卡丘"
+      },
+      "set_name": {
+        "en": "SM-P Promo Cards",
+        "ja": "プロモカード「SM-P」",
+        "zh-Hans": "活动卡「SM-P」"
+      }
+    },
+    {
+      "slug": "poncho-eevee-sm-p-143",
+      "card_id": 1828914,
+      "set_code": "SM-P",
+      "number": "143/SM-P",
+      "rarity": "Special",
+      "era": "sm",
+      "border_type": "full-art-promo",
+      "name": {
+        "en": "Poncho-wearing Eevee",
+        "ja": "ポンチョを着たイーブイ",
+        "zh-Hans": "穿着斗篷的伊布"
+      },
+      "set_name": {
+        "en": "SM-P Promo Cards",
+        "ja": "プロモカード「SM-P」",
+        "zh-Hans": "活动卡「SM-P」"
+      }
+    },
+    {
+      "slug": "m-charizard-ex-cp6-091",
+      "card_id": 1014366,
+      "set_code": "CP6",
+      "number": "091/087",
+      "rarity": "SR",
+      "era": "xy",
+      "border_type": "full-art-gold",
+      "name": {
+        "en": "M Charizard EX",
+        "ja": "MリザードンEX",
+        "zh-Hans": "M喷火龙EX"
+      },
+      "set_name": {
+        "en": "Expansion Pack 20th Anniversary",
+        "ja": "コンセプトパック「ポケットモンスターカードゲーム 拡張パック 20th Anniversary」",
+        "zh-Hans": "概念包「宝可梦卡牌游戏 扩展包 20周年」"
+      }
+    },
+    {
+      "slug": "base-set-charizard-pmcg1",
+      "card_id": 1009331,
+      "set_code": "PMCG1",
+      "number": "Holo",
+      "rarity": "Holo Rare",
+      "era": "classic",
+      "border_type": "vintage-yellow",
+      "name": {
+        "en": "Charizard",
+        "ja": "リザードン",
+        "zh-Hans": "喷火龙"
+      },
+      "set_name": {
+        "en": "Expansion Pack",
+        "ja": "第1弾 拡張パック",
+        "zh-Hans": "第1弹 扩展包"
+      }
+    },
+    {
+      "slug": "shining-mew-corocoro",
+      "card_id": 847645,
+      "set_code": "CoroCoro",
+      "number": "Holo",
+      "rarity": "None",
+      "era": "classic",
+      "border_type": "vintage-yellow",
+      "name": {
+        "en": "Shining Mew",
+        "ja": "ひかるミュウ",
+        "zh-Hans": "闪耀梦幻"
+      },
+      "set_name": {
+        "en": "CoroCoro Promo Cards",
+        "ja": "コロコロコミック付録プロモ",
+        "zh-Hans": "快乐快乐月刊附录活动卡"
+      }
+    },
+    {
+      "slug": "karens-umbreon-vs-091",
+      "card_id": 1251797,
+      "set_code": "VS",
+      "number": "091/141",
+      "rarity": "Holo Rare",
+      "era": "e",
+      "border_type": "vintage-e",
+      "name": {
+        "en": "Karen's Umbreon",
+        "ja": "カリンのブラッキー★",
+        "zh-Hans": "梨花的月亮伊布"
+      },
+      "set_name": {
+        "en": "Pokemon VS",
+        "ja": "ポケモンカード★VS",
+        "zh-Hans": "宝可梦卡牌★VS"
+      }
+    },
+    {
+      "slug": "dragonite-v-s7r-074",
+      "card_id": 978359,
+      "set_code": "S7R",
+      "number": "074/067",
+      "rarity": "SR",
+      "era": "swsh",
+      "border_type": "full-art-silver",
+      "name": {
+        "en": "Dragonite V",
+        "ja": "カイリューV",
+        "zh-Hans": "快龙V"
+      },
+      "set_name": {
+        "en": "Blue Sky Stream",
+        "ja": "拡張パック「蒼空ストリーム」",
+        "zh-Hans": "扩展包「苍空烈流」"
+      }
+    },
+    {
+      "slug": "gengar-vmax-sgg-020",
+      "card_id": 804318,
+      "set_code": "SGG",
+      "number": "020/019",
+      "rarity": "None",
+      "era": "swsh",
+      "border_type": "full-art-silver",
+      "name": {
+        "en": "Gengar VMAX",
+        "ja": "ゲンガーVMAX",
+        "zh-Hans": "耿鬼VMAX"
+      },
+      "set_name": {
+        "en": "Gengar VMAX High-Class Deck",
+        "ja": "ハイクラスデッキ「ゲンガーVMAX」",
+        "zh-Hans": "高级卡组「耿鬼VMAX」"
+      }
+    },
+    {
+      "slug": "greninja-ex-sv5a-090",
+      "card_id": 997947,
+      "set_code": "SV5a",
+      "number": "090/066",
+      "rarity": "SAR",
+      "era": "sv",
+      "border_type": "sv-silver",
+      "name": {
+        "en": "Greninja ex",
+        "ja": "ゲッコウガex",
+        "zh-Hans": "甲贺忍蛙ex"
+      },
+      "set_name": {
+        "en": "Crimson Haze",
+        "ja": "強化拡張パック「クリムゾンヘイズ」",
+        "zh-Hans": "强化扩展包「绯红薄雾」"
+      }
+    }
+  ]
+}

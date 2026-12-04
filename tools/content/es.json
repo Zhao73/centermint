@@ -1,9 +1,9 @@
 {
  "lang": "es",
- "title": "CenterMint: centrado de cartas antes de graduar | PSA, BGS, CGC",
- "description": "App para iPhone: mide el centrado de tus cartas, amplía esquinas y bordes y calcula si compensa pagar la graduación. Referencias de PSA, BGS y CGC.",
+ "title": "Centrado de cartas antes de graduar | CenterMint",
+ "description": "App gratis para iPhone: mide el centrado y el ancho de los márgenes en mm o pulgadas, amplía esquinas y bordes y calcula si vale la pena gradear. Referencias de PSA, BGS y CGC.",
  "og_title": "CenterMint: centrado de cartas antes de graduar | PSA, BGS, CGC",
- "og_description": "App para iPhone: mide el centrado de tus cartas, amplía esquinas y bordes y calcula si compensa pagar la graduación. Referencias de PSA, BGS y CGC.",
+ "og_description": "App gratis para iPhone: mide el centrado y el ancho de los márgenes en mm o pulgadas, amplía esquinas y bordes y calcula si vale la pena gradear. Referencias de PSA, BGS y CGC.",
  "og_locale": "es_ES",
  "extra_head": [],
  "jsonld": [
@@ -13,7 +13,7 @@
    "@id": "https://centermint.app/#app",
    "name": "CenterMint",
    "url": "https://centermint.app/es/",
-   "description": "App para iPhone: mide el centrado de tus cartas, amplía esquinas y bordes y calcula si compensa pagar la graduación. Referencias de PSA, BGS y CGC.",
+   "description": "App gratis para iPhone: mide el centrado y el ancho de los márgenes en mm o pulgadas, amplía esquinas y bordes y calcula si vale la pena gradear. Referencias de PSA, BGS y CGC.",
    "inLanguage": [
     "en",
     "ja",
@@ -37,6 +37,7 @@
    },
    "featureList": [
     "Medición del centrado a partir de una foto",
+    "Márgenes en milímetros o pulgadas con tamaño de carta automático",
     "Revisión línea a línea con lupa",
     "Comparación con las referencias de PSA, BGS y CGC",
     "Worth Grading?: cálculo de ganancia y punto de equilibrio",
@@ -74,6 +75,14 @@
     },
     {
      "@type": "Question",
+     "name": "¿CenterMint muestra el ancho de los márgenes en milímetros o pulgadas?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí, gratis. Bajo cada proporción, la app muestra el ancho de cada margen en mm o pulgadas (también puedes ocultarlo). Convierte con el tamaño de carta que detecta en la foto: 63 × 88 mm para cartas estándar, 2,5 × 3,5 pulgadas para deportivas y 59 × 86 mm para cartas pequeñas como Yu-Gi-Oh!. También puedes fijar el tamaño en Ajustes."
+     }
+    },
+    {
+     "@type": "Question",
      "name": "¿Qué centrado necesita un PSA 10?",
      "acceptedAnswer": {
       "@type": "Answer",
@@ -90,10 +99,10 @@
     },
     {
      "@type": "Question",
-     "name": "¿CenterMint consulta precios de eBay o del mercado?",
+     "name": "¿CenterMint consulta precios de mercado?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "No. La app no se conecta a eBay ni a ningún servicio de precios y no adivina precios. Introduces tú los precios de venta recientes, que se guardan en el dispositivo para cada carta."
+      "text": "No. La app no se conecta a ningún marketplace ni servicio de precios y no adivina precios. Introduces tú los precios de venta recientes, que se guardan en el dispositivo para cada carta."
      }
     },
     {
@@ -109,7 +118,7 @@
      "name": "¿Qué es gratis y qué requiere Pro?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Gratis: medición del centrado a resolución completa, lupa, Guided line check, comparación PSA/BGS/CGC, un lote de hasta 5 cartas y la revisión previa a la graduación (Worth Grading? y primeros planos) en una carta a tu elección. Pro: esa revisión para todas las cartas, Submission Log, escaneo por lotes, asistente de decisión con lista de envío en PDF, exportación CSV y 4K, ajustes guardados y sin anuncios."
+      "text": "Gratis: medición del centrado a resolución completa, márgenes en mm o pulgadas, lupa, revisión línea por línea, comparación con las referencias de PSA, BGS y CGC, primeros planos de esquinas y bordes en 3 cartas por semana, un lote de hasta 5 cartas cada semana y Worth Grading? con una carta a elegir. Pro añade esas herramientas para todas las cartas, el registro de envíos, la medición por lotes, el asistente de decisión con lista en PDF, exportación CSV y 4K, ajustes guardados y sin anuncios."
      }
     },
     {
@@ -180,7 +189,7 @@
  "new": {
   "eyebrow": "NOVEDADES DE LA VERSIÓN 1.9",
   "h2": "Antes de pagar la graduación",
-  "intro": "La versión 1.9 ayuda con la decisión que cuesta dinero: ¿merece la pena enviar esta carta? La interfaz de la app está en inglés; por eso los nombres de las funciones aparecen tal como se ven en pantalla.",
+  "intro": "La versión 1.11 muestra los márgenes en mm o pulgadas, coloca los primeros planos de esquinas y bordes justo debajo del resultado y da más cada semana a los usuarios gratuitos.",
   "features": [
    {
     "title": "Guided line check",
@@ -198,11 +207,11 @@
     "title": "Worth Grading?",
     "plan": "Pro · 1 carta gratis",
     "pro": true,
-    "body": "Introduce los precios de venta de la carta sin graduar, en PSA 9 y en PSA 10 (o los equivalentes de BGS y CGC), la tarifa de graduación y la comisión de venta. CenterMint muestra cuánto ganarías o perderías frente a vender sin graduar y el precio mínimo de la nota máxima para recuperar el coste. Las notas que el centrado no permite quedan fuera. Los precios los introduces tú."
+    "body": "Introduce los precios de venta de la carta sin graduar, en PSA 9 y en PSA 10 (o los equivalentes de BGS y CGC), la tarifa de graduación y la comisión de venta. CenterMint muestra cuánto ganarías o perderías frente a vender sin graduar y el precio mínimo de la nota máxima para recuperar el coste. Las notas que el centrado no permite quedan fuera. En las cartas Pokémon del catálogo, eliges la carta y los precios se rellenan solos (precios graduados con Pro); en las demás, los introduces tú."
    },
    {
     "title": "Corner &amp; Edge Close-ups",
-    "plan": "Pro · 1 carta gratis",
+    "plan": "Gratis en 3 cartas por semana · Pro",
     "pro": true,
     "body": "Recorta las cuatro esquinas y el centro de los cuatro bordes de la foto original a resolución completa para ampliar y buscar blanqueamiento y golpes, y compartir un collage. La app solo los muestra; no puntúa esquinas ni superficie."
    },
@@ -212,7 +221,12 @@
     "pro": true,
     "body": "Registra cada envío, su coste y las notas recibidas. Consulta tu porcentaje de notas máximas, el total gastado en graduación y si las notas se mantuvieron dentro del límite de centrado medido."
    }
-  ]
+  ],
+  "v111": {
+   "title": "Márgenes en mm o pulgadas",
+   "plan": "Gratis",
+   "body": "Cada resultado muestra bajo la proporción el ancho real de cada margen, para compararlo con una regla o un calibre. Elige mm, pulgadas u oculto en Ajustes. El tamaño de la carta se detecta en la foto: cartas estándar de 63 × 88 mm (Pokémon, One Piece, Magic), deportivas de 2,5 × 3,5 pulgadas y el formato pequeño de Yu-Gi-Oh! de 59 × 86 mm."
+  }
  },
  "measure": {
   "h2": "Una medición que te indica dónde mirar mejor",
@@ -233,8 +247,8 @@
    "Lupa y Guided line check, con el motivo",
    "Comparación con las referencias de centrado de PSA, BGS y CGC",
    "Colección local, pares anverso/reverso e imágenes para compartir",
-   "Un lote de hasta 5 cartas",
-   "Worth Grading? y Corner &amp; Edge Close-ups en una carta a tu elección"
+   "Un lote de hasta 5 cartas cada semana",
+   "Márgenes en mm o pulgadas, primeros planos de esquinas y bordes en 3 cartas por semana y Worth Grading? con una carta"
   ],
   "pro_title": "CenterMint Pro",
   "pro": [
@@ -252,7 +266,7 @@
   "items": [
    "No evalúa esquinas, bordes, superficie ni autenticidad, y no predice una nota de PSA, BGS o CGC ni la probabilidad de un 10.",
    "No garantiza ningún resultado. Las referencias de centrado sirven solo para comparar con los estándares publicados. CenterMint no está afiliado a PSA, Beckett, CGC, Pokémon ni a ninguna editorial de cartas.",
-   "No obtiene ni estima precios y no se conecta a eBay. Worth Grading? usa los precios que introduces.",
+   "No obtiene ni estima precios y no se conecta a ningún marketplace. Worth Grading? usa los precios que introduces.",
    "La medición automática es para cartas sin funda. En cartas full-art sin marco impreso, las líneas interiores siguen el marco de la ilustración y el resultado es solo orientativo."
   ],
   "privacy": "La medición se hace en tu iPhone y no necesita cuenta. Las fotos solo salen del dispositivo si lo aceptas: compartir correcciones está desactivado por defecto y la importación por lotes pregunta una vez antes de subir, y puedes negarte. Los precios que introduces y el Submission Log se quedan en el dispositivo. Consulta la política de privacidad.",
@@ -280,16 +294,20 @@
     "a": "Depende de la foto y de las líneas que confirmes. Las diferencias son pequeñas: con 3 mm de borde a cada lado, pasar de 50/50 a 55/45 supone solo 0,3 mm. CenterMint ajusta los marcos dorados y plateados borde a borde con precisión subpíxel y marca las líneas dudosas, pero no promete un porcentaje de precisión único. Revisa las líneas marcadas con la lupa y repite las fotos borrosas o con reflejos."
    },
    {
+    "q": "¿CenterMint muestra el ancho de los márgenes en milímetros o pulgadas?",
+    "a": "Sí, gratis. Bajo cada proporción, la app muestra el ancho de cada margen en mm o pulgadas (también puedes ocultarlo). Convierte con el tamaño de carta que detecta en la foto: 63 × 88 mm para cartas estándar, 2,5 × 3,5 pulgadas para deportivas y 59 × 86 mm para cartas pequeñas como Yu-Gi-Oh!. También puedes fijar el tamaño en Ajustes."
+   },
+   {
     "q": "¿Qué centrado necesita un PSA 10?",
-    "a": "La guía publicada por PSA para Gem Mint 10 es de aproximadamente 55/45 o mejor en el anverso y 75/25 en el reverso; PSA 9, unos 60/40 en el anverso y 90/10 en el reverso. BGS y CGC publican sus propias escalas, algunas solo para ciertas categorías. El centrado es un criterio más: un buen centrado no garantiza la nota. Consulta las páginas oficiales antes de enviar."
+    "a": "La guía publicada por PSA para Gem Mint 10 es de aproximadamente 55/45 o mejor en el anverso y 75/25 en el reverso; PSA 9, unos 60/40 en el anverso y 90/10 en el reverso. BGS y CGC publican sus propias escalas, algunas solo para ciertas categorías. El centrado es un criterio más: un buen centrado no garantiza la nota. Consulta las páginas oficiales antes de enviar. <a href=\"https://centermint.app/es/guides/centering-standards/\">Todos los valores de centrado de PSA, BGS y CGC por nota.</a>"
    },
    {
     "q": "¿Cómo decide Worth Grading? si compensa graduar?",
     "a": "Para cada nota: ganancia extra = (precio graduado − precio sin graduar) × (1 − comisión de venta) − tarifa de graduación. La comisión se paga tanto si vendes sin graduar como graduada, así que solo reduce la diferencia de precio. El precio de equilibrio de la nota máxima = precio sin graduar + tarifa ÷ (1 − comisión). Si incluso la nota inferior (como PSA 9) deja ganancia, compensa; si solo la nota máxima gana, depende de esquinas y superficie; si ninguna nota gana o el centrado impide la nota rentable, no compensa. La app nunca estima la probabilidad de un 10."
    },
    {
-    "q": "¿CenterMint consulta precios de eBay o del mercado?",
-    "a": "No. La app no se conecta a eBay ni a ningún servicio de precios y no adivina precios. Introduces tú los precios de venta recientes, que se guardan en el dispositivo para cada carta."
+    "q": "¿CenterMint consulta precios de mercado?",
+    "a": "No. La app no se conecta a ningún marketplace ni servicio de precios y no adivina precios. Introduces tú los precios de venta recientes, que se guardan en el dispositivo para cada carta."
    },
    {
     "q": "¿CenterMint revisa esquinas, bordes y superficie?",
@@ -297,7 +315,7 @@
    },
    {
     "q": "¿Qué es gratis y qué requiere Pro?",
-    "a": "Gratis: medición del centrado a resolución completa, lupa, Guided line check, comparación PSA/BGS/CGC, un lote de hasta 5 cartas y la revisión previa a la graduación (Worth Grading? y primeros planos) en una carta a tu elección. Pro: esa revisión para todas las cartas, Submission Log, escaneo por lotes, asistente de decisión con lista de envío en PDF, exportación CSV y 4K, ajustes guardados y sin anuncios."
+    "a": "Gratis: medición del centrado a resolución completa, márgenes en mm o pulgadas, lupa, revisión línea por línea, comparación con las referencias de PSA, BGS y CGC, primeros planos de esquinas y bordes en 3 cartas por semana, un lote de hasta 5 cartas cada semana y Worth Grading? con una carta a elegir. Pro añade esas herramientas para todas las cartas, el registro de envíos, la medición por lotes, el asistente de decisión con lista en PDF, exportación CSV y 4K, ajustes guardados y sin anuncios."
    },
    {
     "q": "¿Está CenterMint afiliado a PSA, BGS o CGC?",

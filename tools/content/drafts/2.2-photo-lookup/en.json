@@ -1,0 +1,24 @@
+{
+ "_about": "Merged after the 2.2 draft when RELEASES['2.2-photo-lookup'] (and '2.2') are True: the catalog's Scan a card entry. Switch on only if that entry ships in the live build.",
+ "jsonld": {
+  "0": {
+   "featureList": {
+    "18": "Scan a card from the catalog to open its price page"
+   }
+  }
+ },
+ "new": {
+  "v20": {
+   "0": {
+    "body": "After measuring, CenterMint reads the card’s name, set and number from the photo, finds it in the catalog and shows its price right on the result. No searching. When it is sure, it links the card for you; when it is not, it shows a few likely cards to tap. Cards that share a number but come in several prints, such as regular, mirror holo and Master Ball holo, switch with one tap. Works with the Japanese and English Pokémon cards in the catalog. In the catalog, Scan a card opens a card’s price page straight from a photo, without measuring."
+   }
+  }
+ },
+ "faq": {
+  "items": {
+   "11": {
+    "a": "Yes. In CenterMint, after you measure a card, the app reads its name, set and number from the same photo, finds it among 30,000+ Japanese and 28,000+ English Pokémon cards and shows its price in Japan, the US and Europe on the result. When it is sure, it links the card automatically; when it is not, it shows a few likely cards to tap. Identification is free. You can also tap Scan a card in the catalog to open a card’s price page from a photo, without measuring. <a href=\"https://centermint.app/guides/scan-card-price/\">How to identify a card and check its price from a photo</a>"
+   }
+  }
+ }
+}

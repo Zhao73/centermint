@@ -1,0 +1,24 @@
+{
+ "_about": "Merged after the 2.2 draft when RELEASES['2.2-photo-lookup'] (and '2.2') are True: the catalog's Scan a card entry. Switch on only if that entry ships in the live build.",
+ "jsonld": {
+  "0": {
+   "featureList": {
+    "18": "圖鑑「拍照查價」：拍一張卡直接打開它的價格頁"
+   }
+  }
+ },
+ "new": {
+  "v20": {
+   "0": {
+    "body": "量完置中後，App 從照片讀出卡名、系列和編號，在圖鑑裡找到這張卡，結果頁直接顯示它的價格，不用自己搜尋。有把握才自動連上；沒把握時列出幾張候選，點一下選對的。同一卡號有普通版、鏡面閃、大師球閃等多個版本的，一點就能切換。支援圖鑑裡的日版和英文版寶可夢卡。在圖鑑點「拍照查價」，不用量置中，拍一張卡就能直接打開它的價格頁。"
+   }
+  }
+ },
+ "faq": {
+  "items": {
+   "11": {
+    "a": "能。在 CenterMint 量完置中，App 會從同一張照片讀出卡名、系列和編號，在收錄 3 萬多張日版、2.8 萬多張英文版的圖鑑裡找到這張卡，結果頁直接顯示它在日本、美國、歐洲的價格。有把握就自動連上，沒把握就列出候選讓你點選。認卡免費。在圖鑑點「拍照查價」，不量置中也能拍一張直接打開價格頁。 <a href=\"https://centermint.app/zh-Hans/guides/scan-card-price/\">怎麼用拍照認卡查價格（簡體中文）</a>"
+   }
+  }
+ }
+}

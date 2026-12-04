@@ -1,0 +1,132 @@
+{
+ "_about": "Merged over content/en.json when RELEASES['2.0'] is True in tools/build.py. Switch on only after 2.0 is live in the App Store. Never name price data sources or marketplaces.",
+ "title": "Card Centering Check & Pokémon Card Prices | CenterMint",
+ "description": "Free iPhone app: measure card centering, check prices for 30,000+ Japanese and 28,000+ English Pokémon cards in Japan, the US and Europe, and see if a card is worth grading.",
+ "og_description": "Free iPhone app: measure card centering, check prices for 30,000+ Japanese and 28,000+ English Pokémon cards in Japan, the US and Europe, and see if a card is worth grading.",
+ "og_title": "CenterMint: Card Centering, Grading Check & Pokémon Card Prices",
+ "jsonld": {
+  "0": {
+   "description": "Free iPhone app: measure card centering, check prices for 30,000+ Japanese and 28,000+ English Pokémon cards in Japan, the US and Europe, and see if a card is worth grading.",
+   "featureList": [
+    "Card centering measurement from a photo",
+    "Prices for 30,000+ Japanese and 28,000+ English Pokémon cards in Japan, the US and Europe with a 30-day chart",
+    "Price alerts on moves of 5, 10 or 20% (3 cards free) and target price alerts (1 card free)",
+    "My collection: quantity, purchase price, total value and gain or loss",
+    "Search by card number, including promo numbers",
+    "Worth Grading? profit and break-even calculator that fills in catalog prices",
+    "Border widths in millimetres or inches with automatic card size",
+    "Guided line-by-line border check with a loupe",
+    "PSA, BGS and CGC centering reference comparison",
+    "Corner and edge close-ups from the original photo",
+    "Submission Log for grading submissions",
+    "Batch scanning and submission checklist PDF",
+    "On-device measurement, no account",
+    "Line styles for white-border, black-border and foil cards",
+    "App in 16 languages"
+   ],
+   "inLanguage": [
+    "en",
+    "ja",
+    "ko",
+    "vi",
+    "zh-Hans",
+    "zh-Hant",
+    "de",
+    "fr",
+    "es",
+    "it",
+    "pt-BR",
+    "nl",
+    "sv",
+    "da",
+    "nb",
+    "el"
+   ]
+  }
+ },
+ "hero": {
+  "lede": "Measure the borders, look up what the card sells for, then decide whether it is worth the grading fee.",
+  "intro": "CenterMint is an iPhone app for trading-card and sports-card collectors. It measures left/right and top/bottom centering from a photo of a raw card, compares the result with the published PSA, BGS and CGC centering references, shows prices for 30,000+ Japanese and 28,000+ English Pokémon cards in Japan, the US and Europe, and helps you decide before you pay to grade. It is an independent tool: it measures centering only and does not predict a full grade."
+ },
+ "new": {
+  "eyebrow": "NEW IN VERSION 2.1",
+  "h2": "Know the price before you grade",
+  "new_in": "New in version 2.1",
+  "intro": "Versions 2.0 and 2.1 add prices for Japanese and English Pokémon cards, price alerts, a collection that tracks what your cards are worth, and a Worth Grading? that fills in the prices for you.",
+  "v20": [
+   {
+    "anchor": "prices",
+    "shot": "prices",
+    "title": "Pokémon card prices, Japanese and English",
+    "plan": "Free",
+    "pro": false,
+    "body": "Look up 30,000+ Japanese Pokémon cards, from promos and high rarities to Master Ball mirrors, and 28,000+ English cards with their own sets and numbers; switch between the two at the top of the catalog. On a card page, pick Japan (yen), the US (dollars) or Europe (euros) to see recent sales and a 30-day chart, with a rough amount in your own currency underneath. Japanese cards also show how many sold in the last 30 days and the price range at card shops. When a region has no recent sales, the app says why and labels the shop price or lowest listing instead of guessing. Pro adds graded prices such as PSA 10 and PSA 9 and the full price history.",
+    "more": [
+     {
+      "anchor": "price-alerts",
+      "title": "Price alerts",
+      "plan": "Free on a few cards · Pro",
+      "pro": true,
+      "body": "Follow a card and get a notification when its price moves by 5, 10 or 20%, at most once a day per card (3 cards free). Or set a target price and hear when the card drops below or rises above it (1 card free). Unlimited with Pro."
+     },
+     {
+      "anchor": "collection",
+      "title": "My collection",
+      "plan": "Free · chart with Pro",
+      "pro": false,
+      "body": "Add the cards you own with the quantity and what you paid. CenterMint shows the total value and your gain or loss at a glance; Pro adds a value-over-time chart."
+     },
+     {
+      "anchor": "card-number-search",
+      "title": "Search by card number",
+      "plan": "Free",
+      "pro": false,
+      "body": "Type 025/165, 25, #25, 89/88 or a promo number such as SV-P 001. Card names work in Japanese, English and kana, with or without spaces."
+     }
+    ]
+   },
+   {
+    "anchor": "line-styles",
+    "shot": "styles",
+    "title": "Line styles for your card",
+    "plan": "Free",
+    "pro": false,
+    "body": "Line styles made for white-border, black-border and foil cards, so the measuring lines stay visible on any card."
+   }
+  ]
+ },
+ "limits": {
+  "items": {
+   "2": "Prices are references for the cards in the catalog (30,000+ Japanese and 28,000+ English Pokémon cards). They are not offers to buy or sell, and the app does not predict prices or the chance of a 10. For other cards, Worth Grading? uses the prices you enter."
+  },
+  "languages": "The app is available in 16 languages: English, Japanese, Korean, Vietnamese, Simplified Chinese, Traditional Chinese, German, French, Spanish, Italian, Brazilian Portuguese, Dutch, Swedish, Danish, Norwegian and Greek."
+ },
+ "faq": {
+  "items": {
+   "5": {
+    "q": "Does CenterMint show card prices?",
+    "a": "Yes, for 30,000+ Japanese and 28,000+ English Pokémon cards. You see recent sales in Japan, the US or Europe with a 30-day chart and a rough amount in your own currency; for Japanese cards, also the number of sales in the last 30 days and the card-shop price range. Cards without recent sales are labeled as such instead of guessed. Graded prices (PSA 10, PSA 9 and more) need Pro. Prices are references, not offers to buy or sell. For cards outside the catalog, you enter recent sold prices yourself in Worth Grading?."
+   }
+  }
+ },
+ "pricing": {
+  "free": [
+   "Front and back centering measurement at full resolution",
+   "Loupe and the guided line check, with the reason each line needs a look",
+   "Comparison with PSA, BGS and CGC centering references",
+   "Local library with front/back pairing, and share images",
+   "A batch of up to 5 cards every week",
+   "Border widths in mm or inches, Corner &amp; Edge Close-ups on 3 cards a week, and Worth Grading? on one card",
+   "Prices for 30,000+ Japanese and 28,000+ English Pokémon cards with a 30-day chart, price alerts on 3 cards, a target price alert on 1 card, and My collection"
+  ],
+  "pro": [
+   "Graded prices (PSA 10, PSA 9 and more), full price history, unlimited price alerts and a collection value chart",
+   "Worth Grading? and Corner &amp; Edge Close-ups for every card",
+   "Submission Log",
+   "Batch scanning and CSV export",
+   "Decision assistant with a submission checklist PDF",
+   "Centering report, 4K image enhancement and 4K exports",
+   "Saved presets and no ads"
+  ]
+ }
+}

@@ -1,0 +1,176 @@
+{
+ "_about": "Merged over content/<lang>.json (after the 2.0 draft) when RELEASES['2.2'] is True in tools/build.py. Switch on only after 2.2 is live in the App Store. Never name price data sources, marketplaces or shops.",
+ "title": "Card Centering & Pokémon Card Prices from a Photo | CenterMint",
+ "description": "Free iPhone app: measure card centering from a photo, then see which Pokémon card it is and what it sells for in Japan, the US and Europe. 30,000+ Japanese and 28,000+ English cards.",
+ "og_title": "CenterMint: Card Centering, Card Identification & Pokémon Card Prices",
+ "og_description": "Free iPhone app: measure card centering from a photo, then see which Pokémon card it is and what it sells for in Japan, the US and Europe. 30,000+ Japanese and 28,000+ English cards.",
+ "jsonld": {
+  "0": {
+   "description": "Free iPhone app: measure card centering from a photo, then see which Pokémon card it is and what it sells for in Japan, the US and Europe. 30,000+ Japanese and 28,000+ English cards.",
+   "softwareVersion": "2.2",
+   "featureList": [
+    "Card centering measurement from a photo",
+    "Card identification from the same photo (name, set and number), linked to its price",
+    "Prices for 30,000+ Japanese and 28,000+ English Pokémon cards in Japan, the US and Europe with a 30-day chart",
+    "A reason shown when a card has no price: new card, rarely traded or no recent sales",
+    "PSA 10 and PSA 9 prices and the multiple over raw on the result (Pro)",
+    "Price alerts on moves of 5, 10 or 20% (3 cards free) and target price alerts (1 card free)",
+    "My collection: quantity, purchase price, total value and gain or loss",
+    "Search by card number, including promo numbers",
+    "Worth Grading? profit and break-even calculator that fills in catalog prices",
+    "Border widths in millimetres or inches with automatic card size",
+    "Guided line-by-line border check with a loupe",
+    "PSA, BGS and CGC centering reference comparison",
+    "Corner and edge close-ups aligned to the cut edge at full resolution",
+    "Submission Log for grading submissions",
+    "Batch scanning and submission checklist PDF",
+    "On-device measurement and identification, no account",
+    "Line styles for white-border, black-border and foil cards, plus Proof and Glass frames",
+    "App in 16 languages"
+   ]
+  }
+ },
+ "hero": {
+  "intro": "CenterMint is an iPhone app for trading-card and sports-card collectors. It measures left/right and top/bottom centering from a photo of a raw card and compares the result with the published PSA, BGS and CGC centering references. For Pokémon cards, the same photo tells you which card it is and what it sells for in Japan, the US and Europe (30,000+ Japanese and 28,000+ English cards), so you can decide before you pay to grade. It is an independent tool: it measures centering only and does not predict a full grade."
+ },
+ "new": {
+  "eyebrow": "NEW IN VERSION 2.2",
+  "h2": "One photo: the centering, the card and its price",
+  "new_in": "New in version 2.2",
+  "intro": "Version 2.2 recognizes the card in your photo and shows its price on the result, measures more photos without moving lines by hand, has prices for many more cards, and adds two line styles.",
+  "v20": [
+   {
+    "anchor": "identify",
+    "shot": "prices",
+    "title": "Identify the card from your photo",
+    "plan": "Free",
+    "pro": false,
+    "body": "After measuring, CenterMint reads the card’s name, set and number from the photo, finds it in the catalog and shows its price right on the result. No searching. When it is sure, it links the card for you; when it is not, it shows a few likely cards to tap. Cards that share a number but come in several prints, such as regular, mirror holo and Master Ball holo, switch with one tap. Works with the Japanese and English Pokémon cards in the catalog.",
+    "more": [
+     {
+      "anchor": "auto-measure",
+      "title": "More photos measured automatically",
+      "plan": "Free",
+      "pro": false,
+      "body": "The outer edge and the borders are found more reliably, so more photos give a centering result without moving lines by hand. Automatic measurement is still for raw cards: take the card out of a sleeve or top loader before shooting."
+     },
+     {
+      "anchor": "price-coverage",
+      "title": "Prices for more cards",
+      "plan": "Free",
+      "pro": false,
+      "body": "Far fewer catalog cards are left without a price. When a price looks unusual, it is still shown with a short note. When a card has no price, the app says why: a new card with no market yet, a card that rarely trades, or no recent sales."
+     },
+     {
+      "anchor": "graded-on-result",
+      "title": "PSA 10 and PSA 9 on the result",
+      "plan": "Pro",
+      "pro": true,
+      "body": "Once the card is recognized, Pro shows what it sells for as PSA 10 and PSA 9 right on the result, and how many times the raw price that is."
+     }
+    ]
+   },
+   {
+    "anchor": "prices",
+    "shot": "prices",
+    "title": "Pokémon card prices, Japanese and English",
+    "plan": "Free",
+    "pro": false,
+    "body": "Look up 30,000+ Japanese Pokémon cards, from promos and high rarities to Master Ball mirrors, and 28,000+ English cards with their own sets and numbers; switch between the two at the top of the catalog. On a card page, pick Japan (yen), the US (dollars) or Europe (euros) to see recent sales and a 30-day chart, with a rough amount in your own currency underneath. Japanese cards also show how many sold in the last 30 days and the price range at card shops. When a region has no recent sales, the app says why and labels the shop price or lowest listing instead of guessing. Pro adds graded prices such as PSA 10 and PSA 9 and the full price history.",
+    "more": [
+     {
+      "anchor": "price-alerts",
+      "title": "Price alerts",
+      "plan": "Free on a few cards · Pro",
+      "pro": true,
+      "body": "Follow a card and get a notification when its price moves by 5, 10 or 20%, at most once a day per card (3 cards free). Or set a target price and hear when the card drops below or rises above it (1 card free). Unlimited with Pro."
+     },
+     {
+      "anchor": "collection",
+      "title": "My collection",
+      "plan": "Free · chart with Pro",
+      "pro": false,
+      "body": "Add the cards you own with the quantity and what you paid. CenterMint shows the total value and your gain or loss at a glance; Pro adds a value-over-time chart."
+     },
+     {
+      "anchor": "card-number-search",
+      "title": "Search by card number",
+      "plan": "Free",
+      "pro": false,
+      "body": "Type 025/165, 25, #25, 89/88 or a promo number such as SV-P 001. Card names work in Japanese, English and kana, with or without spaces."
+     }
+    ]
+   },
+   {
+    "anchor": "line-styles",
+    "shot": "styles",
+    "title": "Line styles for your card",
+    "plan": "Free",
+    "pro": false,
+    "body": "Line styles made for white-border, black-border and foil cards, so the measuring lines stay visible on any card. New in 2.2: Proof, with trim marks and registration marks like a print proof, and Glass, a see-through frame that lets the card show through."
+   }
+  ],
+  "features": {
+   "3": {
+    "body": "Crops all four corners and the middle of all four edges from the original photo at full resolution, so you can zoom in for whitening and dings and share a collage. The app shows the close-ups; it does not score corners or surface. Since 2.2, each crop is aligned to the card’s cut edge on the full-resolution photo, so the close-ups sit more precisely."
+   }
+  }
+ },
+ "pricing": {
+  "free": [
+   "Front and back centering measurement at full resolution",
+   "Loupe and the guided line check, with the reason each line needs a look",
+   "Comparison with PSA, BGS and CGC centering references",
+   "Local library with front/back pairing, and share images",
+   "A batch of up to 5 cards every week",
+   "Border widths in mm or inches, Corner &amp; Edge Close-ups on 3 cards a week, and Worth Grading? on one card",
+   "Card identification from your photo, with the card’s price",
+   "Prices for 30,000+ Japanese and 28,000+ English Pokémon cards with a 30-day chart, price alerts on 3 cards, a target price alert on 1 card, and My collection"
+  ],
+  "pro": [
+   "PSA 10 and PSA 9 prices with the multiple over raw on the result, full price history, unlimited price alerts and a collection value chart",
+   "Worth Grading? and Corner &amp; Edge Close-ups for every card",
+   "Submission Log",
+   "Batch scanning and CSV export",
+   "Decision assistant with a submission checklist PDF",
+   "Centering report, 4K image enhancement and 4K exports",
+   "Saved presets and no ads"
+  ]
+ },
+ "limits": {
+  "items": {
+   "4": "Card identification covers the Japanese and English Pokémon cards in the catalog. Other cards are measured but not identified, and when the app is not sure it asks you to pick instead of guessing."
+  },
+  "privacy": "Measurement runs on your iPhone and needs no account. Card identification runs on your iPhone too: the app downloads catalog images to compare, and your photo is not uploaded. Card photos leave the device only if you opt in: correction sharing is off by default, and batch import asks once before uploading, which you can decline. Prices you enter and your Submission Log stay on the device. See the privacy policy for details."
+ },
+ "faq": {
+  "items": {
+   "0": {
+    "q": "Can I scan a card in a sleeve or top loader?",
+    "a": "Take it out first for the best result. Automatic measurement works on raw cards only: a sleeve, top loader or slab adds its own edges and glare, so the app would measure plastic instead of the card. When it detects a sleeve, it tells you and switches to manual alignment, where you line up the four card edges yourself. Card identification reads the name and number, so glare on a sleeve can also make the app ask you to pick the card."
+   },
+   "5": {
+    "a": "Yes, for 30,000+ Japanese and 28,000+ English Pokémon cards. Take a photo and the app recognizes the card and shows its price on the result, or search the catalog by name or card number. You see recent sales in Japan, the US or Europe with a 30-day chart and a rough amount in your own currency; for Japanese cards, also the number of sales in the last 30 days and the card-shop price range. When a card has no price, the app says why (a new card, rarely traded or no recent sales) instead of guessing. Graded prices (PSA 10, PSA 9 and more) need Pro. Prices are references, not offers to buy or sell."
+   },
+   "7": {
+    "a": "Free: centering measurement at full resolution, border widths in mm or inches, the loupe, the guided line check, PSA/BGS/CGC reference comparison, card identification with prices, price alerts on 3 cards, My collection, Corner &amp; Edge Close-ups on 3 cards a week, a batch of up to 5 cards a week, and Worth Grading? on one card. Pro: PSA 10 and PSA 9 prices and the full price history, unlimited alerts, pre-grading checks on every card, Submission Log, batch scanning, the decision assistant with a submission checklist PDF, CSV and 4K exports, presets and no ads."
+   },
+   "10": {
+    "q": "What app can measure trading card centering?",
+    "a": "CenterMint is an iPhone app that measures card centering from a photo. It finds the card’s outer edge and printed border, shows the left/right and top/bottom ratios (for example 55/45) with border widths in mm or inches, and compares them with the published PSA, BGS and CGC centering references. It works on raw standard-size cards such as Pokémon, One Piece, Magic: The Gathering and sports cards, and measuring is free."
+   },
+   "11": {
+    "q": "Can an app identify a Pokémon card from a photo and show its price?",
+    "a": "Yes. In CenterMint, after you measure a card, the app reads its name, set and number from the same photo, finds it among 30,000+ Japanese and 28,000+ English Pokémon cards and shows its price in Japan, the US and Europe on the result. When it is sure, it links the card automatically; when it is not, it shows a few likely cards to tap. Identification is free. <a href=\"https://centermint.app/guides/scan-card-price/\">How to identify a card and check its price from a photo</a>"
+   },
+   "12": {
+    "q": "How do I check the price of a Japanese Pokémon card?",
+    "a": "Take a photo in CenterMint, or search the catalog by Japanese or English name, kana or card number (such as 025/165 or SV-P 001). The card page shows recent sales in the Japanese market in yen with a 30-day chart, the number of sales in the last 30 days and the card-shop price range, plus US and European prices when the card sells there. Prices are references, not offers to buy or sell."
+   },
+   "13": {
+    "q": "Is card identification accurate? What if it picks the wrong card?",
+    "a": "It links a card automatically only when it is confident; otherwise it shows candidates for you to choose. If a linked card is wrong, tap “Not this card?” and pick another or search. Photos with the name and the number at the bottom sharp and free of glare work best. Identification never changes the centering result."
+   }
+  }
+ }
+}

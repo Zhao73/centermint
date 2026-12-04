@@ -1,9 +1,9 @@
 {
  "lang": "de",
- "title": "CenterMint: Karten-Zentrierung vor dem Grading messen | PSA, BGS, CGC",
- "description": "iPhone-App: Zentrierung von Sammelkarten messen, Ecken und Kanten vergrößern und prüfen, ob sich die Grading-Gebühr lohnt. PSA-, BGS- und CGC-Referenzen.",
+ "title": "Karten-Zentrierung vor dem Grading messen | CenterMint",
+ "description": "Gratis-iPhone-App: Zentrierung und Randbreiten in mm oder Zoll messen, Ecken und Kanten vergrößern und prüfen, ob sich Grading lohnt. Mit PSA-, BGS- und CGC-Referenzen.",
  "og_title": "CenterMint: Karten-Zentrierung vor dem Grading messen | PSA, BGS, CGC",
- "og_description": "iPhone-App: Zentrierung von Sammelkarten messen, Ecken und Kanten vergrößern und prüfen, ob sich die Grading-Gebühr lohnt. PSA-, BGS- und CGC-Referenzen.",
+ "og_description": "Gratis-iPhone-App: Zentrierung und Randbreiten in mm oder Zoll messen, Ecken und Kanten vergrößern und prüfen, ob sich Grading lohnt. Mit PSA-, BGS- und CGC-Referenzen.",
  "og_locale": "de_DE",
  "extra_head": [],
  "jsonld": [
@@ -13,7 +13,7 @@
    "@id": "https://centermint.app/#app",
    "name": "CenterMint",
    "url": "https://centermint.app/de/",
-   "description": "iPhone-App: Zentrierung von Sammelkarten messen, Ecken und Kanten vergrößern und prüfen, ob sich die Grading-Gebühr lohnt. PSA-, BGS- und CGC-Referenzen.",
+   "description": "Gratis-iPhone-App: Zentrierung und Randbreiten in mm oder Zoll messen, Ecken und Kanten vergrößern und prüfen, ob sich Grading lohnt. Mit PSA-, BGS- und CGC-Referenzen.",
    "inLanguage": [
     "en",
     "ja",
@@ -37,6 +37,7 @@
    },
    "featureList": [
     "Karten-Zentrierung per Foto messen",
+    "Randbreiten in Millimetern oder Zoll mit automatischer Kartengröße",
     "Linie für Linie mit Lupe prüfen",
     "Vergleich mit PSA-, BGS- und CGC-Zentrierung",
     "Worth Grading?: Gewinn- und Break-even-Rechner",
@@ -74,6 +75,14 @@
     },
     {
      "@type": "Question",
+     "name": "Zeigt CenterMint die Randbreiten in Millimetern oder Zoll?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Ja, gratis. Unter jedem Verhältnis steht die Breite jedes Rands in mm oder Zoll (auch ausblendbar). Umgerechnet wird mit der Kartengröße, die die App am Foto erkennt: 63 × 88 mm für Standardkarten, 2,5 × 3,5 Zoll für Sportkarten und 59 × 86 mm für kleinere Karten wie Yu-Gi-Oh!. Die Größe lässt sich in den Einstellungen auch fest wählen."
+     }
+    },
+    {
+     "@type": "Question",
      "name": "Welche Zentrierung braucht eine PSA 10?",
      "acceptedAnswer": {
       "@type": "Answer",
@@ -90,10 +99,10 @@
     },
     {
      "@type": "Question",
-     "name": "Ruft CenterMint eBay- oder Marktpreise ab?",
+     "name": "Ruft CenterMint Marktpreise ab?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Nein. Die App ist weder mit eBay noch mit einem Preisdienst verbunden und rät keine Preise. Du trägst aktuelle Verkaufspreise selbst ein; sie werden pro Karte auf dem Gerät gespeichert."
+      "text": "Nein. Die App ist weder mit einem Marktplatz noch mit einem Preisdienst verbunden und rät keine Preise. Du trägst aktuelle Verkaufspreise selbst ein; sie werden pro Karte auf dem Gerät gespeichert."
      }
     },
     {
@@ -109,7 +118,7 @@
      "name": "Was ist kostenlos, was braucht Pro?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Kostenlos: Zentrierungsmessung in voller Auflösung, Lupe, Guided line check, Vergleich mit PSA/BGS/CGC, ein Batch mit bis zu 5 Karten und die Grading-Vorabprüfung (Worth Grading? und Close-ups) für eine Karte deiner Wahl. Pro: diese Vorabprüfung für jede Karte, Submission Log, Batch-Scans, Entscheidungsassistent mit Einsendeliste als PDF, CSV- und 4K-Export, Vorlagen und keine Werbung."
+      "text": "Gratis: Zentrierungsmessung in voller Auflösung, Randbreiten in mm oder Zoll, Lupe, Linie-für-Linie-Prüfung, Vergleich mit PSA-, BGS- und CGC-Referenzen, Ecken- und Kanten-Nahaufnahmen für 3 Karten pro Woche, jede Woche ein Stapel mit bis zu 5 Karten und Worth Grading? an einer Karte deiner Wahl. Pro bietet diese Werkzeuge für jede Karte, dazu Einsendungsbuch, Stapelmessung, Entscheidungshilfe mit Checklisten-PDF, CSV- und 4K-Export, Vorlagen und keine Werbung."
      }
     },
     {
@@ -180,7 +189,7 @@
  "new": {
   "eyebrow": "NEU IN VERSION 1.9",
   "h2": "Bevor du für das Grading bezahlst",
-  "intro": "Version 1.9 hilft bei der Entscheidung, die Geld kostet: Lohnt es sich, diese Karte einzuschicken? Die App-Oberfläche ist auf Englisch; die Funktionsnamen stehen deshalb so, wie du sie in der App siehst.",
+  "intro": "Version 1.11 zeigt die Ränder in mm oder Zoll, holt die Nahaufnahmen von Ecken und Kanten direkt unter das Ergebnis und gibt Gratisnutzern jede Woche mehr.",
   "features": [
    {
     "title": "Guided line check",
@@ -198,11 +207,11 @@
     "title": "Worth Grading?",
     "plan": "Pro · 1 Karte gratis",
     "pro": true,
-    "body": "Trage die Verkaufspreise ungegradet, PSA 9 und PSA 10 ein (oder die BGS- und CGC-Stufen), dazu Grading-Gebühr und Verkaufsgebühr. CenterMint zeigt, wie viel mehr oder weniger du im Vergleich zum Verkauf ohne Grading erzielst und ab welchem Preis für die Top-Note sich das Grading rechnet. Noten, die die Zentrierung nicht zulässt, werden ausgeschlossen. Die Preise gibst du selbst ein."
+    "body": "Trage die Verkaufspreise ungegradet, PSA 9 und PSA 10 ein (oder die BGS- und CGC-Stufen), dazu Grading-Gebühr und Verkaufsgebühr. CenterMint zeigt, wie viel mehr oder weniger du im Vergleich zum Verkauf ohne Grading erzielst und ab welchem Preis für die Top-Note sich das Grading rechnet. Noten, die die Zentrierung nicht zulässt, werden ausgeschlossen. Bei Pokémon-Karten aus dem Katalog wählst du die Karte und die Preise werden eingetragen (gegradete Preise mit Pro); bei anderen Karten gibst du sie selbst ein."
    },
    {
     "title": "Corner &amp; Edge Close-ups",
-    "plan": "Pro · 1 Karte gratis",
+    "plan": "3 Karten pro Woche gratis · Pro",
     "pro": true,
     "body": "Schneidet alle vier Ecken und die Mitte aller vier Kanten in voller Auflösung aus dem Originalfoto aus, damit du Weißstellen und Dellen vergrößert prüfen und als Collage teilen kannst. Die App zeigt nur; sie bewertet weder Ecken noch Oberfläche."
    },
@@ -212,7 +221,12 @@
     "pro": true,
     "body": "Halte jede Einsendung, die Kosten und die zurückgekommenen Noten fest. Du siehst die Quote der Top-Noten, die gesamten Grading-Gebühren und ob die Noten innerhalb der gemessenen Zentrierungsgrenze lagen."
    }
-  ]
+  ],
+  "v111": {
+   "title": "Randbreiten in mm oder Zoll",
+   "plan": "Gratis",
+   "body": "Jedes Ergebnis zeigt unter dem Verhältnis die echte Breite jedes Rands – direkt vergleichbar mit Lineal oder Messschieber. In den Einstellungen wählst du mm, Zoll oder aus. Die Kartengröße erkennt die App am Foto: Standardkarten 63 × 88 mm (Pokémon, One Piece, Magic), Sportkarten 2,5 × 3,5 Zoll und das kleinere Yu-Gi-Oh!-Format 59 × 86 mm."
+  }
  },
  "measure": {
   "h2": "Messen, das zeigt, wo du genauer hinsehen solltest",
@@ -233,8 +247,8 @@
    "Lupe und Guided line check mit Begründung",
    "Vergleich mit den Zentrierungsreferenzen von PSA, BGS und CGC",
    "Lokale Sammlung, Vorder-/Rückseiten-Paare, Bilder teilen",
-   "Ein Batch mit bis zu 5 Karten",
-   "Worth Grading? und Corner &amp; Edge Close-ups für eine Karte deiner Wahl"
+   "Jede Woche ein Stapel mit bis zu 5 Karten",
+   "Randbreiten in mm oder Zoll, Ecken- und Kanten-Nahaufnahmen für 3 Karten pro Woche und Worth Grading? an einer Karte"
   ],
   "pro_title": "CenterMint Pro",
   "pro": [
@@ -252,7 +266,7 @@
   "items": [
    "Keine Bewertung von Ecken, Kanten, Oberfläche oder Echtheit und keine Vorhersage einer PSA-, BGS- oder CGC-Note oder der Chance auf eine 10.",
    "Keine Garantie für ein Grading-Ergebnis. Die Zentrierungsreferenzen dienen nur dem Vergleich mit veröffentlichten Standards. CenterMint ist nicht mit PSA, Beckett, CGC, Pokémon oder einem Kartenverlag verbunden.",
-   "Keine Preisabfrage oder -schätzung und keine Verbindung zu eBay. Worth Grading? rechnet mit den Preisen, die du eingibst.",
+   "Keine Preisabfrage oder -schätzung und keine Verbindung zu einem Marktplatz. Worth Grading? rechnet mit den Preisen, die du eingibst.",
    "Die automatische Messung gilt für Karten ohne Hülle. Bei Full-Art-Karten ohne gedruckten Rahmen folgen die inneren Linien dem Bildrahmen; das Ergebnis ist nur ein Richtwert."
   ],
   "privacy": "Die Messung läuft auf deinem iPhone und braucht kein Konto. Fotos verlassen das Gerät nur mit deiner Zustimmung: Das Teilen von Korrekturen ist standardmäßig aus, und beim Batch-Import fragt die App einmal vor dem Hochladen – du kannst ablehnen. Eingegebene Preise und das Submission Log bleiben auf dem Gerät. Details in der Datenschutzerklärung.",
@@ -280,16 +294,20 @@
     "a": "Das hängt vom Foto und von den bestätigten Linien ab. Es geht um kleine Abstände: Bei 3 mm Rand auf jeder Seite liegen zwischen 50/50 und 55/45 nur 0,3 mm. CenterMint passt goldene und silberne Ränder kantenweise mit Subpixel-Genauigkeit an und markiert unsichere Linien, nennt aber keine pauschale Genauigkeit in Prozent. Prüfe markierte Linien mit der Lupe und wiederhole unscharfe oder spiegelnde Fotos."
    },
    {
+    "q": "Zeigt CenterMint die Randbreiten in Millimetern oder Zoll?",
+    "a": "Ja, gratis. Unter jedem Verhältnis steht die Breite jedes Rands in mm oder Zoll (auch ausblendbar). Umgerechnet wird mit der Kartengröße, die die App am Foto erkennt: 63 × 88 mm für Standardkarten, 2,5 × 3,5 Zoll für Sportkarten und 59 × 86 mm für kleinere Karten wie Yu-Gi-Oh!. Die Größe lässt sich in den Einstellungen auch fest wählen."
+   },
+   {
     "q": "Welche Zentrierung braucht eine PSA 10?",
-    "a": "Die veröffentlichte Richtlinie von PSA für Gem Mint 10 lautet etwa 55/45 oder besser auf der Vorderseite und 75/25 auf der Rückseite; PSA 9 etwa 60/40 vorne und 90/10 hinten. BGS und CGC veröffentlichen eigene Skalen, teils nur für bestimmte Kartenkategorien. Zentrierung ist nur ein Kriterium; gute Zentrierung garantiert keine Note. Prüfe vor dem Einschicken die offiziellen Seiten."
+    "a": "Die veröffentlichte Richtlinie von PSA für Gem Mint 10 lautet etwa 55/45 oder besser auf der Vorderseite und 75/25 auf der Rückseite; PSA 9 etwa 60/40 vorne und 90/10 hinten. BGS und CGC veröffentlichen eigene Skalen, teils nur für bestimmte Kartenkategorien. Zentrierung ist nur ein Kriterium; gute Zentrierung garantiert keine Note. Prüfe vor dem Einschicken die offiziellen Seiten. <a href=\"https://centermint.app/de/guides/centering-standards/\">Alle Zentrierungswerte von PSA, BGS und CGC je Note.</a>"
    },
    {
     "q": "Wie entscheidet Worth Grading?, ob sich das Grading lohnt?",
     "a": "Für jede Note gilt: Mehrerlös = (Preis gegradet − Preis ungegradet) × (1 − Verkaufsgebühr) − Grading-Gebühr. Die Verkaufsgebühr fällt in beiden Fällen an, deshalb wird nur die Preisdifferenz damit verrechnet. Der Break-even-Preis für die Top-Note ist Preis ungegradet + Grading-Gebühr ÷ (1 − Verkaufsgebühr). Lohnt sich schon die zweitbeste Note (etwa PSA 9), lohnt sich das Grading; rechnet sich nur die Top-Note, hängt es von Ecken und Oberfläche ab; rechnet sich keine Note oder lässt die Zentrierung die lohnende Note nicht zu, lohnt es sich nicht. Die App schätzt keine Wahrscheinlichkeit für eine 10."
    },
    {
-    "q": "Ruft CenterMint eBay- oder Marktpreise ab?",
-    "a": "Nein. Die App ist weder mit eBay noch mit einem Preisdienst verbunden und rät keine Preise. Du trägst aktuelle Verkaufspreise selbst ein; sie werden pro Karte auf dem Gerät gespeichert."
+    "q": "Ruft CenterMint Marktpreise ab?",
+    "a": "Nein. Die App ist weder mit einem Marktplatz noch mit einem Preisdienst verbunden und rät keine Preise. Du trägst aktuelle Verkaufspreise selbst ein; sie werden pro Karte auf dem Gerät gespeichert."
    },
    {
     "q": "Prüft CenterMint Ecken, Kanten und Oberfläche?",
@@ -297,7 +315,7 @@
    },
    {
     "q": "Was ist kostenlos, was braucht Pro?",
-    "a": "Kostenlos: Zentrierungsmessung in voller Auflösung, Lupe, Guided line check, Vergleich mit PSA/BGS/CGC, ein Batch mit bis zu 5 Karten und die Grading-Vorabprüfung (Worth Grading? und Close-ups) für eine Karte deiner Wahl. Pro: diese Vorabprüfung für jede Karte, Submission Log, Batch-Scans, Entscheidungsassistent mit Einsendeliste als PDF, CSV- und 4K-Export, Vorlagen und keine Werbung."
+    "a": "Gratis: Zentrierungsmessung in voller Auflösung, Randbreiten in mm oder Zoll, Lupe, Linie-für-Linie-Prüfung, Vergleich mit PSA-, BGS- und CGC-Referenzen, Ecken- und Kanten-Nahaufnahmen für 3 Karten pro Woche, jede Woche ein Stapel mit bis zu 5 Karten und Worth Grading? an einer Karte deiner Wahl. Pro bietet diese Werkzeuge für jede Karte, dazu Einsendungsbuch, Stapelmessung, Entscheidungshilfe mit Checklisten-PDF, CSV- und 4K-Export, Vorlagen und keine Werbung."
    },
    {
     "q": "Ist CenterMint mit PSA, BGS oder CGC verbunden?",

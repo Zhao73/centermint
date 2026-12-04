@@ -4,9 +4,22 @@
 <header class="sec-head wrap">
 <h2 id="new-title">{{ new.h2 }}</h2>
 <p>{{ new.intro }}</p>
-<p class="ver">{{ ui.new_in }}</p>
+<p class="ver">{{ new.new_in or ui.new_in }}</p>
 </header>
 {% set f = new.features %}
+{% for it in new.v20 or [] %}<article class="feature wrap" id="{{ it.anchor }}">
+<div class="f-text">
+<h3>{{ it.title }} <span class="plan{% if it.pro %} pro{% endif %}">{{ it.plan }}</span></h3><p>{{ it.body }}</p>
+{% for m in it.more or [] %}<h3 id="{{ m.anchor }}">{{ m.title }} <span class="plan{% if m.pro %} pro{% endif %}">{{ m.plan }}</span></h3><p>{{ m.body }}</p>
+{% endfor %}</div>
+<div class="f-media">{{ device(it.shot) }}</div>
+</article>
+{% endfor %}<article class="feature wrap" id="border-mm">
+<div class="f-text">
+<h3>{{ new.v111.title }} <span class="plan">{{ new.v111.plan }}</span></h3><p>{{ new.v111.body }}</p>
+</div>
+<div class="f-media">{{ device('result') }}</div>
+</article>
 <article class="feature wrap" id="line-check">
 <div class="f-text">
 <h3>{{ f[0].title }} <span class="plan{% if f[0].pro %} pro{% endif %}">{{ f[0].plan }}</span></h3><p>{{ f[0].body }}</p>

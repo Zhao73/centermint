@@ -103,7 +103,8 @@
 </header>
 {% set f = new.features %}
 <ul class="brief-list">
-{% for href, title, plan, pro in [('line-check', f[0].title, f[0].plan, f[0].pro), ('line-check', f[1].title, f[1].plan, f[1].pro), ('worth-grading', f[2].title, f[2].plan, f[2].pro), ('close-ups', f[3].title, f[3].plan, f[3].pro), ('submission-log', f[4].title, f[4].plan, f[4].pro), ('share', ui.f_share_title, f[0].plan, False), ('batch', ui.f_batch_title, f[4].plan, True)] %}<li><a href="{{ page_href('features') }}#{{ href }}"><span class="brief-t">{{ title }}</span><span class="plan{% if pro %} pro{% endif %}">{{ plan }}</span></a></li>
+{% for top in new.v20 or [] %}{% for it in [top] + (top.more or []) %}<li><a href="{{ page_href('features') }}#{{ it.anchor }}"><span class="brief-t">{{ it.title }}</span><span class="plan{% if it.pro %} pro{% endif %}">{{ it.plan }}</span></a></li>
+{% endfor %}{% endfor %}{% for href, title, plan, pro in [('border-mm', new.v111.title, new.v111.plan, False), ('line-check', f[0].title, f[0].plan, f[0].pro), ('line-check', f[1].title, f[1].plan, f[1].pro), ('worth-grading', f[2].title, f[2].plan, f[2].pro), ('close-ups', f[3].title, f[3].plan, f[3].pro), ('submission-log', f[4].title, f[4].plan, f[4].pro), ('share', ui.f_share_title, f[0].plan, False), ('batch', ui.f_batch_title, f[4].plan, True)] %}<li><a href="{{ page_href('features') }}#{{ href }}"><span class="brief-t">{{ title }}</span><span class="plan{% if pro %} pro{% endif %}">{{ plan }}</span></a></li>
 {% endfor %}</ul>
 <p class="more"><a href="{{ page_href('features') }}">{{ ui.site.home.all_features }}</a></p>
 </section>

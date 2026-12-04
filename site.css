@@ -510,7 +510,8 @@ html.lenis,html.lenis body{height:auto}
 .guide-main .byline{font-size:14px;color:var(--ink-2)}
 .guide-main table{width:100%;border-collapse:collapse;margin:8px 0 20px;font-size:16px}
 .guide-main th,.guide-main td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--rule);vertical-align:top}
-.guide-main th{font-weight:680;border-bottom:2px solid var(--ink)}
+.guide-main th{font-weight:680}
+.guide-main thead th{border-bottom:2px solid var(--ink)}
 .guide-main td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
 .table-wrap{overflow-x:auto}
 .guide-main figure{margin:28px 0}

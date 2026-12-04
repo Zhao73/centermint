@@ -1,0 +1,212 @@
+{
+ "_about": "Merged over content/ui.json[lang] when RELEASES['2.2'] is True.",
+ "en": {
+  "site": {
+   "features": {
+    "title": "CenterMint features: centering, card identification, Pokémon card prices",
+    "description": "Everything CenterMint does on iPhone: centering from a photo, recognizing the Pokémon card in it with its price in Japan, the US and Europe, alerts and a collection, Worth Grading? profit math, close-ups and a Submission Log."
+   },
+   "pricing": {
+    "description": "CenterMint is free to download; measuring, card identification and prices are free. Pro, with PSA 10 and PSA 9 prices, is monthly or yearly; the yearly plan starts with a 1-week free trial. Prices by App Store region."
+   },
+   "faq": {
+    "title": "CenterMint FAQ: card centering, identifying cards, prices and grading",
+    "description": "Answers about CenterMint: which app measures centering, identifying a Pokémon card from a photo, Japanese card prices, sleeves, accuracy, PSA 10 centering, Worth Grading?, Free and Pro, privacy."
+   },
+   "guides": {
+    "title": "CenterMint guides: centering standards, identify a card and its price, grading",
+    "description": "PSA, BGS and CGC centering standards by grade, how to identify a Pokémon card and check its price from a photo, a free centering calculator, measuring on iPhone, full-art borders, worth grading and corner checks."
+   }
+  }
+ },
+ "zh-Hans": {
+  "site": {
+   "features": {
+    "title": "CenterMint 功能：居中测量、拍照认卡、宝可梦卡牌价格",
+    "description": "CenterMint 在 iPhone 上能做什么：照片测居中、认出照片里的宝可梦卡并显示日本、美国、欧洲行情、价格提醒、收藏估值、值不值得送评的算账、四角四边特写和送评账本。"
+   },
+   "pricing": {
+    "description": "CenterMint 可免费下载，测量、拍照认卡和行情都免费。能看 PSA 10、PSA 9 行情的 Pro 按月或按年订阅，年订阅先有 1 周免费试用。各地区 App Store 价格。"
+   },
+   "faq": {
+    "title": "CenterMint 常见问题：卡牌居中、拍照认卡、行情和送评",
+    "description": "哪个 App 能测居中、拍照能不能认出宝可梦卡、日版卡价格怎么查、卡套、准确度、PSA 10 居中标准、值不值得送评、免费版和 Pro、隐私的回答。"
+   },
+   "guides": {
+    "title": "CenterMint 指南：居中标准、拍照认卡查价、值不值得送评",
+    "description": "给卡牌收藏者的免费指南和工具：PSA/BGS/CGC 居中标准、拍照认出宝可梦卡并查价格、用 iPhone 测居中、全图卡怎么找内框、算一张卡值不值得送评、送评前检查四角和卡边。"
+   }
+  }
+ },
+ "zh-Hant": {
+  "site": {
+   "features": {
+    "title": "CenterMint 功能：置中量測、拍照認卡、寶可夢卡價",
+    "description": "CenterMint 在 iPhone 上能做什麼：照片量置中、認出照片裡的寶可夢卡並顯示日本、美國、歐洲卡價、價格提醒、收藏估值、值不值得送鑑的試算、四角四邊特寫和送鑑帳本。"
+   },
+   "pricing": {
+    "description": "CenterMint 可免費下載，量測、拍照認卡和卡價都免費。能看 PSA 10、PSA 9 卡價的 Pro 按月或按年訂閱，年訂閱先有 1 週免費試用。各地區 App Store 價格。"
+   },
+   "faq": {
+    "title": "CenterMint 常見問題：卡牌置中、拍照認卡、卡價和送鑑",
+    "description": "哪個 App 能量置中、拍照能不能認出寶可夢卡、日版卡價怎麼查、卡套、準確度、PSA 10 置中標準、值不值得送鑑、免費版和 Pro、隱私的回答。"
+   },
+   "guides": {
+    "title": "CenterMint 指南：置中標準、拍照認卡查價、值不值得送鑑",
+    "description": "給卡牌收藏者的免費指南和工具：PSA/BGS/CGC 置中標準、拍照認出寶可夢卡並查價格、用 iPhone 量置中、全圖卡怎麼找內框、算一張卡值不值得送鑑、送鑑前檢查四角和卡邊。"
+   }
+  }
+ },
+ "ja": {
+  "site": {
+   "features": {
+    "title": "CenterMint の機能：センタリング測定・カード判別・ポケカ相場",
+    "description": "CenterMint が iPhone でできること。写真からのセンタリング測定、写真に写ったポケカの判別と日本・アメリカ・ヨーロッパの相場、値動き通知・コレクション、鑑定に出す価値の計算、四隅・四辺の拡大、鑑定記録。"
+   },
+   "pricing": {
+    "description": "CenterMint は無料でダウンロードでき、測定・カード判別・相場は無料で使えます。PSA 10・PSA 9 の相場などが見られる Pro は月額または年額で、年額プランは 1 週間の無料トライアル付き。地域ごとの App Store 価格。"
+   },
+   "faq": {
+    "title": "CenterMint よくある質問：センタリング・カード判別・相場・鑑定",
+    "description": "センタリングを測れるアプリ、写真からのポケカ判別、日本語版ポケカの相場の調べ方、スリーブ、精度、PSA 10 のセンタリング、鑑定に出す価値は？、無料と Pro、プライバシーについての回答。"
+   },
+   "guides": {
+    "title": "CenterMint ガイド：センタリング基準・写真でカード判別と相場・鑑定の損益",
+    "description": "PSA・BGS・CGC のセンタリング基準一覧、写真からポケカを判別して相場を調べる方法、無料のセンタリング計算機、iPhone での測り方、フルアートカードの内枠、鑑定に出す価値の計算、四隅・エッジの確認方法。"
+   }
+  }
+ },
+ "ko": {
+  "site": {
+   "features": {
+    "title": "CenterMint 기능: 센터링 측정, 카드 인식, 포켓몬 카드 시세",
+    "description": "CenterMint가 iPhone에서 하는 일: 사진으로 센터링 측정, 사진 속 포켓몬 카드 인식과 일본·미국·유럽 시세, 알림과 컬렉션, 그레이딩 손익 계산, 모서리·변 확대, 그레이딩 기록."
+   },
+   "pricing": {
+    "description": "CenterMint는 무료로 내려받을 수 있고, 측정·카드 인식·시세는 무료입니다. PSA 10·PSA 9 시세 등을 보는 Pro는 월간 또는 연간 구독이며, 연간 플랜은 1주 무료 체험으로 시작합니다. 지역별 App Store 가격."
+   },
+   "faq": {
+    "title": "CenterMint FAQ: 카드 센터링, 카드 인식, 시세, 그레이딩",
+    "description": "센터링을 측정하는 앱, 사진으로 포켓몬 카드 인식, 일본판 카드 시세 확인 방법, 슬리브, 정확도, PSA 10 센터링, 그레이딩 가치, 무료와 Pro, 개인정보에 대한 답변."
+   },
+   "guides": {
+    "title": "CenterMint 가이드: 센터링 기준, 사진으로 카드 인식과 시세, 그레이딩",
+    "description": "PSA·BGS·CGC 등급별 센터링 기준, 사진으로 포켓몬 카드를 인식하고 시세 확인하기, 무료 센터링 계산기, iPhone 측정법, 풀아트 테두리, 그레이딩 손익, 모서리 확인."
+   }
+  }
+ },
+ "vi": {
+  "site": {
+   "features": {
+    "title": "Tính năng CenterMint: căn giữa, nhận diện thẻ, giá thẻ Pokémon",
+    "description": "Mọi thứ CenterMint làm trên iPhone: đo căn giữa từ ảnh, nhận ra thẻ Pokémon trong ảnh kèm giá ở Nhật, Mỹ và châu Âu, thông báo giá và bộ sưu tập, tính lãi khi gửi chấm, cận cảnh và sổ gửi chấm."
+   },
+   "pricing": {
+    "description": "CenterMint tải về miễn phí; đo, nhận diện thẻ và xem giá đều miễn phí. Pro, có giá PSA 10 và PSA 9, trả theo tháng hoặc năm; gói năm bắt đầu bằng 1 tuần dùng thử miễn phí. Giá theo khu vực App Store."
+   },
+   "faq": {
+    "title": "Câu hỏi về CenterMint: căn giữa, nhận diện thẻ, giá và chấm điểm",
+    "description": "Giải đáp về CenterMint: app nào đo căn giữa, nhận diện thẻ Pokémon từ ảnh, giá thẻ Nhật, thẻ trong bao, độ chính xác, căn giữa PSA 10, có đáng gửi chấm, Miễn phí và Pro, quyền riêng tư."
+   },
+   "guides": {
+    "title": "Hướng dẫn CenterMint: chuẩn căn giữa, nhận diện thẻ và giá, gửi chấm",
+    "description": "Chuẩn căn giữa PSA, BGS và CGC theo từng điểm, cách nhận diện thẻ Pokémon và xem giá từ ảnh, máy tính căn giữa miễn phí, đo trên iPhone, viền thẻ full-art, có đáng gửi chấm và kiểm tra góc."
+   }
+  }
+ },
+ "de": {
+  "site": {
+   "features": {
+    "title": "CenterMint-Funktionen: Zentrierung, Kartenerkennung, Pokémon-Kartenpreise",
+    "description": "Alles, was CenterMint auf dem iPhone kann: Zentrierung per Foto, die Pokémon-Karte darauf erkennen mit Preis in Japan, den USA und Europa, Alarme und Sammlung, Grading-Rechnung, Nahaufnahmen und Einsendungsprotokoll."
+   },
+   "pricing": {
+    "description": "CenterMint ist gratis; Messen, Kartenerkennung und Preise sind kostenlos. Pro mit PSA-10- und PSA-9-Preisen gibt es monatlich oder jährlich; das Jahresabo startet mit 1 Woche gratis. Preise je App-Store-Region."
+   },
+   "faq": {
+    "title": "CenterMint FAQ: Zentrierung, Karten erkennen, Preise und Grading",
+    "description": "Antworten zu CenterMint: welche App Zentrierung misst, Pokémon-Karte per Foto erkennen, Preise japanischer Karten, Hüllen, Genauigkeit, PSA-10-Zentrierung, lohnt sich Grading, Gratis und Pro, Datenschutz."
+   },
+   "guides": {
+    "title": "CenterMint-Ratgeber: Zentrierungswerte, Karte und Preis per Foto, Grading",
+    "description": "Zentrierungswerte von PSA, BGS und CGC nach Note, Pokémon-Karte und Preis per Foto finden, kostenloser Zentrierungsrechner, Messen auf dem iPhone, Full-Art-Ränder, lohnt sich Grading und Ecken prüfen."
+   }
+  }
+ },
+ "fr": {
+  "site": {
+   "features": {
+    "title": "Fonctions de CenterMint : centrage, reconnaissance des cartes, prix Pokémon",
+    "description": "Tout ce que fait CenterMint sur iPhone : centrage à partir d’une photo, reconnaissance de la carte Pokémon avec son prix au Japon, aux États-Unis et en Europe, alertes et collection, calcul de gradation, gros plans et journal des envois."
+   },
+   "pricing": {
+    "description": "CenterMint se télécharge gratuitement ; mesure, reconnaissance des cartes et prix sont gratuits. Pro, avec les prix PSA 10 et PSA 9, est mensuel ou annuel ; l’annuel commence par 1 semaine d’essai gratuit. Prix par région App Store."
+   },
+   "faq": {
+    "title": "FAQ CenterMint : centrage, reconnaissance des cartes, prix et gradation",
+    "description": "Réponses sur CenterMint : quelle app mesure le centrage, reconnaître une carte Pokémon en photo, prix des cartes japonaises, pochettes, précision, centrage PSA 10, gradation rentable, gratuit et Pro, confidentialité."
+   },
+   "guides": {
+    "title": "Guides CenterMint : normes de centrage, carte et prix en photo, gradation",
+    "description": "Normes de centrage PSA, BGS et CGC par note, reconnaître une carte Pokémon et son prix en photo, calculateur de centrage gratuit, mesurer sur iPhone, bordures full art, gradation rentable et coins."
+   }
+  }
+ },
+ "es": {
+  "site": {
+   "features": {
+    "title": "Funciones de CenterMint: centrado, reconocimiento de cartas, precios Pokémon",
+    "description": "Todo lo que hace CenterMint en iPhone: centrado a partir de una foto, reconocer la carta Pokémon con su precio en Japón, EE. UU. y Europa, alertas y colección, cálculo de gradación, primeros planos y registro de envíos."
+   },
+   "pricing": {
+    "description": "CenterMint se descarga gratis; medir, reconocer cartas y ver precios es gratis. Pro, con precios PSA 10 y PSA 9, es mensual o anual; el plan anual empieza con 1 semana de prueba gratis. Precios por región del App Store."
+   },
+   "faq": {
+    "title": "Preguntas sobre CenterMint: centrado, reconocer cartas, precios y gradación",
+    "description": "Respuestas sobre CenterMint: qué app mide el centrado, reconocer una carta Pokémon con una foto, precios de cartas japonesas, fundas, precisión, centrado PSA 10, si vale la pena gradear, gratis y Pro, privacidad."
+   },
+   "guides": {
+    "title": "Guías de CenterMint: centrado por nota, carta y precio con foto, gradación",
+    "description": "Referencias de centrado de PSA, BGS y CGC por nota, cómo reconocer una carta Pokémon y ver su precio con una foto, calculadora de centrado gratis, medir en iPhone, bordes full art, si vale la pena gradear y esquinas."
+   }
+  }
+ },
+ "it": {
+  "site": {
+   "features": {
+    "title": "Funzioni di CenterMint: centratura, riconoscimento carte, prezzi Pokémon",
+    "description": "Tutto ciò che fa CenterMint su iPhone: centratura da una foto, riconoscimento della carta Pokémon con il prezzo in Giappone, USA ed Europa, avvisi e collezione, calcolo del grading, primi piani e registro degli invii."
+   },
+   "pricing": {
+    "description": "CenterMint si scarica gratis; misura, riconoscimento delle carte e prezzi sono gratuiti. Pro, con i prezzi PSA 10 e PSA 9, è mensile o annuale; l’annuale parte con 1 settimana di prova gratuita. Prezzi per regione App Store."
+   },
+   "faq": {
+    "title": "FAQ di CenterMint: centratura, riconoscimento carte, prezzi e grading",
+    "description": "Risposte su CenterMint: quale app misura la centratura, riconoscere una carta Pokémon da una foto, prezzi delle carte giapponesi, bustine, precisione, centratura PSA 10, conviene il grading, gratis e Pro, privacy."
+   },
+   "guides": {
+    "title": "Guide di CenterMint: centratura per voto, carta e prezzo da foto, grading",
+    "description": "Riferimenti di centratura PSA, BGS e CGC per voto, come riconoscere una carta Pokémon e vederne il prezzo da una foto, calcolatore di centratura gratuito, misurare su iPhone, bordi full art, conviene il grading e angoli."
+   }
+  }
+ },
+ "pt-BR": {
+  "site": {
+   "features": {
+    "title": "Recursos do CenterMint: centralização, reconhecimento de cartas, preços Pokémon",
+    "description": "Tudo o que o CenterMint faz no iPhone: centralização pela foto, reconhecimento da carta Pokémon com o preço no Japão, EUA e Europa, alertas e coleção, cálculo de graduação, close-ups e registro de envios."
+   },
+   "pricing": {
+    "description": "O CenterMint é grátis para baixar; medir, reconhecer cartas e ver preços é grátis. O Pro, com preços PSA 10 e PSA 9, é mensal ou anual; o plano anual começa com 1 semana de teste grátis. Preços por região da App Store."
+   },
+   "faq": {
+    "title": "Perguntas sobre o CenterMint: centralização, reconhecer cartas, preços e graduação",
+    "description": "Respostas sobre o CenterMint: qual app mede a centralização, reconhecer uma carta Pokémon pela foto, preços de cartas japonesas, sleeves, precisão, centralização PSA 10, se vale graduar, grátis e Pro, privacidade."
+   },
+   "guides": {
+    "title": "Guias do CenterMint: centralização por nota, carta e preço pela foto, graduação",
+    "description": "Referências de centralização da PSA, BGS e CGC por nota, como reconhecer uma carta Pokémon e ver o preço pela foto, calculadora de centralização grátis, medir no iPhone, bordas full art, se vale graduar e cantos."
+   }
+  }
+ }
+}

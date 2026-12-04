@@ -1,0 +1,176 @@
+{
+ "_about": "Merged over content/<lang>.json (after the 2.0 draft) when RELEASES['2.2'] is True in tools/build.py. Switch on only after 2.2 is live in the App Store. Never name price data sources, marketplaces or shops.",
+ "title": "Pokémon-Kartenpreise & Zentrierung per Foto | CenterMint",
+ "description": "Gratis-iPhone-App: Zentrierung per Foto messen und mit demselben Foto erkennen, welche Pokémon-Karte es ist und was sie in Japan, den USA und Europa kostet. Über 30.000 japanische und 28.000 englische Karten.",
+ "og_title": "CenterMint: Zentrierung messen, Karten erkennen & Pokémon-Kartenpreise",
+ "og_description": "Gratis-iPhone-App: Zentrierung per Foto messen und mit demselben Foto erkennen, welche Pokémon-Karte es ist und was sie in Japan, den USA und Europa kostet. Über 30.000 japanische und 28.000 englische Karten.",
+ "jsonld": {
+  "0": {
+   "description": "Gratis-iPhone-App: Zentrierung per Foto messen und mit demselben Foto erkennen, welche Pokémon-Karte es ist und was sie in Japan, den USA und Europa kostet. Über 30.000 japanische und 28.000 englische Karten.",
+   "softwareVersion": "2.2",
+   "featureList": [
+    "Zentrierung per Foto messen",
+    "Karte aus demselben Foto erkennen (Name, Set, Nummer), direkt mit Preis",
+    "Preise für über 30.000 japanische und über 28.000 englische Pokémon-Karten in Japan, den USA und Europa mit 30-Tage-Verlauf",
+    "Grund, wenn eine Karte keinen Preis hat: neu, selten gehandelt oder keine Verkäufe",
+    "PSA-10- und PSA-9-Preise und Faktor gegenüber Raw direkt im Ergebnis (Pro)",
+    "Preisalarme bei 5, 10 oder 20 % (3 Karten gratis) und Zielpreisalarme (1 Karte gratis)",
+    "Meine Sammlung: Anzahl, Kaufpreis, Gesamtwert und Gewinn oder Verlust",
+    "Suche nach Kartennummer, auch Promo-Nummern",
+    "Lohnt sich Grading? Gewinn- und Break-even-Rechner mit Katalogpreisen",
+    "Randbreiten in Millimetern oder Zoll mit automatischer Kartengröße",
+    "Geführte Linienprüfung mit Lupe",
+    "Vergleich mit den Zentrierungswerten von PSA, BGS und CGC",
+    "Ecken- und Kanten-Nahaufnahmen, an der Schnittkante in voller Auflösung ausgerichtet",
+    "Einsendungsprotokoll",
+    "Stapel-Scan und Einsende-Checkliste als PDF",
+    "Messen und Erkennen auf dem Gerät, ohne Konto",
+    "Linienstile für weiße, schwarze Ränder und Folie, dazu die Rahmen Andruck und Glas",
+    "App in 16 Sprachen"
+   ]
+  }
+ },
+ "hero": {
+  "intro": "CenterMint ist eine iPhone-App für Sammler von Trading Cards und Sportkarten. Sie misst die Zentrierung links/rechts und oben/unten anhand eines Fotos einer Karte ohne Hülle und vergleicht das Ergebnis mit den veröffentlichten Zentrierungswerten von PSA, BGS und CGC. Bei Pokémon-Karten erkennt sie mit demselben Foto, welche Karte es ist und was sie in Japan, den USA und Europa kostet (über 30.000 japanische und über 28.000 englische Karten), damit du vor dem Grading entscheiden kannst. Ein unabhängiges Werkzeug: Es misst nur die Zentrierung und sagt keine Gesamtnote voraus."
+ },
+ "new": {
+  "eyebrow": "NEU IN VERSION 2.2",
+  "h2": "Ein Foto: Zentrierung, Karte und Preis",
+  "new_in": "Neu in Version 2.2",
+  "intro": "Version 2.2 erkennt die Karte auf deinem Foto und zeigt ihren Preis im Ergebnis, misst mehr Fotos ohne Linien von Hand zu verschieben, hat Preise für deutlich mehr Karten und bringt zwei neue Linienstile.",
+  "v20": [
+   {
+    "anchor": "identify",
+    "shot": "prices",
+    "title": "Karte per Foto erkennen",
+    "plan": "Gratis",
+    "pro": false,
+    "body": "Nach dem Messen liest CenterMint Name, Set und Nummer vom Foto, findet die Karte im Katalog und zeigt ihren Preis direkt im Ergebnis. Kein Suchen. Ist die App sicher, verknüpft sie die Karte selbst; sonst zeigt sie ein paar passende Karten zum Antippen. Karten mit derselben Nummer in mehreren Drucken, etwa normal, Mirror Holo und Master Ball Holo, wechselst du mit einem Tipp. Für die japanischen und englischen Pokémon-Karten im Katalog.",
+    "more": [
+     {
+      "anchor": "auto-measure",
+      "title": "Mehr Fotos automatisch gemessen",
+      "plan": "Gratis",
+      "pro": false,
+      "body": "Außenkante und Ränder werden zuverlässiger gefunden, so liefern mehr Fotos ein Zentrierungsergebnis, ohne Linien von Hand zu verschieben. Die automatische Messung gilt weiter für Karten ohne Hülle: Nimm die Karte vor dem Foto aus Hülle oder Toploader."
+     },
+     {
+      "anchor": "price-coverage",
+      "title": "Preise für mehr Karten",
+      "plan": "Gratis",
+      "pro": false,
+      "body": "Deutlich weniger Katalogkarten sind ohne Preis. Wirkt ein Preis ungewöhnlich, wird er trotzdem mit einem kurzen Hinweis gezeigt. Hat eine Karte keinen Preis, sagt die App warum: neue Karte ohne Markt, selten gehandelt oder keine Verkäufe in letzter Zeit."
+     },
+     {
+      "anchor": "graded-on-result",
+      "title": "PSA 10 und PSA 9 im Ergebnis",
+      "plan": "Pro",
+      "pro": true,
+      "body": "Sobald die Karte erkannt ist, zeigt Pro direkt im Ergebnis, was sie als PSA 10 und PSA 9 kostet und das Wievielfache des Raw-Preises das ist."
+     }
+    ]
+   },
+   {
+    "anchor": "prices",
+    "shot": "prices",
+    "title": "Pokémon-Kartenpreise, japanisch und englisch",
+    "plan": "Gratis",
+    "pro": false,
+    "body": "Suche unter über 30.000 japanischen Pokémon-Karten, von Promos und seltenen Karten bis zu Master-Ball-Spiegelkarten, und über 28.000 englischen Karten mit eigenen Sets und Nummern; oben im Katalog wechselst du zwischen beiden. Wähle auf der Kartenseite Japan (Yen), USA (Dollar) oder Europa (Euro), um die letzten Verkäufe und ein 30-Tage-Diagramm zu sehen, darunter steht ein ungefährer Betrag in deiner eigenen Währung. Bei japanischen Karten siehst du außerdem, wie viele in den letzten 30 Tagen verkauft wurden und in welcher Preisspanne sie in Kartenläden liegen. Hat eine Region keine aktuellen Verkäufe, sagt die App warum und kennzeichnet Shop- oder niedrigsten Angebotspreis, statt zu raten. Pro zeigt zusätzlich Preise für Grading-Karten wie PSA 10 und PSA 9 sowie den vollständigen Preisverlauf.",
+    "more": [
+     {
+      "anchor": "price-alerts",
+      "title": "Preisalarme",
+      "plan": "Einige Karten gratis · Pro",
+      "pro": true,
+      "body": "Folge einer Karte und erhalte eine Benachrichtigung, wenn sich ihr Preis um 5, 10 oder 20 % ändert, höchstens einmal am Tag pro Karte (3 Karten gratis). Oder lege einen Zielpreis fest und erfahre, wenn die Karte darunter fällt oder darüber steigt (1 Karte gratis). Mit Pro unbegrenzt."
+     },
+     {
+      "anchor": "collection",
+      "title": "Meine Sammlung",
+      "plan": "Gratis · Diagramm mit Pro",
+      "pro": false,
+      "body": "Füge die Karten hinzu, die du besitzt, mit Stückzahl und Kaufpreis. CenterMint zeigt Gesamtwert sowie Gewinn oder Verlust auf einen Blick; Pro ergänzt ein Diagramm des Wertverlaufs."
+     },
+     {
+      "anchor": "card-number-search",
+      "title": "Suche nach Kartennummer",
+      "plan": "Gratis",
+      "pro": false,
+      "body": "Gib 025/165, 25, #25, 89/88 oder eine Promo-Nummer wie SV-P 001 ein. Kartennamen funktionieren auf Japanisch, Englisch und in Kana, mit oder ohne Leerzeichen."
+     }
+    ]
+   },
+   {
+    "anchor": "line-styles",
+    "shot": "styles",
+    "title": "Linienstil für deine Karte",
+    "plan": "Gratis",
+    "pro": false,
+    "body": "Linienstile für Karten mit weißem Rand, schwarzem Rand und Folie, damit die Messlinien auf jeder Karte sichtbar bleiben. Neu in 2.2: Andruck mit Schnitt- und Passermarken wie auf einem Druckbogen, und Glas, ein durchscheinender Rahmen, durch den die Karte sichtbar bleibt."
+   }
+  ],
+  "features": {
+   "3": {
+    "body": "Schneidet alle vier Ecken und die Mitte aller vier Kanten in voller Auflösung aus dem Originalfoto aus, damit du Weißstellen und Dellen vergrößert prüfen und als Collage teilen kannst. Die App zeigt nur; sie bewertet weder Ecken noch Oberfläche. Seit 2.2 wird jeder Ausschnitt in voller Auflösung an der Schnittkante der Karte ausgerichtet, die Nahaufnahmen sitzen dadurch genauer."
+   }
+  }
+ },
+ "pricing": {
+  "free": [
+   "Zentrierung von Vorder- und Rückseite in voller Auflösung",
+   "Lupe und Guided line check mit Begründung",
+   "Vergleich mit den Zentrierungsreferenzen von PSA, BGS und CGC",
+   "Lokale Sammlung, Vorder-/Rückseiten-Paare, Bilder teilen",
+   "Jede Woche ein Stapel mit bis zu 5 Karten",
+   "Randbreiten in mm oder Zoll, Ecken- und Kanten-Nahaufnahmen für 3 Karten pro Woche und Worth Grading? an einer Karte",
+   "Karte per Foto erkennen, mit Preis",
+   "Preise für über 30.000 japanische und über 28.000 englische Pokémon-Karten mit 30-Tage-Diagramm, Preisalarme für 3 Karten, ein Zielpreis-Alarm für 1 Karte und Meine Sammlung"
+  ],
+  "pro": [
+   "PSA-10- und PSA-9-Preise mit Faktor gegenüber Raw im Ergebnis, vollständiger Preisverlauf, unbegrenzte Preisalarme und ein Wertdiagramm der Sammlung",
+   "Worth Grading? und Corner &amp; Edge Close-ups für jede Karte",
+   "Submission Log",
+   "Batch-Scans und CSV-Export",
+   "Entscheidungsassistent mit Einsendeliste als PDF",
+   "Zentrierungsbericht, 4K-Bildverbesserung und 4K-Export",
+   "Gespeicherte Vorlagen, keine Werbung"
+  ]
+ },
+ "limits": {
+  "items": {
+   "4": "Die Kartenerkennung gilt für die japanischen und englischen Pokémon-Karten im Katalog. Andere Karten werden gemessen, aber nicht erkannt; ist die App unsicher, lässt sie dich wählen statt zu raten."
+  },
+  "privacy": "Die Messung läuft auf deinem iPhone und braucht kein Konto. Auch die Kartenerkennung läuft auf deinem iPhone: Die App lädt nur Katalogbilder zum Vergleich, dein Foto wird nicht hochgeladen. Fotos verlassen das Gerät nur mit deiner Zustimmung: Das Teilen von Korrekturen ist standardmäßig aus, und beim Batch-Import fragt die App einmal vor dem Hochladen – du kannst ablehnen. Eingegebene Preise und das Submission Log bleiben auf dem Gerät. Details in der Datenschutzerklärung."
+ },
+ "faq": {
+  "items": {
+   "0": {
+    "q": "Kann ich eine Karte in Hülle oder Toploader fotografieren?",
+    "a": "Am genauesten wird es ohne Hülle. Die automatische Messung funktioniert nur bei Karten ohne Hülle: Hülle, Toploader oder Slab bringen eigene Kanten und Spiegelungen mit, sodass die App Plastik statt Karte messen würde. Erkennt sie eine Hülle, sagt sie es und wechselt zur manuellen Ausrichtung, bei der du die vier Kanten selbst anlegst. Die Kartenerkennung liest Name und Nummer, deshalb kann eine spiegelnde Hülle dazu führen, dass die App dich die Karte wählen lässt."
+   },
+   "5": {
+    "a": "Ja, für über 30.000 japanische und über 28.000 englische Pokémon-Karten. Mach ein Foto, die App erkennt die Karte und zeigt ihren Preis im Ergebnis, oder such im Katalog nach Name oder Kartennummer. Du siehst die jüngsten Verkäufe in Japan, den USA oder Europa mit 30-Tage-Verlauf und einen ungefähren Betrag in deiner Währung; bei japanischen Karten auch die Zahl der Verkäufe der letzten 30 Tage und die Preisspanne in Kartenläden. Hat eine Karte keinen Preis, sagt die App warum (neue Karte, selten gehandelt oder keine Verkäufe), statt zu raten. Preise für Grading-Karten (PSA 10, PSA 9 und mehr) brauchen Pro. Preise sind Richtwerte, keine Kauf- oder Verkaufsangebote."
+   },
+   "7": {
+    "a": "Gratis: Zentrierungsmessung in voller Auflösung, Randbreiten in mm oder Zoll, Lupe, geführte Linienprüfung, Vergleich mit PSA/BGS/CGC, Kartenerkennung mit Preisen, Preisalarme für 3 Karten, Meine Sammlung, Ecken- und Kanten-Nahaufnahmen für 3 Karten pro Woche, ein Stapel mit bis zu 5 Karten pro Woche und „Lohnt sich Grading?“ für eine Karte. Pro: PSA-10- und PSA-9-Preise und vollständiger Verlauf, unbegrenzte Alarme, Vorprüfung für jede Karte, Einsendungsprotokoll, Stapel-Scan, Entscheidungshilfe mit Einsende-Checkliste als PDF, CSV- und 4K-Export, Presets und keine Werbung."
+   },
+   "10": {
+    "q": "Welche App misst die Zentrierung von Sammelkarten?",
+    "a": "CenterMint ist eine iPhone-App, die die Zentrierung einer Karte per Foto misst. Sie findet Außenkante und gedruckten Rand, zeigt die Verhältnisse links/rechts und oben/unten (zum Beispiel 55/45) mit Randbreiten in mm oder Zoll und vergleicht sie mit den veröffentlichten Werten von PSA, BGS und CGC. Sie funktioniert bei Karten in Standardgröße ohne Hülle, etwa Pokémon, One Piece, Magic und Sportkarten, und das Messen ist kostenlos."
+   },
+   "11": {
+    "q": "Kann eine App eine Pokémon-Karte per Foto erkennen und den Preis zeigen?",
+    "a": "Ja. In CenterMint liest die App nach dem Messen Name, Set und Nummer aus demselben Foto, findet die Karte unter über 30.000 japanischen und über 28.000 englischen Pokémon-Karten und zeigt ihren Preis in Japan, den USA und Europa im Ergebnis. Ist sie sicher, verknüpft sie die Karte selbst; sonst zeigt sie ein paar passende Karten zum Antippen. Die Erkennung ist kostenlos. <a href=\"https://centermint.app/guides/scan-card-price/\">So erkennst du eine Karte und ihren Preis per Foto (Englisch)</a>"
+   },
+   "12": {
+    "q": "Wie finde ich den Preis einer japanischen Pokémon-Karte?",
+    "a": "Mach ein Foto in CenterMint oder such im Katalog nach japanischem oder englischem Namen, Kana oder Kartennummer (etwa 025/165 oder SV-P 001). Die Kartenseite zeigt die jüngsten Verkäufe auf dem japanischen Markt in Yen mit 30-Tage-Verlauf, die Zahl der Verkäufe der letzten 30 Tage und die Preisspanne in Kartenläden, dazu Preise aus den USA und Europa, wenn die Karte dort verkauft wird. Preise sind Richtwerte, keine Kauf- oder Verkaufsangebote."
+   },
+   "13": {
+    "q": "Wie genau ist die Kartenerkennung? Was, wenn sie falsch liegt?",
+    "a": "Die App verknüpft eine Karte nur automatisch, wenn sie sicher ist; sonst zeigt sie Kandidaten zur Auswahl. Ist die verknüpfte Karte falsch, tippe auf „Nicht diese Karte?“ und wähl eine andere oder such sie. Am besten klappt es, wenn Name und Nummer unten scharf und ohne Spiegelung im Bild sind. Die Erkennung ändert das Zentrierungsergebnis nie."
+   }
+  }
+ }
+}

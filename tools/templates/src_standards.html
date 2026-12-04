@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="{{ lang }}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ s.title }}</title><meta name="description" content="{{ s.description }}"><link rel="canonical" href="{{ url }}">
+<meta property="og:type" content="article"><meta property="og:title" content="{{ s.h1 }}"><meta property="og:description" content="{{ s.description }}"><meta property="og:url" content="{{ url }}">
+<meta name="apple-itunes-app" content="app-id=6760965068">
+{% for block in jsonld %}<script type="application/ld+json">{{ block }}</script>{% endfor %}</head>
+<body><header><a class="brand" href="{{ home }}">CenterMint</a><nav aria-label="{{ s.nav_label }}"><a href="{{ home }}">{{ s.nav[0] }}</a><a href="{{ links.calculator }}">{{ s.nav[1] }}</a><a href="{{ url }}" aria-current="page">{{ s.crumb }}</a><a href="{{ links.measure }}">{{ s.nav[2] }}</a></nav></header>
+<main id="content"><section><h1>{{ s.h1 }}</h1><p>{{ s.lede }}</p><p class="byline">{{ s.byline }}</p></section>
+<section><h2>{{ s.compare_h }}</h2><div class="table-wrap"><table><thead><tr>{% for h in s.compare_head %}<th scope="col">{{ h }}</th>{% endfor %}</tr></thead><tbody>{% for g, f, b in compare %}<tr><th scope="row">{{ g }}</th><td{% if f|length < 12 %} class="num"{% endif %}>{{ f }}</td><td{% if b|length < 12 %} class="num"{% endif %}>{{ b }}</td></tr>{% endfor %}</tbody></table></div><p>{{ s.general_note }}</p></section>
+<section><h2>{{ s.ratio_h }}</h2><p>{{ s.ratio_p1 }}</p><p>{{ s.ratio_p2 }}</p><div class="table-wrap"><table><caption>{{ s.mm_caption }}</caption><thead><tr>{% for h in s.mm_head %}<th scope="col">{{ h }}</th>{% endfor %}</tr></thead><tbody>{% for r in mm %}<tr><th scope="row">{{ r.ratio }}</th><td class="num">{{ r.wide }} mm</td><td class="num">{{ r.narrow }} mm</td><td class="num">{{ r.off }} mm</td></tr>{% endfor %}</tbody></table></div><p>{{ s.ratio_p3 }}</p></section>
+<section><h2>{{ s.tables_h }}</h2>
+{% for key, rows, note in tables %}<h3 id="{{ key }}">{{ s[key ~ '_h'] }}</h3><div class="table-wrap"><table><thead><tr>{% for h in s.grade_head %}<th scope="col">{{ h }}</th>{% endfor %}</tr></thead><tbody>{% for g, f, b in rows %}<tr><th scope="row">{{ g }}</th><td{% if f|length < 12 %} class="num"{% endif %}>{{ f }}</td><td{% if b|length < 12 %} class="num"{% endif %}>{{ b }}</td></tr>{% endfor %}</tbody></table></div><p>{{ note }}</p>
+{% endfor %}</section>
+<section><h2>{{ s.measure_h }}</h2><ul>{% for item in measure %}<li>{{ item }}</li>{% endfor %}</ul></section>
+<section><h2>{{ s.faq_h }}</h2>{% for f in s.faq %}<details><summary>{{ f.q }}</summary><p>{{ f.a }}</p></details>{% endfor %}</section>
+<section><h2>{{ s.sources_h }}</h2><ul>{% for href, label in sources %}<li><a href="{{ href }}">{{ label }}</a></li>{% endfor %}</ul><p>{{ s.checked }}</p></section>
+<section><h2>{{ s.more_h }}</h2><ul>{% for a in more %}<li><a href="{{ a.href }}"{% if a.hreflang %} hreflang="{{ a.hreflang }}"{% endif %}>{{ a.text }}</a></li>{% endfor %}</ul><a class="cta" data-app-link href="{{ app_url }}">{{ s.cta }}</a></section></main>
+<footer><a href="https://centermint.app/privacy">{{ s.foot[0] }}</a><a href="https://centermint.app/terms">{{ s.foot[1] }}</a><a href="mailto:qwe911291860@gmail.com">{{ s.foot[2] }}</a><p>© 2026 JIAPENG Zhao · CenterMint</p></footer></body></html>

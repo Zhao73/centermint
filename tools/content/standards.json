@@ -1,0 +1,1258 @@
+{
+ "_about": "Source for the 'centering standards' guide (guides/centering-standards/ in en, ja, de, fr, es, it) and the standards section of llms-full.txt. build.py renders it with tools/templates/src_standards.html. Figures are copied from the official grading scales; re-check them against `sources` and update `checked` whenever you touch this file. Tokens: ~ = approximately (shown as ≈), ONE_WAY / NOT_STATED / OFFCUT are translated per language, a trailing * marks CGC figures stated for sports and non-sports cards only.",
+ "checked": "2026-12-04",
+ "sources": {
+  "psa": "https://www.psacard.com/gradingstandards",
+  "bgs": "https://www.beckett.com/grading/scale",
+  "cgc": "https://www.cgccards.com/card-grading/grading-scale/",
+  "psa_2024": "https://web.archive.org/web/20240529161255/https://www.psacard.com/gradingstandards"
+ },
+ "tables": {
+  "psa": [
+   [
+    "GEM-MT 10",
+    "~55/45",
+    "75/25"
+   ],
+   [
+    "MINT 9",
+    "~60/40",
+    "90/10"
+   ],
+   [
+    "NM-MT 8",
+    "~65/35",
+    "90/10"
+   ],
+   [
+    "NM 7",
+    "~70/30",
+    "90/10"
+   ],
+   [
+    "EX-MT 6",
+    "80/20",
+    "90/10"
+   ],
+   [
+    "EX 5",
+    "85/15",
+    "90/10"
+   ],
+   [
+    "VG-EX 4",
+    "85/15",
+    "90/10"
+   ],
+   [
+    "VG 3",
+    "90/10",
+    "90/10"
+   ],
+   [
+    "GOOD 2",
+    "90/10",
+    "90/10"
+   ],
+   [
+    "FR 1.5",
+    "~90/10",
+    "~90/10"
+   ]
+  ],
+  "bgs": [
+   [
+    "Pristine 10",
+    "50/50",
+    "60/40"
+   ],
+   [
+    "Gem Mint 9.5",
+    "ONE_WAY",
+    "60/40"
+   ],
+   [
+    "Mint 9",
+    "55/45",
+    "70/30"
+   ],
+   [
+    "Near Mint/Mint 8",
+    "60/40",
+    "80/20"
+   ],
+   [
+    "Near Mint 7",
+    "65/35",
+    "90/10"
+   ],
+   [
+    "Excellent Mint 6",
+    "70/30",
+    "95/5"
+   ],
+   [
+    "Excellent 5",
+    "75/25",
+    "95/5"
+   ],
+   [
+    "Very Good/Excellent 4",
+    "80/20",
+    "100/0"
+   ],
+   [
+    "Very Good 3",
+    "85/15",
+    "100/0"
+   ],
+   [
+    "Good 2",
+    "90/10",
+    "OFFCUT"
+   ]
+  ],
+  "cgc": [
+   [
+    "Pristine 10",
+    "50/50",
+    "NOT_STATED"
+   ],
+   [
+    "Gem Mint 10",
+    "~55/45",
+    "75/25"
+   ],
+   [
+    "Mint 9",
+    "60/40*",
+    "90/10*"
+   ],
+   [
+    "NM/Mint 8",
+    "65/35*",
+    "NOT_STATED"
+   ],
+   [
+    "Near Mint+ 7.5",
+    "65/35*",
+    "NOT_STATED"
+   ],
+   [
+    "Near Mint 7",
+    "70/30*",
+    "NOT_STATED"
+   ],
+   [
+    "Ex/NM 6",
+    "75/25*",
+    "NOT_STATED"
+   ],
+   [
+    "VG/Ex+ 4.5",
+    "85/15*",
+    "NOT_STATED"
+   ],
+   [
+    "Very Good+ 3.5",
+    "90/10",
+    "NOT_STATED"
+   ]
+  ],
+  "compare": [
+   [
+    "PSA 10 Gem Mint",
+    "~55/45",
+    "75/25"
+   ],
+   [
+    "PSA 9 Mint",
+    "~60/40",
+    "90/10"
+   ],
+   [
+    "BGS 10 Pristine",
+    "50/50",
+    "60/40"
+   ],
+   [
+    "BGS 9.5 Gem Mint",
+    "ONE_WAY",
+    "60/40"
+   ],
+   [
+    "BGS 9 Mint",
+    "55/45",
+    "70/30"
+   ],
+   [
+    "CGC 10 Pristine",
+    "50/50",
+    "NOT_STATED"
+   ],
+   [
+    "CGC 10 Gem Mint",
+    "~55/45",
+    "75/25"
+   ]
+  ]
+ },
+ "mm_total": 4.0,
+ "mm_ratios": [
+  50,
+  55,
+  60,
+  65,
+  70,
+  75,
+  80,
+  90
+ ],
+ "langs": {
+  "en": {
+   "decimal": ".",
+   "title": "PSA 10 centering: PSA, BGS and CGC centering chart | CenterMint",
+   "description": "PSA 10 needs about 55/45 front and 75/25 back centering. Full PSA, BGS and CGC centering tables by grade, what 55/45 means in mm, and how to measure it.",
+   "h1": "Card centering standards: PSA, BGS and CGC by grade",
+   "crumb": "Centering standards",
+   "lede": "<strong>Short answer:</strong> a PSA 10 (Gem Mint) needs front centering of about 55/45 or better and back centering of 75/25 or better. PSA 9 allows about 60/40 on the front and 90/10 on the back. CGC Gem Mint 10 uses the same 55/45 and 75/25, and CGC Pristine 10 needs 50/50. BGS is stricter: Gem Mint 9.5 needs 50/50 one way and 55/45 the other on the front, and Pristine 10 needs 50/50 all round.",
+   "byline": "By JIAPENG Zhao · CenterMint developer<br>Figures checked against the official grading scales on October 22, 2026",
+   "ratio_h": "What a ratio like 55/45 means",
+   "ratio_p1": "A centering ratio compares two opposite borders. Measure the left and right borders (or top and bottom), then divide the wider one by their sum: wider border ÷ (left + right) × 100. The larger share is written first, so 55/45 means the wider border takes 55% of the combined width. 50/50 is perfectly centered. Left/right and top/bottom are judged separately, and the front and back each have their own limit.",
+   "ratio_p2": "In millimetres the differences are tiny. On a card whose left and right borders add up to 4 mm (about 2 mm a side):",
+   "mm_head": [
+    "Ratio",
+    "Wider border",
+    "Narrower border",
+    "Artwork off centre by"
+   ],
+   "mm_caption": "Left + right = 4.0 mm",
+   "ratio_p3": "So on this card the PSA 10 front limit (55/45) and the PSA 9 limit (60/40) are only 0.2 mm apart on each border. That is hard to judge with a ruler, which is why a magnified photo or a scan helps.",
+   "compare_h": "Top grades side by side",
+   "compare_head": [
+    "Company and grade",
+    "Front",
+    "Back"
+   ],
+   "tables_h": "Centering by grade",
+   "grade_head": [
+    "Grade",
+    "Front",
+    "Back"
+   ],
+   "psa_h": "PSA",
+   "bgs_h": "BGS (Beckett)",
+   "cgc_h": "CGC Cards",
+   "psa_note": "PSA writes “approximately” for grades 10 to 7 and 1.5. It also says eye appeal can move a borderline card either way: a card that technically measures within a grade can be held back, and in rare cases a slightly off-centre card with very strong other qualities can reach the unqualified grade. A card that misses the centering for its grade can receive an OC (off-center) qualifier. Older copies of PSA’s page gave the Gem Mint 10 front as “55/45 to 60/40”; the current page says approximately 55/45.",
+   "bgs_note": "Beckett applies the front figures in both directions (left/right and top/bottom) and grades centering as one of four subgrades, with corners, edges and surface.",
+   "cgc_note": "* CGC states these figures for sports and non-sports cards. For trading card games such as Pokémon, its descriptions below 10 talk about handling and manufacturing defects instead of a centering number, so treat the sports figures as a rough guide there.",
+   "general_note": "Centering is one of several criteria. Meeting a figure does not guarantee a grade, and the final grade is the grader’s call. Check the current official page before you submit.",
+   "measure_h": "How to measure centering at home",
+   "measure": [
+    "<strong>Ruler or calliper.</strong> Measure each border in the middle of the side, away from the rounded corners. With 2 mm borders you need 0.1 mm precision to tell 55/45 from 60/40.",
+    "<strong>Centering overlay.</strong> A transparent sheet with printed scales is quick. Read it from straight above so parallax does not shift the lines.",
+    "<strong>Photo or scan.</strong> Shoot straight down on a plain, contrasting background (or scan the card), then measure in pixels. The free <a href=\"{calculator}\">card centering calculator</a> turns four border widths into ratios, and the CenterMint iPhone app finds the borders in a photo and lets you check each line with a loupe. Step by step: <a href=\"{measure}\">how to measure card centering on iPhone</a>.",
+    "<strong>Check the worst point too.</strong> If a card is cut slightly crooked (a diamond cut), the border changes along the edge. Beckett and CGC mention diamond cuts in their scales, so also measure where the difference is largest."
+   ],
+   "faq_h": "Questions",
+   "faq": [
+    {
+     "q": "What centering does a PSA 10 need?",
+     "a": "About 55/45 or better on the front and 75/25 or better on the back, according to PSA’s grading standards. A PSA 9 allows about 60/40 on the front and 90/10 on the back."
+    },
+    {
+     "q": "Is PSA’s centering standard different for Japanese cards?",
+     "a": "No. PSA publishes one grading scale, with no separate centering figures for Japanese or other language cards."
+    },
+    {
+     "q": "Is BGS stricter than PSA on centering?",
+     "a": "Yes, for the same headline number. A BGS 9.5 needs 50/50 one way and 55/45 the other on the front, and a BGS 9 needs 55/45 both ways, the same as a PSA 10. BGS is stricter on the back too: 60/40 for a 9.5, against 75/25 for a PSA 10."
+    },
+    {
+     "q": "Does back centering matter?",
+     "a": "Yes, but the limits are looser: 75/25 for a PSA 10 or CGC Gem Mint 10, 90/10 for a PSA 9 and 60/40 for a BGS 9.5. Measure the back separately."
+    },
+    {
+     "q": "Can a perfectly centered card still miss a 10?",
+     "a": "Yes. Corners, edges and surface are graded too, and the grader looks at the card’s overall eye appeal."
+    }
+   ],
+   "sources_h": "Sources: the official grading scales",
+   "sources": [
+    "PSA grading standards",
+    "Beckett grading scale",
+    "CGC Cards grading scale",
+    "PSA’s page as archived in May 2024 (Internet Archive)"
+   ],
+   "checked": "Checked on October 22, 2026. Grading companies update their pages; when in doubt, the official page wins.",
+   "more_h": "Keep reading",
+   "cta": "Measure a photo with CenterMint",
+   "nav": [
+    "Home",
+    "Calculator",
+    "iPhone guide"
+   ],
+   "skip": "Skip to content",
+   "nav_label": "Navigation",
+   "foot": [
+    "Privacy",
+    "Terms",
+    "Contact"
+   ],
+   "en_suffix": "",
+   "one_way": "50/50 one way, 55/45 the other",
+   "not_stated": "not stated",
+   "offcut": "100/0 or off-cut"
+  },
+  "ja": {
+   "decimal": ".",
+   "title": "PSA10 のセンタリング基準は 55/45｜PSA・BGS・CGC 基準一覧 | CenterMint",
+   "description": "ポケカ・スポーツカードの鑑定前に。PSA10 は表 55/45・裏 75/25 程度まで。PSA・BGS・CGC のセンタリング基準をグレード別に一覧にし、55/45 が何 mm の差か、自宅での測り方も解説。",
+   "h1": "カードのセンタリング基準：PSA・BGS・CGC のグレード別一覧",
+   "crumb": "センタリング基準",
+   "lede": "<strong>結論：</strong>PSA 10（Gem Mint）は表面がおよそ 55/45 以内、裏面が 75/25 以内。PSA 9 は表面およそ 60/40、裏面 90/10 までです。CGC の Gem Mint 10 も 55/45・75/25 で、CGC Pristine 10 は 50/50。BGS はさらに厳しく、Gem Mint 9.5 は表面が片方向 50/50・もう片方向 55/45、Pristine 10 は全方向 50/50 が必要です。",
+   "byline": "執筆：JIAPENG Zhao · CenterMint 開発者<br>2026年10月22日に各社の公式基準と照合",
+   "ratio_h": "55/45 とはどういう意味か",
+   "ratio_p1": "センタリング比率は、向かい合う 2 辺の余白を比べた数字です。左右（または上下）の余白を測り、広いほうを合計で割ります：広い余白 ÷（左＋右）× 100。広いほうを先に書くので、55/45 は広い側が合計の 55% を占めるという意味です。50/50 が完全な中心。左右と上下は別々に、表と裏もそれぞれの基準で判定されます。",
+   "ratio_p2": "mm にするとごくわずかな差です。左右の余白の合計が 4 mm（片側約 2 mm）のカードなら、次のようになります。",
+   "mm_head": [
+    "比率",
+    "広い側の余白",
+    "狭い側の余白",
+    "絵柄の中心からのズレ"
+   ],
+   "mm_caption": "左＋右＝4.0 mm の場合",
+   "ratio_p3": "このカードでは、PSA 10 の表面基準（55/45）と PSA 9 の基準（60/40）の差は余白 1 辺あたりわずか 0.2 mm。定規で見分けるのは難しく、拡大した写真やスキャンで測るのが確実です。",
+   "compare_h": "主な最高グレードの比較",
+   "compare_head": [
+    "鑑定会社とグレード",
+    "表面",
+    "裏面"
+   ],
+   "tables_h": "グレード別のセンタリング基準",
+   "grade_head": [
+    "グレード",
+    "表面",
+    "裏面"
+   ],
+   "psa_h": "PSA",
+   "bgs_h": "BGS（Beckett）",
+   "cgc_h": "CGC Cards",
+   "psa_note": "PSA は 10〜7 と 1.5 の数値に「およそ（approximately）」と書いています。また、見た目の印象（アイアピール）で境界線上のカードの扱いが変わることがあり、数値上は基準内でもそのグレードにならない場合や、まれに他の要素が非常に良いわずかなズレのカードが通常のグレードになる場合があると説明しています。センタリングがグレードの基準に届かないカードには OC（オフセンター）の付記が付くことがあります。以前の PSA のページでは Gem Mint 10 の表面が「55/45〜60/40」でしたが、現在のページでは「およそ 55/45」です。",
+   "bgs_note": "Beckett の表面の数値は左右・上下の両方向に適用されます。センタリングは四隅・エッジ・表面と並ぶ 4 つのサブグレードの一つです。",
+   "cgc_note": "＊ CGC はこの数値をスポーツカードとノンスポーツカード向けに示しています。ポケモンカードなどの TCG については、10 未満のグレードをセンタリングの数値ではなく取り扱いや製造上の傷で説明しているため、スポーツカードの数値はあくまで目安です。",
+   "general_note": "センタリングは評価項目の一つにすぎません。数値を満たしてもグレードは保証されず、最終的な判断は鑑定士が行います。提出前に必ず最新の公式ページを確認してください。",
+   "measure_h": "自宅でセンタリングを測る方法",
+   "measure": [
+    "<strong>定規・ノギス：</strong>角の丸みを避け、各辺の中央付近で余白を測ります。2 mm の余白で 55/45 と 60/40 を見分けるには 0.1 mm 単位の精度が必要です。",
+    "<strong>センタリングツール：</strong>目盛り付きの透明シートは手軽です。視差でずれないよう、真上から読み取りましょう。",
+    "<strong>写真・スキャン：</strong>無地で縁の色と違う背景に置いて真上から撮影（またはスキャン）し、ピクセルで測ります。無料の<a href=\"{calculator}\">センタリング計算機</a>は四辺の幅から比率を計算し、iPhone アプリ CenterMint は写真から枠を見つけて、拡大鏡で一本ずつ線を確認できます。手順は<a href=\"{measure}\">iPhone でカードのセンタリングを測る方法</a>へ。",
+    "<strong>いちばんズレた位置も確認：</strong>カードが少し斜めに裁断されている（ダイヤカット）と、辺に沿って余白の幅が変わります。Beckett と CGC は基準の中でダイヤカットに触れているので、差がいちばん大きい位置も測っておきましょう。"
+   ],
+   "faq_h": "よくある質問",
+   "faq": [
+    {
+     "q": "PSA 10 に必要なセンタリングは？",
+     "a": "PSA の基準では、表面がおよそ 55/45 以内、裏面が 75/25 以内です。PSA 9 は表面およそ 60/40、裏面 90/10 までです。"
+    },
+    {
+     "q": "日本語版のカードは PSA のセンタリング基準が違いますか？",
+     "a": "いいえ。PSA が公開しているグレード基準は一つで、日本語版など言語別のセンタリング基準は示されていません。"
+    },
+    {
+     "q": "BGS は PSA よりセンタリングに厳しいですか？",
+     "a": "同じ数字のグレードで比べると厳しいです。BGS 9.5 は表面が片方向 50/50・もう片方向 55/45、BGS 9 は両方向 55/45 で、これは PSA 10 と同じ水準です。裏面も BGS 9.5 は 60/40 までで、PSA 10 の 75/25 より厳しくなっています。"
+    },
+    {
+     "q": "裏面のセンタリングも関係ありますか？",
+     "a": "関係しますが、基準はゆるめです。PSA 10・CGC Gem Mint 10 は 75/25、PSA 9 は 90/10、BGS 9.5 は 60/40。裏面は表面とは別に測りましょう。"
+    },
+    {
+     "q": "センタリングが完璧でも 10 にならないことはありますか？",
+     "a": "あります。四隅・エッジ・表面も評価され、カード全体の見た目も判断材料になります。"
+    }
+   ],
+   "sources_h": "出典：各社の公式グレード基準",
+   "sources": [
+    "PSA グレーディング基準（英語）",
+    "Beckett グレーディングスケール（英語）",
+    "CGC Cards グレーディングスケール（英語）",
+    "2024年5月時点の PSA のページ（Internet Archive、英語）"
+   ],
+   "checked": "2026年10月22日に確認。各社のページは更新されることがあるため、迷ったときは公式ページを優先してください。",
+   "more_h": "あわせて読む",
+   "cta": "CenterMint で写真から測る",
+   "nav": [
+    "ホーム",
+    "比率計算機",
+    "iPhone で測る"
+   ],
+   "skip": "本文へ",
+   "nav_label": "ナビゲーション",
+   "foot": [
+    "プライバシー（英語）",
+    "利用規約（英語）",
+    "お問い合わせ"
+   ],
+   "en_suffix": "（英語）",
+   "one_way": "片方向 50/50・もう片方向 55/45",
+   "not_stated": "記載なし",
+   "offcut": "100/0 またはオフカット"
+  },
+  "de": {
+   "decimal": ",",
+   "title": "PSA 10 Zentrierung: PSA-, BGS- und CGC-Tabelle | CenterMint",
+   "description": "Für PSA 10 braucht eine Karte etwa 55/45 vorne und 75/25 hinten. Zentrierungstabellen von PSA, BGS und CGC je Note, 55/45 in mm und wie man misst.",
+   "h1": "Zentrierung von Sammelkarten: PSA, BGS und CGC je Note",
+   "crumb": "Zentrierungs-Standards",
+   "lede": "<strong>Kurz gesagt:</strong> Für PSA 10 (Gem Mint) muss die Vorderseite etwa 55/45 oder besser zentriert sein, die Rückseite 75/25 oder besser. PSA 9 erlaubt vorne etwa 60/40 und hinten 90/10. CGC Gem Mint 10 verlangt ebenfalls 55/45 und 75/25, CGC Pristine 10 verlangt 50/50. BGS ist strenger: Gem Mint 9.5 braucht vorne 50/50 in einer und 55/45 in der anderen Richtung, Pristine 10 braucht 50/50 rundum.",
+   "byline": "Von JIAPENG Zhao · Entwickler von CenterMint<br>Werte am 22. Oktober 2026 mit den offiziellen Skalen abgeglichen",
+   "ratio_h": "Was ein Verhältnis wie 55/45 bedeutet",
+   "ratio_p1": "Ein Zentrierungsverhältnis vergleicht zwei gegenüberliegende Ränder. Miss den linken und rechten Rand (oder oben und unten) und teile den breiteren durch die Summe: breiterer Rand ÷ (links + rechts) × 100. Der größere Anteil steht vorne: 55/45 heißt, der breitere Rand macht 55 % der Gesamtbreite aus. 50/50 ist perfekt zentriert. Links/rechts und oben/unten werden getrennt bewertet, Vorder- und Rückseite haben eigene Grenzen.",
+   "ratio_p2": "In Millimetern sind die Unterschiede winzig. Bei einer Karte, deren linker und rechter Rand zusammen 4 mm breit sind (etwa 2 mm pro Seite):",
+   "mm_head": [
+    "Verhältnis",
+    "Breiterer Rand",
+    "Schmalerer Rand",
+    "Motiv verschoben um"
+   ],
+   "mm_caption": "Links + rechts = 4,0 mm",
+   "ratio_p3": "Zwischen der Grenze für PSA 10 vorne (55/45) und PSA 9 (60/40) liegen bei dieser Karte also nur 0,2 mm pro Rand. Mit dem Lineal ist das kaum zu erkennen; ein vergrößertes Foto oder ein Scan hilft.",
+   "compare_h": "Die Top-Noten im Vergleich",
+   "compare_head": [
+    "Anbieter und Note",
+    "Vorderseite",
+    "Rückseite"
+   ],
+   "tables_h": "Zentrierung je Note",
+   "grade_head": [
+    "Note",
+    "Vorderseite",
+    "Rückseite"
+   ],
+   "psa_h": "PSA",
+   "bgs_h": "BGS (Beckett)",
+   "cgc_h": "CGC Cards",
+   "psa_note": "PSA schreibt bei den Noten 10 bis 7 und 1.5 „approximately“ (ungefähr). Laut PSA kann der Gesamteindruck (Eye Appeal) eine Grenzkarte in beide Richtungen verschieben: Eine Karte, die rechnerisch in eine Note passt, kann sie verfehlen, und in seltenen Fällen erreicht eine leicht dezentrierte Karte mit sehr starken übrigen Eigenschaften die Note ohne Zusatz. Karten, die die Zentrierung ihrer Note verfehlen, können den Zusatz OC (off-center) bekommen. Ältere Fassungen der PSA-Seite nannten für Gem Mint 10 vorne „55/45 bis 60/40“; heute steht dort ungefähr 55/45.",
+   "bgs_note": "Beckett wendet die Werte der Vorderseite in beide Richtungen an (links/rechts und oben/unten) und bewertet die Zentrierung als eine von vier Unternoten, neben Ecken, Kanten und Oberfläche.",
+   "cgc_note": "* CGC nennt diese Werte für Sport- und Non-Sport-Karten. Für Sammelkartenspiele wie Pokémon beschreibt CGC unterhalb der 10 Gebrauchs- und Herstellungsfehler statt einer Zentrierungszahl; die Sportwerte sind dort nur ein grober Anhaltspunkt.",
+   "general_note": "Die Zentrierung ist nur ein Kriterium. Wer einen Wert einhält, hat die Note nicht sicher, und die endgültige Note vergibt der Grader. Prüfe vor dem Einsenden immer die aktuelle offizielle Seite.",
+   "measure_h": "Zentrierung zu Hause messen",
+   "measure": [
+    "<strong>Lineal oder Messschieber.</strong> Miss jeden Rand in der Mitte der Seite, weg von den abgerundeten Ecken. Bei 2-mm-Rändern brauchst du 0,1 mm Genauigkeit, um 55/45 von 60/40 zu unterscheiden.",
+    "<strong>Zentrierungsschablone.</strong> Eine transparente Folie mit Skala geht schnell. Lies sie senkrecht von oben ab, damit kein Parallaxenfehler entsteht.",
+    "<strong>Foto oder Scan.</strong> Fotografiere die Karte senkrecht von oben auf einem einfarbigen, kontrastreichen Untergrund (oder scanne sie) und miss in Pixeln. Der kostenlose <a href=\"{calculator}\">Zentrierungsrechner</a> macht aus vier Randbreiten die Verhältnisse, und die iPhone-App CenterMint findet die Ränder im Foto und lässt dich jede Linie mit der Lupe prüfen. Schritt für Schritt: <a href=\"{measure}\">How to measure card centering on iPhone</a> (Englisch).",
+    "<strong>Auch die schlechteste Stelle prüfen.</strong> Ist die Karte leicht schief geschnitten (Diamond Cut), ändert sich der Rand entlang der Kante. Beckett und CGC erwähnen den Diamond Cut in ihren Skalen, also miss auch dort, wo der Unterschied am größten ist."
+   ],
+   "faq_h": "Fragen",
+   "faq": [
+    {
+     "q": "Welche Zentrierung braucht eine PSA 10?",
+     "a": "Laut den PSA-Grading-Standards vorne etwa 55/45 oder besser und hinten 75/25 oder besser. Für PSA 9 sind es vorne etwa 60/40 und hinten 90/10."
+    },
+    {
+     "q": "Gilt für japanische Karten ein anderer PSA-Standard?",
+     "a": "Nein. PSA veröffentlicht eine einzige Bewertungsskala ohne eigene Zentrierungswerte für japanische oder andere Sprachversionen."
+    },
+    {
+     "q": "Ist BGS bei der Zentrierung strenger als PSA?",
+     "a": "Ja, bei gleicher Zahl. BGS 9.5 verlangt vorne 50/50 in einer und 55/45 in der anderen Richtung, BGS 9 verlangt 55/45 in beide Richtungen, also so viel wie PSA 10. Auch hinten ist BGS strenger: 60/40 für eine 9.5 gegenüber 75/25 für PSA 10."
+    },
+    {
+     "q": "Zählt die Zentrierung der Rückseite?",
+     "a": "Ja, aber die Grenzen sind lockerer: 75/25 für PSA 10 und CGC Gem Mint 10, 90/10 für PSA 9 und 60/40 für BGS 9.5. Miss die Rückseite separat."
+    },
+    {
+     "q": "Kann eine perfekt zentrierte Karte trotzdem keine 10 bekommen?",
+     "a": "Ja. Ecken, Kanten und Oberfläche werden ebenfalls bewertet, und der Grader achtet auf den Gesamteindruck der Karte."
+    }
+   ],
+   "sources_h": "Quellen: die offiziellen Bewertungsskalen",
+   "sources": [
+    "PSA Grading Standards (Englisch)",
+    "Beckett Grading Scale (Englisch)",
+    "CGC Cards Grading Scale (Englisch)",
+    "PSA-Seite vom Mai 2024 im Internet Archive (Englisch)"
+   ],
+   "checked": "Geprüft am 22. Oktober 2026. Die Anbieter ändern ihre Seiten gelegentlich; im Zweifel gilt die offizielle Seite.",
+   "more_h": "Weiterlesen",
+   "cta": "Foto mit CenterMint messen",
+   "nav": [
+    "Startseite",
+    "Rechner",
+    "iPhone-Anleitung (EN)"
+   ],
+   "skip": "Zum Inhalt",
+   "nav_label": "Navigation",
+   "foot": [
+    "Datenschutz (Englisch)",
+    "Nutzungsbedingungen (Englisch)",
+    "Kontakt"
+   ],
+   "en_suffix": " (Englisch)",
+   "one_way": "50/50 in einer, 55/45 in der anderen Richtung",
+   "not_stated": "keine Angabe",
+   "offcut": "100/0 oder Fehlschnitt"
+  },
+  "fr": {
+   "decimal": ",",
+   "title": "Centrage PSA 10 : tableau PSA, BGS et CGC | CenterMint",
+   "description": "Un PSA 10 demande un centrage d’environ 55/45 au recto et 75/25 au verso. Tableaux de centrage PSA, BGS et CGC par note, 55/45 en mm et comment mesurer.",
+   "h1": "Centrage des cartes : les normes PSA, BGS et CGC par note",
+   "crumb": "Normes de centrage",
+   "lede": "<strong>En bref :</strong> un PSA 10 (Gem Mint) exige un centrage d’environ 55/45 ou mieux au recto et de 75/25 ou mieux au verso. Le PSA 9 tolère environ 60/40 au recto et 90/10 au verso. Le CGC Gem Mint 10 reprend 55/45 et 75/25, et le CGC Pristine 10 exige 50/50. BGS est plus strict : le Gem Mint 9.5 demande au recto 50/50 dans un sens et 55/45 dans l’autre, et le Pristine 10 50/50 partout.",
+   "byline": "Par JIAPENG Zhao · développeur de CenterMint<br>Valeurs vérifiées le 22 octobre 2026 avec les barèmes officiels",
+   "ratio_h": "Ce que veut dire un ratio comme 55/45",
+   "ratio_p1": "Un ratio de centrage compare deux bordures opposées. Mesurez les bordures gauche et droite (ou haute et basse), puis divisez la plus large par leur somme : bordure la plus large ÷ (gauche + droite) × 100. La plus grande part s’écrit en premier : 55/45 signifie que la bordure la plus large représente 55 % de la largeur totale. 50/50 est un centrage parfait. Gauche/droite et haut/bas sont évalués séparément, et le recto et le verso ont chacun leur limite.",
+   "ratio_p2": "En millimètres, les écarts sont minuscules. Sur une carte dont les bordures gauche et droite font 4 mm au total (environ 2 mm de chaque côté) :",
+   "mm_head": [
+    "Ratio",
+    "Bordure la plus large",
+    "Bordure la plus étroite",
+    "Décalage de l’illustration"
+   ],
+   "mm_caption": "Gauche + droite = 4,0 mm",
+   "ratio_p3": "Sur cette carte, la limite du PSA 10 au recto (55/45) et celle du PSA 9 (60/40) ne sont séparées que de 0,2 mm par bordure. C’est difficile à voir à la règle ; une photo agrandie ou un scan aide.",
+   "compare_h": "Les meilleures notes côte à côte",
+   "compare_head": [
+    "Société et note",
+    "Recto",
+    "Verso"
+   ],
+   "tables_h": "Centrage par note",
+   "grade_head": [
+    "Note",
+    "Recto",
+    "Verso"
+   ],
+   "psa_h": "PSA",
+   "bgs_h": "BGS (Beckett)",
+   "cgc_h": "CGC Cards",
+   "psa_note": "PSA écrit « approximately » (environ) pour les notes 10 à 7 et 1.5. PSA précise que l’impression d’ensemble (eye appeal) peut faire basculer une carte limite dans les deux sens : une carte qui entre techniquement dans une note peut ne pas l’obtenir et, rarement, une carte légèrement décentrée aux autres qualités excellentes peut obtenir la note sans qualificatif. Une carte dont le centrage ne suffit pas pour sa note peut recevoir le qualificatif OC (off-center). D’anciennes versions de la page PSA indiquaient « 55/45 à 60/40 » pour le recto du Gem Mint 10 ; la page actuelle indique environ 55/45.",
+   "bgs_note": "Beckett applique les valeurs du recto dans les deux sens (gauche/droite et haut/bas) et note le centrage comme l’une des quatre sous-notes, avec les coins, les bords et la surface.",
+   "cgc_note": "* CGC donne ces valeurs pour les cartes de sport et non-sport. Pour les jeux de cartes à collectionner comme Pokémon, ses descriptions sous la note 10 parlent de défauts de manipulation et de fabrication plutôt que d’un chiffre de centrage ; les valeurs sport n’y sont qu’un repère.",
+   "general_note": "Le centrage n’est qu’un critère parmi d’autres. Respecter une valeur ne garantit pas la note, et la décision finale revient au gradeur. Vérifiez toujours la page officielle à jour avant d’envoyer vos cartes.",
+   "measure_h": "Mesurer le centrage chez soi",
+   "measure": [
+    "<strong>Règle ou pied à coulisse.</strong> Mesurez chaque bordure au milieu du côté, loin des coins arrondis. Avec des bordures de 2 mm, il faut une précision de 0,1 mm pour distinguer 55/45 de 60/40.",
+    "<strong>Gabarit de centrage.</strong> Une feuille transparente graduée est rapide. Lisez-la bien à la verticale pour éviter l’erreur de parallaxe.",
+    "<strong>Photo ou scan.</strong> Photographiez la carte à la verticale sur un fond uni et contrasté (ou scannez-la), puis mesurez en pixels. Le <a href=\"{calculator}\">calculateur de centrage</a> gratuit transforme quatre largeurs de bordure en ratios, et l’app iPhone CenterMint trouve les bordures sur la photo et vous laisse vérifier chaque ligne à la loupe. Pas à pas : <a href=\"{measure}\">How to measure card centering on iPhone</a> (en anglais).",
+    "<strong>Vérifiez aussi le pire endroit.</strong> Si la carte est coupée légèrement de travers (diamond cut), la bordure varie le long du bord. Beckett et CGC mentionnent ce défaut dans leurs barèmes ; mesurez donc aussi là où l’écart est le plus grand."
+   ],
+   "faq_h": "Questions",
+   "faq": [
+    {
+     "q": "Quel centrage faut-il pour un PSA 10 ?",
+     "a": "Selon les normes PSA, environ 55/45 ou mieux au recto et 75/25 ou mieux au verso. Pour un PSA 9, environ 60/40 au recto et 90/10 au verso."
+    },
+    {
+     "q": "Les cartes japonaises ont-elles une autre norme de centrage chez PSA ?",
+     "a": "Non. PSA publie un seul barème, sans valeurs de centrage propres aux cartes japonaises ou à une autre langue."
+    },
+    {
+     "q": "BGS est-il plus strict que PSA sur le centrage ?",
+     "a": "Oui, à chiffre égal. Un BGS 9.5 demande au recto 50/50 dans un sens et 55/45 dans l’autre, et un BGS 9 demande 55/45 dans les deux sens, soit le niveau d’un PSA 10. Au verso aussi, BGS est plus strict : 60/40 pour un 9.5, contre 75/25 pour un PSA 10."
+    },
+    {
+     "q": "Le centrage du verso compte-t-il ?",
+     "a": "Oui, mais les limites sont plus larges : 75/25 pour un PSA 10 ou un CGC Gem Mint 10, 90/10 pour un PSA 9 et 60/40 pour un BGS 9.5. Mesurez le verso séparément."
+    },
+    {
+     "q": "Une carte parfaitement centrée peut-elle rater le 10 ?",
+     "a": "Oui. Les coins, les bords et la surface sont aussi notés, et le gradeur juge l’impression d’ensemble de la carte."
+    }
+   ],
+   "sources_h": "Sources : les barèmes officiels",
+   "sources": [
+    "Normes de notation PSA (en anglais)",
+    "Barème Beckett (en anglais)",
+    "Barème CGC Cards (en anglais)",
+    "Page PSA de mai 2024 sur Internet Archive (en anglais)"
+   ],
+   "checked": "Vérifié le 22 octobre 2026. Les sociétés modifient parfois leurs pages ; en cas de doute, la page officielle fait foi.",
+   "more_h": "Pour aller plus loin",
+   "cta": "Mesurer une photo avec CenterMint",
+   "nav": [
+    "Accueil",
+    "Calculateur",
+    "Guide iPhone (EN)"
+   ],
+   "skip": "Aller au contenu",
+   "nav_label": "Navigation",
+   "foot": [
+    "Confidentialité (en anglais)",
+    "Conditions (en anglais)",
+    "Contact"
+   ],
+   "en_suffix": " (en anglais)",
+   "one_way": "50/50 dans un sens, 55/45 dans l’autre",
+   "not_stated": "non précisé",
+   "offcut": "100/0 ou mal découpée"
+  },
+  "es": {
+   "decimal": ",",
+   "title": "Centrado para PSA 10: tabla de PSA, BGS y CGC | CenterMint",
+   "description": "Un PSA 10 necesita un centrado de unos 55/45 delante y 75/25 detrás. Tablas de centrado de PSA, BGS y CGC por nota, 55/45 en mm y cómo medirlo.",
+   "h1": "Centrado de cartas: los estándares de PSA, BGS y CGC por nota",
+   "crumb": "Estándares de centrado",
+   "lede": "<strong>Respuesta corta:</strong> un PSA 10 (Gem Mint) necesita un centrado de aproximadamente 55/45 o mejor en el anverso y de 75/25 o mejor en el reverso. El PSA 9 admite unos 60/40 delante y 90/10 detrás. El CGC Gem Mint 10 usa los mismos 55/45 y 75/25, y el CGC Pristine 10 exige 50/50. BGS es más estricto: el Gem Mint 9.5 pide en el anverso 50/50 en un sentido y 55/45 en el otro, y el Pristine 10, 50/50 en todo.",
+   "byline": "Por JIAPENG Zhao · desarrollador de CenterMint<br>Valores comprobados el 22 de octubre de 2026 con las escalas oficiales",
+   "ratio_h": "Qué significa un centrado de 55/45",
+   "ratio_p1": "Un ratio de centrado compara dos márgenes opuestos. Mide el margen izquierdo y el derecho (o el superior y el inferior) y divide el más ancho entre la suma: margen más ancho ÷ (izquierdo + derecho) × 100. La parte mayor se escribe primero, así que 55/45 significa que el margen más ancho ocupa el 55 % del total. 50/50 es un centrado perfecto. Izquierda/derecha y arriba/abajo se valoran por separado, y el anverso y el reverso tienen límites distintos.",
+   "ratio_p2": "En milímetros, las diferencias son mínimas. En una carta cuyos márgenes izquierdo y derecho suman 4 mm (unos 2 mm por lado):",
+   "mm_head": [
+    "Ratio",
+    "Margen ancho",
+    "Margen estrecho",
+    "Desplazamiento de la ilustración"
+   ],
+   "mm_caption": "Izquierdo + derecho = 4,0 mm",
+   "ratio_p3": "En esta carta, el límite del anverso para un PSA 10 (55/45) y el de un PSA 9 (60/40) están a solo 0,2 mm por margen. Es difícil de ver con una regla; una foto ampliada o un escaneo ayuda.",
+   "compare_h": "Las notas más altas, comparadas",
+   "compare_head": [
+    "Empresa y nota",
+    "Anverso",
+    "Reverso"
+   ],
+   "tables_h": "Centrado por nota",
+   "grade_head": [
+    "Nota",
+    "Anverso",
+    "Reverso"
+   ],
+   "psa_h": "PSA",
+   "bgs_h": "BGS (Beckett)",
+   "cgc_h": "CGC Cards",
+   "psa_note": "PSA escribe «approximately» (aproximadamente) en las notas 10 a 7 y 1.5. Según PSA, la impresión general (eye appeal) puede mover una carta en el límite en ambos sentidos: una carta que técnicamente entra en una nota puede no obtenerla y, en casos raros, una carta algo descentrada con cualidades muy buenas en lo demás puede alcanzar la nota sin calificativo. Las cartas que no cumplen el centrado de su nota pueden recibir el calificativo OC (off-center). Versiones antiguas de la página de PSA daban «55/45 a 60/40» para el anverso del Gem Mint 10; la página actual dice aproximadamente 55/45.",
+   "bgs_note": "Beckett aplica los valores del anverso en ambos sentidos (izquierda/derecha y arriba/abajo) y puntúa el centrado como una de cuatro subnotas, junto con esquinas, bordes y superficie.",
+   "cgc_note": "* CGC da estos valores para cartas deportivas y no deportivas. Para juegos de cartas coleccionables como Pokémon, por debajo del 10 describe defectos de manipulación y de fabricación en lugar de un número de centrado, así que ahí los valores deportivos solo sirven de referencia aproximada.",
+   "general_note": "El centrado es solo uno de los criterios. Cumplir un valor no garantiza la nota y la decisión final es del evaluador. Antes de enviar, consulta siempre la página oficial actualizada.",
+   "measure_h": "Cómo medir el centrado en casa",
+   "measure": [
+    "<strong>Regla o calibre.</strong> Mide cada margen en el centro del lado, lejos de las esquinas redondeadas. Con márgenes de 2 mm necesitas una precisión de 0,1 mm para distinguir 55/45 de 60/40.",
+    "<strong>Plantilla de centrado.</strong> Una lámina transparente con escala es rápida. Léela desde arriba, en vertical, para evitar el error de paralaje.",
+    "<strong>Foto o escaneo.</strong> Fotografía la carta en vertical sobre un fondo liso que contraste (o escanéala) y mide en píxeles. La <a href=\"{calculator}\">calculadora de centrado</a> gratuita convierte cuatro anchos de margen en ratios, y la app para iPhone CenterMint encuentra los márgenes en la foto y te deja revisar cada línea con una lupa. Paso a paso: <a href=\"{measure}\">How to measure card centering on iPhone</a> (en inglés).",
+    "<strong>Revisa también el peor punto.</strong> Si la carta está cortada algo torcida (diamond cut), el margen cambia a lo largo del borde. Beckett y CGC mencionan este defecto en sus escalas, así que mide también donde la diferencia es mayor."
+   ],
+   "faq_h": "Preguntas",
+   "faq": [
+    {
+     "q": "¿Qué centrado necesita un PSA 10?",
+     "a": "Según los estándares de PSA, aproximadamente 55/45 o mejor en el anverso y 75/25 o mejor en el reverso. Para un PSA 9, unos 60/40 delante y 90/10 detrás."
+    },
+    {
+     "q": "¿Tiene PSA otro estándar de centrado para las cartas japonesas?",
+     "a": "No. PSA publica una sola escala, sin valores de centrado propios para cartas japonesas ni de otro idioma."
+    },
+    {
+     "q": "¿Es BGS más estricto que PSA con el centrado?",
+     "a": "Sí, a igual número. Un BGS 9.5 pide en el anverso 50/50 en un sentido y 55/45 en el otro, y un BGS 9 pide 55/45 en ambos, el mismo nivel que un PSA 10. En el reverso BGS también es más estricto: 60/40 para un 9.5, frente a 75/25 para un PSA 10."
+    },
+    {
+     "q": "¿Cuenta el centrado del reverso?",
+     "a": "Sí, pero los límites son más amplios: 75/25 para un PSA 10 o un CGC Gem Mint 10, 90/10 para un PSA 9 y 60/40 para un BGS 9.5. Mide el reverso por separado."
+    },
+    {
+     "q": "¿Puede una carta perfectamente centrada quedarse sin el 10?",
+     "a": "Sí. También se valoran las esquinas, los bordes y la superficie, y el evaluador tiene en cuenta la impresión general de la carta."
+    }
+   ],
+   "sources_h": "Fuentes: las escalas oficiales",
+   "sources": [
+    "Estándares de PSA (en inglés)",
+    "Escala de Beckett (en inglés)",
+    "Escala de CGC Cards (en inglés)",
+    "Página de PSA de mayo de 2024 en Internet Archive (en inglés)"
+   ],
+   "checked": "Comprobado el 22 de octubre de 2026. Las empresas cambian sus páginas de vez en cuando; ante la duda, manda la página oficial.",
+   "more_h": "Sigue leyendo",
+   "cta": "Medir una foto con CenterMint",
+   "nav": [
+    "Inicio",
+    "Calculadora",
+    "Guía iPhone (EN)"
+   ],
+   "skip": "Ir al contenido",
+   "nav_label": "Navegación",
+   "foot": [
+    "Privacidad (en inglés)",
+    "Términos (en inglés)",
+    "Contacto"
+   ],
+   "en_suffix": " (en inglés)",
+   "one_way": "50/50 en un sentido, 55/45 en el otro",
+   "not_stated": "no indicado",
+   "offcut": "100/0 o mal cortada"
+  },
+  "it": {
+   "decimal": ",",
+   "title": "Centratura per PSA 10: tabella PSA, BGS e CGC | CenterMint",
+   "description": "Per un PSA 10 serve una centratura di circa 55/45 sul fronte e 75/25 sul retro. Tabelle PSA, BGS e CGC per voto, 55/45 in mm e come misurarla.",
+   "h1": "Centratura delle carte: gli standard PSA, BGS e CGC per voto",
+   "crumb": "Standard di centratura",
+   "lede": "<strong>In breve:</strong> un PSA 10 (Gem Mint) richiede una centratura di circa 55/45 o migliore sul fronte e di 75/25 o migliore sul retro. Il PSA 9 ammette circa 60/40 sul fronte e 90/10 sul retro. Il CGC Gem Mint 10 usa gli stessi 55/45 e 75/25, il CGC Pristine 10 richiede 50/50. BGS è più severo: il Gem Mint 9.5 chiede sul fronte 50/50 in un senso e 55/45 nell’altro, il Pristine 10 50/50 ovunque.",
+   "byline": "Di JIAPENG Zhao · sviluppatore di CenterMint<br>Valori verificati il 22 ottobre 2026 con le scale ufficiali",
+   "ratio_h": "Cosa significa una centratura 55/45",
+   "ratio_p1": "Un rapporto di centratura confronta due bordi opposti. Misura il bordo sinistro e quello destro (o superiore e inferiore) e dividi il più largo per la somma: bordo più largo ÷ (sinistro + destro) × 100. La quota maggiore si scrive per prima: 55/45 significa che il bordo più largo occupa il 55% del totale. 50/50 è una centratura perfetta. Sinistra/destra e alto/basso si valutano separatamente, e fronte e retro hanno limiti propri.",
+   "ratio_p2": "In millimetri le differenze sono minime. Su una carta i cui bordi sinistro e destro misurano 4 mm in tutto (circa 2 mm per lato):",
+   "mm_head": [
+    "Rapporto",
+    "Bordo più largo",
+    "Bordo più stretto",
+    "Spostamento dell’illustrazione"
+   ],
+   "mm_caption": "Sinistro + destro = 4,0 mm",
+   "ratio_p3": "Su questa carta il limite del PSA 10 sul fronte (55/45) e quello del PSA 9 (60/40) distano solo 0,2 mm per bordo. Con un righello è difficile vederlo; una foto ingrandita o una scansione aiuta.",
+   "compare_h": "I voti più alti a confronto",
+   "compare_head": [
+    "Società e voto",
+    "Fronte",
+    "Retro"
+   ],
+   "tables_h": "Centratura per voto",
+   "grade_head": [
+    "Voto",
+    "Fronte",
+    "Retro"
+   ],
+   "psa_h": "PSA",
+   "bgs_h": "BGS (Beckett)",
+   "cgc_h": "CGC Cards",
+   "psa_note": "PSA scrive «approximately» (circa) per i voti da 10 a 7 e per 1.5. Secondo PSA l’impressione d’insieme (eye appeal) può spostare una carta al limite in entrambe le direzioni: una carta che rientra tecnicamente in un voto può non ottenerlo e, in rari casi, una carta leggermente decentrata ma ottima nel resto può ottenere il voto senza qualificatore. Le carte che non rispettano la centratura del loro voto possono ricevere il qualificatore OC (off-center). Le versioni precedenti della pagina PSA indicavano «da 55/45 a 60/40» per il fronte del Gem Mint 10; la pagina attuale indica circa 55/45.",
+   "bgs_note": "Beckett applica i valori del fronte in entrambe le direzioni (sinistra/destra e alto/basso) e valuta la centratura come uno dei quattro sottovoti, insieme ad angoli, bordi e superficie.",
+   "cgc_note": "* CGC indica questi valori per le carte sportive e non sportive. Per i giochi di carte collezionabili come Pokémon, sotto il 10 descrive difetti di manipolazione e di produzione invece di un numero di centratura; lì i valori sportivi sono solo un riferimento indicativo.",
+   "general_note": "La centratura è solo uno dei criteri. Rispettare un valore non garantisce il voto e la decisione finale spetta al valutatore. Prima di inviare controlla sempre la pagina ufficiale aggiornata.",
+   "measure_h": "Come misurare la centratura a casa",
+   "measure": [
+    "<strong>Righello o calibro.</strong> Misura ogni bordo al centro del lato, lontano dagli angoli arrotondati. Con bordi di 2 mm serve una precisione di 0,1 mm per distinguere 55/45 da 60/40.",
+    "<strong>Dima di centratura.</strong> Un foglio trasparente con scala è rapido. Leggilo perpendicolarmente dall’alto per evitare l’errore di parallasse.",
+    "<strong>Foto o scansione.</strong> Fotografa la carta dall’alto su uno sfondo uniforme e a contrasto (o scansionala) e misura in pixel. Il <a href=\"{calculator}\">calcolatore di centratura</a> gratuito trasforma quattro larghezze dei bordi in rapporti, e l’app per iPhone CenterMint trova i bordi nella foto e ti fa controllare ogni linea con la lente. Passo passo: <a href=\"{measure}\">How to measure card centering on iPhone</a> (in inglese).",
+    "<strong>Controlla anche il punto peggiore.</strong> Se la carta è tagliata leggermente storta (diamond cut), il bordo cambia lungo il lato. Beckett e CGC citano questo difetto nelle loro scale, quindi misura anche dove la differenza è maggiore."
+   ],
+   "faq_h": "Domande",
+   "faq": [
+    {
+     "q": "Che centratura serve per un PSA 10?",
+     "a": "Secondo gli standard PSA, circa 55/45 o meglio sul fronte e 75/25 o meglio sul retro. Per un PSA 9, circa 60/40 sul fronte e 90/10 sul retro."
+    },
+    {
+     "q": "PSA ha uno standard di centratura diverso per le carte giapponesi?",
+     "a": "No. PSA pubblica un’unica scala, senza valori di centratura specifici per le carte giapponesi o in altre lingue."
+    },
+    {
+     "q": "BGS è più severo di PSA sulla centratura?",
+     "a": "Sì, a parità di numero. Un BGS 9.5 chiede sul fronte 50/50 in un senso e 55/45 nell’altro, e un BGS 9 chiede 55/45 in entrambi i sensi, lo stesso livello di un PSA 10. Anche sul retro BGS è più severo: 60/40 per un 9.5, contro 75/25 per un PSA 10."
+    },
+    {
+     "q": "Conta la centratura del retro?",
+     "a": "Sì, ma i limiti sono più ampi: 75/25 per un PSA 10 o un CGC Gem Mint 10, 90/10 per un PSA 9 e 60/40 per un BGS 9.5. Misura il retro separatamente."
+    },
+    {
+     "q": "Una carta centrata alla perfezione può mancare il 10?",
+     "a": "Sì. Vengono valutati anche angoli, bordi e superficie, e il valutatore considera l’impressione d’insieme della carta."
+    }
+   ],
+   "sources_h": "Fonti: le scale ufficiali",
+   "sources": [
+    "Standard di valutazione PSA (in inglese)",
+    "Scala Beckett (in inglese)",
+    "Scala CGC Cards (in inglese)",
+    "Pagina PSA di maggio 2024 su Internet Archive (in inglese)"
+   ],
+   "checked": "Verificato il 22 ottobre 2026. Le società aggiornano talvolta le loro pagine; in caso di dubbio vale la pagina ufficiale.",
+   "more_h": "Continua a leggere",
+   "cta": "Misura una foto con CenterMint",
+   "nav": [
+    "Home",
+    "Calcolatore",
+    "Guida iPhone (EN)"
+   ],
+   "skip": "Vai al contenuto",
+   "nav_label": "Navigazione",
+   "foot": [
+    "Privacy (in inglese)",
+    "Termini (in inglese)",
+    "Contatti"
+   ],
+   "en_suffix": " (in inglese)",
+   "one_way": "50/50 in un senso, 55/45 nell’altro",
+   "not_stated": "non indicato",
+   "offcut": "100/0 o taglio errato"
+  },
+  "zh-Hans": {
+   "decimal": ".",
+   "title": "PSA 10 居中标准是 55/45｜PSA、BGS、CGC 各等级居中对照表 | CenterMint",
+   "description": "PSA 10 正面需约 55/45 以内、背面 75/25 以内。汇总 PSA、BGS、CGC 各分数居中比例表，换算 55/45 与 60/40 的毫米差值，附送评前自测方法。",
+   "h1": "卡牌居中标准：PSA、BGS 与 CGC 各等级对照表",
+   "crumb": "居中标准表",
+   "lede": "<strong>直接结论：</strong>PSA 10（Gem Mint）要求正面居中约 55/45 以内、背面 75/25 以内；PSA 9 允许正面约 60/40、背面 90/10。CGC Gem Mint 10 同样为正面 55/45、背面 75/25，Pristine 10 要求 50/50。BGS 更严格：Gem Mint 9.5 要求正面一轴 50/50、另一轴 55/45，背面 60/40；Pristine 10 要求全向 50/50。",
+   "byline": "作者：JIAPENG Zhao · CenterMint 开发者<br>数据核对自各评级公司官方标准页（2026 年 12 月 4 日）",
+   "ratio_h": "55/45 这样的居中比例代表什么",
+   "ratio_p1": "居中比例用来比较同一方向上两条相对白边的宽度。量出左右（或上下）两边后，用较宽一侧除以两边之和：较宽边 ÷（左＋右）× 100。较大数字写在前，因此 55/45 表示较宽那侧占总边距的 55%，50/50 为完全居中。左右与上下分开判断，正面与背面分别适用各自上限。",
+   "ratio_p2": "换算成实际毫米差非常微小。以左右边框总宽 4.0 mm（每侧约 2.0 mm）的标准卡牌为例：",
+   "mm_head": [
+    "居中比例",
+    "较宽一侧",
+    "较窄一侧",
+    "画面中心偏移量"
+   ],
+   "mm_caption": "以左＋右＝4.0 mm 为例",
+   "ratio_p3": "可以看到，PSA 10 正面门槛（55/45）与 PSA 9（60/40）在单侧边框上仅相差 0.2 mm。单靠肉眼或普通直尺极难分辨，用放大镜或高清拍照测量会可靠得多。",
+   "compare_h": "主流高分居中标准横向对比",
+   "compare_head": [
+    "评级机构与等级",
+    "正面要求",
+    "背面要求"
+   ],
+   "tables_h": "各评级机构全等级居中对照表",
+   "grade_head": [
+    "等级",
+    "正面",
+    "背面"
+   ],
+   "psa_h": "PSA",
+   "bgs_h": "BGS（Beckett）",
+   "cgc_h": "CGC Cards",
+   "psa_note": "PSA 在 10 至 7 分及 1.5 分中标注“约（approximately）”，并说明整体观感（eye appeal）会影响临界卡判定；偏心超出该等级要求时可能给到 OC（偏心）标注。旧版 PSA 页面曾写 Gem Mint 10 正面为“55/45 至 60/40”，现行官方页面已明确为约 55/45。",
+   "bgs_note": "Beckett 的正面数值同时适用于左右和上下两轴，并将居中作为与四角、四边、表面并列的四大子评分之一。",
+   "cgc_note": "* CGC 的这些数值标注适用于体育卡与非体育卡；对宝可梦等 TCG 卡牌，10 分以下说明侧重品相瑕疵而非具体百分比，此处数值仅供参考。",
+   "general_note": "居中只是评级维度之一，达到居中比例并不保证拿到对应分数，最终分数由评级师综合四角、边线与表面决定。送评前请以各机构最新官方说明为准。",
+   "measure_h": "如何在家准确测量卡牌居中",
+   "measure": [
+    "<strong>卡尺或精密尺：</strong>避开圆角，在四条边中段测量。2 mm 左右的边框需达到 0.1 mm 精度才能分辨 55/45 与 60/40。",
+    "<strong>透明居中尺卡：</strong>方便快速初筛，读数时视线务必垂直正对卡面，避免视差偏移。",
+    "<strong>拍照或扫描测量：</strong>将裸卡平放在高对比纯色背景上垂直俯拍。可用免费网页<a href=\"{calculator}\">卡牌居中计算器</a>输入四边宽度换算比例，或用 CenterMint iPhone App 自动找框并用放大镜逐边微调。详细步骤见<a href=\"{measure}\">iPhone 测量卡牌居中指南</a>。",
+    "<strong>别忘了查最偏处：</strong>若存在轻微斜切（diamond cut），同一条边两端宽窄不同，建议一并量取偏差最大的位置。"
+   ],
+   "faq_h": "常见问题",
+   "faq": [
+    {
+     "q": "PSA 10 对居中的要求是多少？",
+     "a": "按 PSA 现行官方标准，Gem Mint 10 要求正面约 55/45 或更好、背面约 75/25 或更好；PSA 9 允许正面约 60/40、背面 90/10。"
+    },
+    {
+     "q": "日版宝可梦卡和美版卡的 PSA 居中标准一样吗？",
+     "a": "一样。PSA 对所有语言卡牌使用同一套公开标准，并没有针对日版或简中版的单独居中比例。"
+    },
+    {
+     "q": "BGS 比 PSA 的居中要求更严吗？",
+     "a": "是的。BGS 9.5 要求正面一轴 50/50、另一轴 55/45，背面 60/40；BGS 9 的正面 55/45 已经等同于 PSA 10 正面门槛。"
+    },
+    {
+     "q": "背面居中重要吗？",
+     "a": "重要，但容忍度更宽：PSA 10 与 CGC Gem Mint 10 背面为 75/25，PSA 9 为 90/10，BGS 9.5 为 60/40，送评前应正反面分别测量。"
+    },
+    {
+     "q": "居中 50/50 一定能拿 PSA 10 吗？",
+     "a": "不一定。评级还会检查四角白点、四边裁切毛边、卡面划痕与印刷线，居中达标只是避免白花送评费的第一道关。"
+    }
+   ],
+   "sources_h": "官方标准出处",
+   "sources": [
+    "PSA 官方评级标准",
+    "Beckett (BGS) 官方评级表",
+    "CGC Cards 官方评级表",
+    "2024 年 5 月 PSA 旧版页面存档（Internet Archive）"
+   ],
+   "checked": "核对日期：2026 年 12 月 4 日。评级机构可能随时调整标准，如有出入以官网最新页面为准。",
+   "more_h": "继续阅读",
+   "cta": "用 CenterMint 拍照片测居中与查价",
+   "nav": [
+    "首页",
+    "居中计算器",
+    "iPhone 测量指南"
+   ],
+   "skip": "跳至正文",
+   "nav_label": "页面导航",
+   "foot": [
+    "隐私政策",
+    "使用条款",
+    "联系开发者"
+   ],
+   "en_suffix": "（英文）",
+   "one_way": "一轴 50/50，另一轴 55/45",
+   "not_stated": "未公布具体数值",
+   "offcut": "100/0 或裁切越界"
+  },
+  "zh-Hant": {
+   "decimal": ".",
+   "title": "PSA 10 置中標準 55/45｜PSA、BGS、CGC 各等級置中對照表 | CenterMint",
+   "description": "PSA 10 正面需約 55/45 以內、背面 75/25 以內。完整整理 PSA、BGS、CGC 各分數置中比例表、55/45 換算毫米差值與送鑑前自測方式。",
+   "h1": "卡牌置中標準：PSA、BGS 與 CGC 各等級對照表",
+   "crumb": "置中標準表",
+   "lede": "<strong>重點結論：</strong>PSA 10（Gem Mint）要求正面置中約 55/45 以內、背面 75/25 以內；PSA 9 允許正面約 60/40、背面 90/10。CGC Gem Mint 10 同為正面 55/45、背面 75/25，Pristine 10 需 50/50。BGS 更嚴格：Gem Mint 9.5 需正面單軸 50/50、另一軸 55/45，背面 60/40；Pristine 10 需全向 50/50。",
+   "byline": "作者：JIAPENG Zhao · CenterMint 開發者<br>數值核對自各鑑定公司官方標準頁（2026 年 12 月 4 日）",
+   "ratio_h": "55/45 的置中比例代表什麼",
+   "ratio_p1": "置中比例比較同一軸線上兩側白邊寬度：較寬邊 ÷（左＋右）× 100。較大比例寫在前面，55/45 表示較寬側佔總邊距 55%，50/50 為完全置中。左右與上下分開判定，正背面各自套用不同上限。",
+   "ratio_p2": "換算成實際毫米差距極小。以左右邊框總寬 4.0 mm（單邊約 2.0 mm）為例：",
+   "mm_head": [
+    "置中比例",
+    "較寬一側",
+    "較窄一側",
+    "圖面中心偏移"
+   ],
+   "mm_caption": "以左＋右＝4.0 mm 為例",
+   "ratio_p3": "PSA 10 正面門檻（55/45）與 PSA 9（60/40）在單邊僅差 0.2 mm，肉眼極難準確區分，建議透過放大照片或掃描量測。",
+   "compare_h": "主流高分置中標準橫向比較",
+   "compare_head": [
+    "鑑定機構與等級",
+    "正面標準",
+    "背面標準"
+   ],
+   "tables_h": "各鑑定公司全等級置中對照表",
+   "grade_head": [
+    "等級",
+    "正面",
+    "背面"
+   ],
+   "psa_h": "PSA",
+   "bgs_h": "BGS（Beckett）",
+   "cgc_h": "CGC Cards",
+   "psa_note": "PSA 在 10 至 7 分與 1.5 分皆註明「約（approximately）」，並會考量整體視覺觀感（eye appeal）。舊版頁面曾載明 PSA 10 正面為 55/45 至 60/40，現行官方標準已更新為約 55/45。",
+   "bgs_note": "Beckett 正面標準同時套用於左右與上下兩軸，並將置中列為四大子評分之一。",
+   "cgc_note": "* CGC 此處數值註明適用於運動卡與非運動卡；寶可夢等 TCG 在 10 分以下以品相描述為主，此表僅供參考。",
+   "general_note": "置中只是鑑定條件之一，符合比例不保證必拿高分，仍須檢查四角白邊、邊緣與表面。",
+   "measure_h": "在家測量卡牌置中的方式",
+   "measure": [
+    "<strong>精密尺或游標卡尺：</strong>避開圓角，在邊緣中段測量，至少需 0.1 mm 精度。",
+    "<strong>透明置中尺：</strong>適合快速初篩，讀取時視線需垂直正對卡面。",
+    "<strong>照片或掃描：</strong>取出卡套垂直俯拍，使用免費<a href=\"{calculator}\">置中計算機</a>換算比例，或以 CenterMint iPhone App 自動偵測並放大鏡逐邊確認。詳見<a href=\"{measure}\">iPhone 測量指南</a>。",
+    "<strong>檢查斜切：</strong>若裁切略斜，請同時確認偏差最大的位置。"
+   ],
+   "faq_h": "常見問題",
+   "faq": [
+    {
+     "q": "PSA 10 需要多少置中比例？",
+     "a": "正面約 55/45 以內、背面約 75/25 以內；PSA 9 為正面約 60/40、背面 90/10。"
+    },
+    {
+     "q": "日版卡與美版卡的 PSA 置中標準不同嗎？",
+     "a": "沒有差別，PSA 對所有語言卡牌套用同一套公開標準。"
+    },
+    {
+     "q": "BGS 比 PSA 更嚴格嗎？",
+     "a": "是的，BGS 9.5 需正面單軸 50/50、另一軸 55/45 且背面 60/40。"
+    },
+    {
+     "q": "背面置中會影響分數嗎？",
+     "a": "會，但門檻較寬：PSA 10 與 CGC 10 為 75/25，PSA 9 為 90/10，建議正背面皆量測。"
+    },
+    {
+     "q": "50/50 置中就穩拿 PSA 10 嗎？",
+     "a": "不一定，四角、邊緣、卡面刮痕與印刷線都會影響最終等級。"
+    }
+   ],
+   "sources_h": "官方標準來源",
+   "sources": [
+    "PSA 官方鑑定標準",
+    "Beckett (BGS) 官方標準",
+    "CGC Cards 官方標準",
+    "2024 年 5 月 PSA 歷史存檔"
+   ],
+   "checked": "核對日期：2026 年 12 月 4 日。實際標準請以各鑑定公司官網最新公告為準。",
+   "more_h": "延伸閱讀",
+   "cta": "用 CenterMint 拍照測置中與查價",
+   "nav": [
+    "首頁",
+    "置中計算機",
+    "iPhone 測量指南"
+   ],
+   "skip": "跳至內容",
+   "nav_label": "導覽",
+   "foot": [
+    "隱私權政策",
+    "使用條款",
+    "聯絡開發者"
+   ],
+   "en_suffix": "（英文）",
+   "one_way": "單軸 50/50，另一軸 55/45",
+   "not_stated": "未公布數值",
+   "offcut": "100/0 或裁切越界"
+  },
+  "ko": {
+   "decimal": ".",
+   "title": "PSA 10 센터링 기준 55/45｜PSA·BGS·CGC 등급별 센터링 표 | CenterMint",
+   "description": "PSA 10은 앞면 약 55/45, 뒷면 75/25 이내 센터링이 필요합니다. PSA·BGS·CGC 등급별 기준표, 55/45의 mm 차이, 포켓몬 카드 자가 측정법 정리.",
+   "h1": "카드 센터링 기준: PSA·BGS·CGC 등급별 비교표",
+   "crumb": "센터링 기준표",
+   "lede": "<strong>핵심 요약:</strong> PSA 10(Gem Mint)은 앞면 약 55/45 이내, 뒷면 75/25 이내여야 합니다. PSA 9는 앞면 약 60/40, 뒷면 90/10까지 허용됩니다. CGC Gem Mint 10도 동일하게 55/45·75/25이며, BGS 9.5는 앞면 한 축 50/50·다른 축 55/45, 뒷면 60/40으로 더 엄격합니다.",
+   "byline": "작성: JIAPENG Zhao · CenterMint 개발자<br>2026년 12월 4일 각 등급사 공식 기준 대조",
+   "ratio_h": "55/45 비율의 의미",
+   "ratio_p1": "센터링 비율은 마주 보는 두 테두리 너비의 비중입니다. 넓은 쪽 테두리 ÷ (좌 + 우) × 100으로 계산하며 50/50이 완벽한 중앙입니다. 좌우와 상하, 앞면과 뒷면은 각각 따로 판정합니다.",
+   "ratio_p2": "좌우 테두리 합이 4.0 mm인 표준 카드에서 실제 밀리미터 차이는 다음과 같습니다:",
+   "mm_head": [
+    "비율",
+    "넓은 테두리",
+    "좁은 테두리",
+    "중심 편차"
+   ],
+   "mm_caption": "좌 + 우 = 4.0 mm 기준",
+   "ratio_p3": "PSA 10(55/45)과 PSA 9(60/40)의 앞면 경계 차이는 한쪽 테두리당 불과 0.2 mm입니다. 맨눈보다 사진 확대 측정이 훨씬 정확합니다.",
+   "compare_h": "최상위 등급 센터링 비교",
+   "compare_head": [
+    "등급사 및 등급",
+    "앞면",
+    "뒷면"
+   ],
+   "tables_h": "등급별 전체 센터링 표",
+   "grade_head": [
+    "등급",
+    "앞면",
+    "뒷면"
+   ],
+   "psa_h": "PSA",
+   "bgs_h": "BGS (Beckett)",
+   "cgc_h": "CGC Cards",
+   "psa_note": "PSA는 10~7 및 1.5 등급에 '약(approximately)'을 표기하며 아이 어필(eye appeal)에 따라 경계 카드가 달라질 수 있습니다. 구버전 기준(55/45~60/40)과 달리 현행 공식 페이지는 약 55/45로 명시합니다.",
+   "bgs_note": "Beckett은 앞면 수치를 좌우·상하 양방향에 모두 적용하며, 센터링을 4대 세부 등급 중 하나로 평가합니다.",
+   "cgc_note": "* 스포츠·비스포츠 카드 기준 수치입니다. 포켓몬 등 TCG의 10 미만 등급은 센터링 수치 대신 상태 설명을 사용하므로 참고용으로 확인하세요.",
+   "general_note": "센터링은 평가 항목 중 하나일 뿐이며 모서리·테두리·표면 상태에 따라 최종 등급이 결정됩니다.",
+   "measure_h": "집에서 카드 센터링 측정하는 법",
+   "measure": [
+    "<strong>정밀 자·캘리퍼스:</strong> 둥근 모서리를 피해 각 변 중앙에서 0.1 mm 단위로 측정하세요.",
+    "<strong>센터링 툴(투명 시트):</strong> 시차 오차를 막기 위해 카드 정위에서 수직으로 읽으세요.",
+    "<strong>사진·스캔 측정:</strong> 슬리브를 벗긴 뒤 대비되는 배경 위에서 수직 촬영하세요. 무료 <a href=\"{calculator}\">센터링 계산기</a>나 CenterMint iPhone 앱으로 자동 감지 및 돋보기 미세 조정이 가능합니다. (<a href=\"{measure}\">iPhone 측정 가이드</a>)",
+    "<strong>비뚤어진 재단 확인:</strong> 다이아몬드 컷이 의심되면 편차가 가장 큰 지점도 함께 재세요."
+   ],
+   "faq_h": "자주 묻는 질문",
+   "faq": [
+    {
+     "q": "PSA 10 센터링 기준은 얼마인가요?",
+     "a": "앞면 약 55/45 이내, 뒷면 75/25 이내입니다. PSA 9는 앞면 약 60/40, 뒷면 90/10입니다."
+    },
+    {
+     "q": "일본판 포켓몬 카드도 PSA 기준이 같나요?",
+     "a": "네, PSA는 언어와 무관하게 단일 공식 기준을 적용합니다."
+    },
+    {
+     "q": "BGS가 PSA보다 센터링 기준이 까다로운가요?",
+     "a": "네, BGS 9.5는 앞면 50/50·55/45 및 뒷면 60/40이 필요합니다."
+    },
+    {
+     "q": "뒷면 센터링도 중요한가요?",
+     "a": "네, 기준은 완만하지만 PSA 10 기준 75/25 이내가 필요합니다."
+    },
+    {
+     "q": "50/50이면 무조건 PSA 10이 나오나요?",
+     "a": "아니요. 모서리 하얀 까짐(백화), 엣지, 표면 스크래치도 함께 심사됩니다."
+    }
+   ],
+   "sources_h": "공식 출처",
+   "sources": [
+    "PSA 공식 등급 기준",
+    "Beckett 등급 스케일",
+    "CGC Cards 등급 스케일",
+    "2024년 5월 PSA 아카이브"
+   ],
+   "checked": "2026년 12월 4일 확인. 제출 전 공식 페이지를 최종 확인하세요.",
+   "more_h": "함께 보기",
+   "cta": "CenterMint로 사진 측정 및 시세 확인",
+   "nav": [
+    "홈",
+    "계산기",
+    "iPhone 가이드"
+   ],
+   "skip": "본문으로",
+   "nav_label": "내비게이션",
+   "foot": [
+    "개인정보 처리방침",
+    "이용약관",
+    "문의"
+   ],
+   "en_suffix": " (영어)",
+   "one_way": "한 축 50/50, 다른 축 55/45",
+   "not_stated": "미공개",
+   "offcut": "100/0 또는 재단 이탈"
+  },
+  "vi": {
+   "decimal": ".",
+   "title": "Chuẩn căn lề PSA 10 (55/45): Bảng PSA, BGS và CGC | CenterMint",
+   "description": "PSA 10 cần căn lề mặt trước khoảng 55/45 và mặt sau 75/25. Bảng chuẩn căn lề PSA, BGS, CGC đầy đủ theo từng bậc điểm, quy đổi mm và cách đo tại nhà.",
+   "h1": "Tiêu chuẩn căn lề thẻ bài: Bảng PSA, BGS và CGC theo từng điểm",
+   "crumb": "Tiêu chuẩn căn lề",
+   "lede": "<strong>Tóm tắt nhanh:</strong> PSA 10 (Gem Mint) yêu cầu căn lề mặt trước khoảng 55/45 trở lên và mặt sau 75/25. PSA 9 cho phép mặt trước khoảng 60/40 và mặt sau 90/10. CGC Gem Mint 10 dùng cùng mức 55/45 và 75/25, còn BGS 9.5 chặt hơn (50/50 một chiều, 55/45 chiều kia ở mặt trước và 60/40 mặt sau).",
+   "byline": "Tác giả: JIAPENG Zhao · Nhà phát triển CenterMint<br>Đối chiếu theo thang điểm chính thức ngày 4 tháng 12, 2026",
+   "ratio_h": "Tỷ lệ 55/45 nghĩa là gì",
+   "ratio_p1": "Tỷ lệ căn lề so sánh hai viền đối diện: viền rộng hơn ÷ (trái + phải) × 100. 50/50 là cân tuyệt đối. Chiều ngang, chiều dọc và hai mặt trước/sau được xét riêng.",
+   "ratio_p2": "Với thẻ có tổng hai viền trái + phải bằng 4,0 mm (mỗi bên ~2 mm):",
+   "mm_head": [
+    "Tỷ lệ",
+    "Viền rộng",
+    "Viền hẹp",
+    "Độ lệch tâm"
+   ],
+   "mm_caption": "Tổng trái + phải = 4.0 mm",
+   "ratio_p3": "Ranh giới giữa PSA 10 (55/45) và PSA 9 (60/40) chỉ cách nhau 0,2 mm mỗi bên viền—rất khó nhìn bằng mắt thường nếu không phóng đại ảnh.",
+   "compare_h": "So sánh nhanh các mức điểm cao nhất",
+   "compare_head": [
+    "Hãng & Điểm",
+    "Mặt trước",
+    "Mặt sau"
+   ],
+   "tables_h": "Bảng căn lề chi tiết theo từng hãng",
+   "grade_head": [
+    "Điểm",
+    "Mặt trước",
+    "Mặt sau"
+   ],
+   "psa_h": "PSA",
+   "bgs_h": "BGS (Beckett)",
+   "cgc_h": "CGC Cards",
+   "psa_note": "PSA dùng từ 'khoảng' (approximately) cho các bậc 10 đến 7 và xét thêm tổng quan thẩm mỹ. Trang hiện tại ghi PSA 10 mặt trước là khoảng 55/45 (thay vì 55/45–60/40 như bản cũ 2024).",
+   "bgs_note": "Beckett áp dụng mức mặt trước cho cả hai trục ngang/dọc và chấm căn lề là một trong bốn điểm thành phần.",
+   "cgc_note": "* CGC công bố các số liệu này cho thẻ thể thao và phi thể thao; với TCG như Pokémon dưới điểm 10, hãy xem như mức tham khảo.",
+   "general_note": "Căn lề chỉ là một tiêu chí bên cạnh góc, cạnh và bề mặt; đạt tỷ lệ không đảm bảo chắc chắn điểm số.",
+   "measure_h": "Cách tự đo căn lề thẻ bài tại nhà",
+   "measure": [
+    "<strong>Thước kẹp:</strong> Đo giữa cạnh, tránh góc bo tròn, cần độ chính xác 0,1 mm.",
+    "<strong>Tấm thước căn lề trong suốt:</strong> Nhìn thẳng góc từ trên xuống để tránh sai số thị sai.",
+    "<strong>Ảnh chụp hoặc scan:</strong> Tháo bọc thẻ, chụp thẳng góc trên nền tương phản rồi dùng <a href=\"{calculator}\">máy tính tỷ lệ miễn phí</a> hoặc ứng dụng iPhone CenterMint để tự nhận viền và soi kính lúp (<a href=\"{measure}\">hướng dẫn đo trên iPhone</a>).",
+    "<strong>Kiểm tra cắt lệch góc:</strong> Nếu viền bị nghiêng, hãy đo thêm vị trí lệch nhiều nhất."
+   ],
+   "faq_h": "Câu hỏi thường gặp",
+   "faq": [
+    {
+     "q": "PSA 10 cần căn lề bao nhiêu?",
+     "a": "Khoảng 55/45 mặt trước và 75/25 mặt sau; PSA 9 cho phép 60/40 mặt trước và 90/10 mặt sau."
+    },
+    {
+     "q": "Thẻ Pokémon Nhật có chuẩn PSA khác không?",
+     "a": "Không, PSA áp dụng một thang chuẩn duy nhất cho mọi ngôn ngữ."
+    },
+    {
+     "q": "BGS có khắt khe hơn PSA không?",
+     "a": "Có, BGS 9.5 cần 50/50 một trục, 55/45 trục kia ở mặt trước và 60/40 mặt sau."
+    },
+    {
+     "q": "Căn lề mặt sau có quan trọng không?",
+     "a": "Có, dù thoáng hơn (75/25 cho PSA 10 và CGC 10), vẫn nên đo cả hai mặt."
+    },
+    {
+     "q": "Căn lề 50/50 có chắc chắn đạt PSA 10 không?",
+     "a": "Không, vì góc tróc trắng, mép thẻ và vết xước bề mặt cũng được chấm điểm."
+    }
+   ],
+   "sources_h": "Nguồn chính thức",
+   "sources": [
+    "Tiêu chuẩn PSA",
+    "Thang điểm Beckett",
+    "Thang điểm CGC Cards",
+    "Bản lưu PSA tháng 5/2024"
+   ],
+   "checked": "Kiểm tra ngày 4 tháng 12, 2026. Luôn đối chiếu trang chính thức trước khi gửi chấm điểm.",
+   "more_h": "Đọc thêm",
+   "cta": "Đo ảnh thẻ bằng CenterMint",
+   "nav": [
+    "Trang chủ",
+    "Máy tính",
+    "Hướng dẫn iPhone"
+   ],
+   "skip": "Chuyển đến nội dung",
+   "nav_label": "Điều hướng",
+   "foot": [
+    "Quyền riêng tư",
+    "Điều khoản",
+    "Liên hệ"
+   ],
+   "en_suffix": " (tiếng Anh)",
+   "one_way": "50/50 một chiều, 55/45 chiều kia",
+   "not_stated": "không công bố",
+   "offcut": "100/0 hoặc cắt lệch"
+  },
+  "pt-BR": {
+   "decimal": ",",
+   "title": "Centralização PSA 10 (55/45): Tabela PSA, BGS e CGC | CenterMint",
+   "description": "PSA 10 exige cerca de 55/45 na frente e 75/25 no verso. Tabela completa de centralização PSA, BGS e CGC por nota, diferença em mm e como medir antes de gradear.",
+   "h1": "Padrões de centralização de cartas: PSA, BGS e CGC por nota",
+   "crumb": "Padrões de centralização",
+   "lede": "<strong>Resumo rápido:</strong> o PSA 10 (Gem Mint) exige centralização frontal de aproximadamente 55/45 ou melhor e 75/25 no verso. O PSA 9 aceita cerca de 60/40 na frente e 90/10 no verso. O CGC Gem Mint 10 usa os mesmos 55/45 e 75/25, enquanto o BGS 9.5 exige 50/50 em um eixo, 55/45 no outro e 60/40 no verso.",
+   "byline": "Por JIAPENG Zhao · Desenvolvedor do CenterMint<br>Valores conferidos nas tabelas oficiais em 4 de dezembro de 2026",
+   "ratio_h": "O que significa uma proporção como 55/45",
+   "ratio_p1": "A proporção compara duas bordas opostas: borda maior ÷ (esquerda + direita) × 100. 50/50 é o centro perfeito. Horizontal, vertical, frente e verso são avaliados separadamente.",
+   "ratio_p2": "Em uma carta cujas bordas esquerda + direita somam 4,0 mm (~2 mm de cada lado):",
+   "mm_head": [
+    "Proporção",
+    "Borda maior",
+    "Borda menor",
+    "Deslocamento do centro"
+   ],
+   "mm_caption": "Esquerda + direita = 4,0 mm",
+   "ratio_p3": "A diferença entre o limite frontal de PSA 10 (55/45) e PSA 9 (60/40) é de apenas 0,2 mm por borda—quase impossível de julgar a olho nu sem foto ampliada.",
+   "compare_h": "Comparação rápida das notas mais altas",
+   "compare_head": [
+    "Empresa e nota",
+    "Frente",
+    "Verso"
+   ],
+   "tables_h": "Centralização por nota",
+   "grade_head": [
+    "Nota",
+    "Frente",
+    "Verso"
+   ],
+   "psa_h": "PSA",
+   "bgs_h": "BGS (Beckett)",
+   "cgc_h": "CGC Cards",
+   "psa_note": "A PSA indica 'aproximadamente' para as notas de 10 a 7 e considera o apelo visual geral. A página oficial atual define PSA 10 frontal em cerca de 55/45 (antes citava 55/45 a 60/40).",
+   "bgs_note": "A Beckett aplica o valor frontal nos dois eixos e atribui uma subnota exclusiva para centralização.",
+   "cgc_note": "* Valores publicados pela CGC para cartas esportivas e não esportivas; para TCGs como Pokémon abaixo de 10, use apenas como referência.",
+   "general_note": "A centralização é apenas um dos critérios: cantos, bordas e superfície também definem a nota final.",
+   "measure_h": "Como medir a centralização em casa",
+   "measure": [
+    "<strong>Paquímetro ou régua precisa:</strong> meça no meio da lateral, longe dos cantos arredondados, com precisão de 0,1 mm.",
+    "<strong>Régua transparente de centralização:</strong> olhe exatamente de cima para evitar erro de paralaxe.",
+    "<strong>Foto ou scanner:</strong> retire do sleeve, fotografe de cima sobre fundo contrastante e use a <a href=\"{calculator}\">calculadora gratuita</a> ou o app CenterMint no iPhone com lupa (<a href=\"{measure}\">guia para iPhone</a>).",
+    "<strong>Verifique cortes inclinados:</strong> em cartas com diamond cut, meça também o ponto de maior diferença."
+   ],
+   "faq_h": "Perguntas frequentes",
+   "faq": [
+    {
+     "q": "Qual centralização o PSA 10 exige?",
+     "a": "Aproximadamente 55/45 na frente e 75/25 no verso. O PSA 9 permite cerca de 60/40 na frente e 90/10 no verso."
+    },
+    {
+     "q": "Cartas japonesas têm padrão diferente na PSA?",
+     "a": "Não. A PSA aplica a mesma escala oficial para todos os idiomas."
+    },
+    {
+     "q": "A BGS é mais rigorosa que a PSA?",
+     "a": "Sim. BGS 9.5 exige 50/50 em um eixo, 55/45 no outro e 60/40 no verso."
+    },
+    {
+     "q": "A centralização do verso importa?",
+     "a": "Sim, embora o limite seja mais amplo (75/25 no PSA 10 e CGC 10). Meça os dois lados."
+    },
+    {
+     "q": "Uma carta 50/50 tem PSA 10 garantido?",
+     "a": "Não. Cantos esbranquiçados, bordas e riscos na superfície também entram na avaliação."
+    }
+   ],
+   "sources_h": "Fontes oficiais",
+   "sources": [
+    "Padrões de grading PSA",
+    "Escala Beckett",
+    "Escala CGC Cards",
+    "Arquivo da página PSA de maio de 2024"
+   ],
+   "checked": "Conferido em 4 de dezembro de 2026. Consulte sempre a página oficial antes do envio.",
+   "more_h": "Continue lendo",
+   "cta": "Medir por foto com o CenterMint",
+   "nav": [
+    "Início",
+    "Calculadora",
+    "Guia iPhone"
+   ],
+   "skip": "Ir para o conteúdo",
+   "nav_label": "Navegação",
+   "foot": [
+    "Privacidade",
+    "Termos",
+    "Contato"
+   ],
+   "en_suffix": " (em inglês)",
+   "one_way": "50/50 em um eixo, 55/45 no outro",
+   "not_stated": "não informado",
+   "offcut": "100/0 ou fora de corte"
+  }
+ }
+}

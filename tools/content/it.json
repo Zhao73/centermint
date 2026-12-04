@@ -1,9 +1,9 @@
 {
  "lang": "it",
- "title": "CenterMint: centratura delle carte prima del grading | PSA, BGS, CGC",
- "description": "App per iPhone: misura la centratura delle carte, ingrandisci angoli e bordi e calcola se il costo del grading conviene. Riferimenti PSA, BGS e CGC.",
+ "title": "Centratura delle carte prima del grading | CenterMint",
+ "description": "App iPhone gratuita: misura la centratura e la larghezza dei margini in mm o pollici, ingrandisci angoli e bordi e scopri se conviene far gradare una carta. Riferimenti PSA, BGS, CGC.",
  "og_title": "CenterMint: centratura delle carte prima del grading | PSA, BGS, CGC",
- "og_description": "App per iPhone: misura la centratura delle carte, ingrandisci angoli e bordi e calcola se il costo del grading conviene. Riferimenti PSA, BGS e CGC.",
+ "og_description": "App iPhone gratuita: misura la centratura e la larghezza dei margini in mm o pollici, ingrandisci angoli e bordi e scopri se conviene far gradare una carta. Riferimenti PSA, BGS, CGC.",
  "og_locale": "it_IT",
  "extra_head": [],
  "jsonld": [
@@ -13,7 +13,7 @@
    "@id": "https://centermint.app/#app",
    "name": "CenterMint",
    "url": "https://centermint.app/it/",
-   "description": "App per iPhone: misura la centratura delle carte, ingrandisci angoli e bordi e calcola se il costo del grading conviene. Riferimenti PSA, BGS e CGC.",
+   "description": "App iPhone gratuita: misura la centratura e la larghezza dei margini in mm o pollici, ingrandisci angoli e bordi e scopri se conviene far gradare una carta. Riferimenti PSA, BGS, CGC.",
    "inLanguage": [
     "en",
     "ja",
@@ -37,6 +37,7 @@
    },
    "featureList": [
     "Misura della centratura da una foto",
+    "Margini in millimetri o pollici con formato carta automatico",
     "Controllo linea per linea con la lente",
     "Confronto con i riferimenti PSA, BGS e CGC",
     "Worth Grading?: calcolo del guadagno e del pareggio",
@@ -74,6 +75,14 @@
     },
     {
      "@type": "Question",
+     "name": "CenterMint mostra la larghezza dei margini in millimetri o pollici?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sì, gratis. Sotto ogni rapporto l'app mostra la larghezza di ogni margine in mm o pollici (si può anche nascondere). Converte con il formato rilevato dalla foto: 63 × 88 mm per le carte standard, 2,5 × 3,5 pollici per le carte sportive e 59 × 86 mm per le carte più piccole come Yu-Gi-Oh!. Puoi anche fissare il formato nelle Impostazioni."
+     }
+    },
+    {
+     "@type": "Question",
      "name": "Che centratura serve per un PSA 10?",
      "acceptedAnswer": {
       "@type": "Answer",
@@ -90,10 +99,10 @@
     },
     {
      "@type": "Question",
-     "name": "CenterMint consulta i prezzi di eBay o del mercato?",
+     "name": "CenterMint consulta i prezzi di mercato?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "No. L’app non è collegata a eBay né a servizi di prezzi e non indovina i prezzi. Inserisci tu i prezzi di vendita recenti, salvati sul dispositivo per ogni carta."
+      "text": "No. L’app non è collegata a marketplace né a servizi di prezzi e non indovina i prezzi. Inserisci tu i prezzi di vendita recenti, salvati sul dispositivo per ogni carta."
      }
     },
     {
@@ -109,7 +118,7 @@
      "name": "Cosa è gratis e cosa richiede Pro?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Gratis: misura della centratura a piena risoluzione, lente, Guided line check, confronto PSA/BGS/CGC, un batch fino a 5 carte e il controllo pre-grading (Worth Grading? e primi piani) su una carta a scelta. Pro: quel controllo per tutte le carte, Submission Log, scansione in batch, assistente decisionale con lista d’invio in PDF, esportazioni CSV e 4K, impostazioni salvate e nessuna pubblicità."
+      "text": "Gratis: misura della centratura a piena risoluzione, margini in mm o pollici, lente, controllo linea per linea, confronto con i riferimenti PSA, BGS e CGC, primi piani di angoli e bordi su 3 carte a settimana, un batch fino a 5 carte ogni settimana e Worth Grading? su una carta a scelta. Pro aggiunge questi strumenti per ogni carta, il registro invii, la misura in batch, l'assistente decisionale con elenco PDF, export CSV e 4K, preset e niente pubblicità."
      }
     },
     {
@@ -180,7 +189,7 @@
  "new": {
   "eyebrow": "NOVITÀ DELLA VERSIONE 1.9",
   "h2": "Prima di pagare il grading",
-  "intro": "La versione 1.9 aiuta nella decisione che costa denaro: vale la pena inviare questa carta? L’interfaccia dell’app è in inglese, quindi i nomi delle funzioni sono quelli che vedi sullo schermo.",
+  "intro": "La versione 1.11 mostra i margini in mm o pollici, porta i primi piani di angoli e bordi subito sotto il risultato e dà di più agli utenti gratuiti ogni settimana.",
   "features": [
    {
     "title": "Guided line check",
@@ -198,11 +207,11 @@
     "title": "Worth Grading?",
     "plan": "Pro · 1 carta gratis",
     "pro": true,
-    "body": "Inserisci i prezzi di vendita della carta raw, in PSA 9 e in PSA 10 (o gli equivalenti BGS e CGC), il costo del grading e la commissione di vendita. CenterMint mostra quanto guadagneresti o perderesti rispetto alla vendita raw e il prezzo minimo del voto massimo per rientrare della spesa. I voti che la centratura non consente vengono esclusi. I prezzi li inserisci tu."
+    "body": "Inserisci i prezzi di vendita della carta raw, in PSA 9 e in PSA 10 (o gli equivalenti BGS e CGC), il costo del grading e la commissione di vendita. CenterMint mostra quanto guadagneresti o perderesti rispetto alla vendita raw e il prezzo minimo del voto massimo per rientrare della spesa. I voti che la centratura non consente vengono esclusi. Per le carte Pokémon del catalogo scegli la carta e i prezzi vengono inseriti (prezzi gradati con Pro); per le altre carte li inserisci tu."
    },
    {
     "title": "Corner &amp; Edge Close-ups",
-    "plan": "Pro · 1 carta gratis",
+    "plan": "Gratis su 3 carte a settimana · Pro",
     "pro": true,
     "body": "Ritaglia i quattro angoli e il centro dei quattro bordi dalla foto originale alla piena risoluzione, per cercare sbiancature e colpi ingrandendo e condividere un collage. L’app li mostra, non valuta angoli o superficie."
    },
@@ -212,7 +221,12 @@
     "pro": true,
     "body": "Registra ogni invio, il costo e i voti ricevuti. Vedi la percentuale di voti massimi, il totale speso in grading e se i voti sono rimasti entro il limite di centratura misurato."
    }
-  ]
+  ],
+  "v111": {
+   "title": "Margini in mm o pollici",
+   "plan": "Gratis",
+   "body": "Ogni risultato mostra sotto il rapporto la larghezza reale di ogni margine, da confrontare con un righello o un calibro. Scegli mm, pollici o nascosto nelle Impostazioni. Il formato della carta viene rilevato dalla foto: carte standard 63 × 88 mm (Pokémon, One Piece, Magic), carte sportive 2,5 × 3,5 pollici e il formato più piccolo di Yu-Gi-Oh! 59 × 86 mm."
+  }
  },
  "measure": {
   "h2": "Una misura che ti dice dove guardare meglio",
@@ -233,8 +247,8 @@
    "Lente e Guided line check, con il motivo",
    "Confronto con i riferimenti di centratura PSA, BGS e CGC",
    "Collezione locale, coppie fronte/retro, immagini da condividere",
-   "Un batch fino a 5 carte",
-   "Worth Grading? e Corner &amp; Edge Close-ups su una carta a scelta"
+   "Un batch fino a 5 carte ogni settimana",
+   "Margini in mm o pollici, primi piani di angoli e bordi su 3 carte a settimana e Worth Grading? su una carta"
   ],
   "pro_title": "CenterMint Pro",
   "pro": [
@@ -252,7 +266,7 @@
   "items": [
    "Non valuta angoli, bordi, superficie o autenticità e non prevede un voto PSA, BGS o CGC né la probabilità di un 10.",
    "Non garantisce alcun risultato. I riferimenti di centratura servono solo per il confronto con gli standard pubblicati. CenterMint non è affiliato a PSA, Beckett, CGC, Pokémon né ad alcun editore di carte.",
-   "Non recupera né stima prezzi e non si collega a eBay. Worth Grading? usa i prezzi che inserisci.",
+   "Non recupera né stima prezzi e non si collega a nessun marketplace. Worth Grading? usa i prezzi che inserisci.",
    "La misura automatica è per carte fuori dalla bustina. Sulle carte full-art senza cornice stampata, le linee interne seguono la cornice dell’illustrazione e il risultato è solo indicativo."
   ],
   "privacy": "La misura avviene sul tuo iPhone e non serve un account. Le foto lasciano il dispositivo solo se acconsenti: la condivisione delle correzioni è disattivata per impostazione predefinita e l’importazione in batch chiede una volta prima del caricamento, e puoi rifiutare. I prezzi inseriti e il Submission Log restano sul dispositivo. Vedi l’informativa sulla privacy.",
@@ -280,16 +294,20 @@
     "a": "Dipende dalla foto e dalle linee che confermi. Le differenze sono piccole: con 3 mm di bordo per lato, passare da 50/50 a 55/45 significa solo 0,3 mm. CenterMint adatta i bordi oro e argento lato per lato con precisione subpixel e segnala le linee incerte, ma non dichiara una percentuale di precisione unica. Controlla con la lente le linee segnalate e rifai le foto sfocate o con riflessi."
    },
    {
+    "q": "CenterMint mostra la larghezza dei margini in millimetri o pollici?",
+    "a": "Sì, gratis. Sotto ogni rapporto l'app mostra la larghezza di ogni margine in mm o pollici (si può anche nascondere). Converte con il formato rilevato dalla foto: 63 × 88 mm per le carte standard, 2,5 × 3,5 pollici per le carte sportive e 59 × 86 mm per le carte più piccole come Yu-Gi-Oh!. Puoi anche fissare il formato nelle Impostazioni."
+   },
+   {
     "q": "Che centratura serve per un PSA 10?",
-    "a": "La linea guida pubblicata da PSA per Gem Mint 10 è circa 55/45 o meglio sul fronte e 75/25 sul retro; per PSA 9 circa 60/40 sul fronte e 90/10 sul retro. BGS e CGC pubblicano scale proprie, a volte solo per certe categorie. La centratura è uno dei criteri: una buona centratura non garantisce il voto. Consulta le pagine ufficiali prima dell’invio."
+    "a": "La linea guida pubblicata da PSA per Gem Mint 10 è circa 55/45 o meglio sul fronte e 75/25 sul retro; per PSA 9 circa 60/40 sul fronte e 90/10 sul retro. BGS e CGC pubblicano scale proprie, a volte solo per certe categorie. La centratura è uno dei criteri: una buona centratura non garantisce il voto. Consulta le pagine ufficiali prima dell’invio. <a href=\"https://centermint.app/it/guides/centering-standards/\">Tutti i valori di centratura PSA, BGS e CGC per voto.</a>"
    },
    {
     "q": "Come decide Worth Grading? se conviene il grading?",
     "a": "Per ogni voto: guadagno extra = (prezzo gradato − prezzo raw) × (1 − commissione di vendita) − costo del grading. La commissione si paga sia vendendo raw sia gradato, quindi riduce solo la differenza di prezzo. Il prezzo di pareggio del voto massimo = prezzo raw + costo del grading ÷ (1 − commissione). Se anche il voto inferiore (come PSA 9) è in guadagno conviene; se guadagna solo il voto massimo dipende da angoli e superficie; se nessun voto guadagna o la centratura esclude il voto redditizio, non conviene. L’app non stima mai la probabilità di un 10."
    },
    {
-    "q": "CenterMint consulta i prezzi di eBay o del mercato?",
-    "a": "No. L’app non è collegata a eBay né a servizi di prezzi e non indovina i prezzi. Inserisci tu i prezzi di vendita recenti, salvati sul dispositivo per ogni carta."
+    "q": "CenterMint consulta i prezzi di mercato?",
+    "a": "No. L’app non è collegata a marketplace né a servizi di prezzi e non indovina i prezzi. Inserisci tu i prezzi di vendita recenti, salvati sul dispositivo per ogni carta."
    },
    {
     "q": "CenterMint controlla angoli, bordi e superficie?",
@@ -297,7 +315,7 @@
    },
    {
     "q": "Cosa è gratis e cosa richiede Pro?",
-    "a": "Gratis: misura della centratura a piena risoluzione, lente, Guided line check, confronto PSA/BGS/CGC, un batch fino a 5 carte e il controllo pre-grading (Worth Grading? e primi piani) su una carta a scelta. Pro: quel controllo per tutte le carte, Submission Log, scansione in batch, assistente decisionale con lista d’invio in PDF, esportazioni CSV e 4K, impostazioni salvate e nessuna pubblicità."
+    "a": "Gratis: misura della centratura a piena risoluzione, margini in mm o pollici, lente, controllo linea per linea, confronto con i riferimenti PSA, BGS e CGC, primi piani di angoli e bordi su 3 carte a settimana, un batch fino a 5 carte ogni settimana e Worth Grading? su una carta a scelta. Pro aggiunge questi strumenti per ogni carta, il registro invii, la misura in batch, l'assistente decisionale con elenco PDF, export CSV e 4K, preset e niente pubblicità."
    },
    {
     "q": "CenterMint è affiliato a PSA, BGS o CGC?",

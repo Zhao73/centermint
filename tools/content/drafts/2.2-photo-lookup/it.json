@@ -1,0 +1,24 @@
+{
+ "_about": "Merged after the 2.2 draft when RELEASES['2.2-photo-lookup'] (and '2.2') are True: the catalog's Scan a card entry. Switch on only if that entry ships in the live build.",
+ "jsonld": {
+  "0": {
+   "featureList": {
+    "18": "Scansiona carta nel catalogo per aprire la pagina del prezzo da una foto"
+   }
+  }
+ },
+ "new": {
+  "v20": {
+   "0": {
+    "body": "Dopo la misura, CenterMint legge nome, set e numero dalla foto, trova la carta nel catalogo e mostra il prezzo direttamente nel risultato. Niente ricerca. Quando è sicura collega la carta da sola; altrimenti mostra alcune carte probabili da toccare. Le carte con lo stesso numero in più stampe, come normale, holo specchio e holo Master Ball, si cambiano con un tocco. Per le carte Pokémon giapponesi e inglesi del catalogo. Nel catalogo, Scansiona carta apre la pagina del prezzo di una carta direttamente da una foto, senza misurare."
+   }
+  }
+ },
+ "faq": {
+  "items": {
+   "11": {
+    "a": "Sì. In CenterMint, dopo la misura, l’app legge nome, set e numero dalla stessa foto, trova la carta tra oltre 30.000 carte giapponesi e 28.000 inglesi e mostra il prezzo in Giappone, USA ed Europa nel risultato. Quando è sicura collega la carta da sola; altrimenti mostra alcune carte da toccare. Il riconoscimento è gratuito. Puoi anche toccare Scansiona carta nel catalogo per aprire la pagina del prezzo da una foto, senza misurare. <a href=\"https://centermint.app/guides/scan-card-price/\">Come riconoscere una carta e vederne il prezzo da una foto (in inglese)</a>"
+   }
+  }
+ }
+}
